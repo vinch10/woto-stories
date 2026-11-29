@@ -545,7 +545,8 @@
       "listing": "https://app.woto.be/listings/porsche/911/03565ab8-65fd-40db-bd60-d21de02b3e92",
       "modele": "Porsche 911 S 2.7 Targa",
       "status": "programme_fb_ig",
-      "prix": 62500
+      "prix": 62500,
+      "comment": "ok"
     },
     {
       "slot": "2026-11-29T17:00",
