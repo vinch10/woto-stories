@@ -620,7 +620,7 @@
       "garage": "bcs-franzese",
       "listing": "https://app.woto.be/listings/mercedes-benz/a-45-amg/c2cd5ab4-a5e3-41cb-828c-3c216c319e82",
       "modele": "Mercedes-AMG A 45 4MATIC Edition 1",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 30990,
       "boucle": true
     },
@@ -629,7 +629,7 @@
       "garage": "mons-automobiles",
       "listing": "https://app.woto.be/listings/ford/ecosport/7c9feba9-7b9b-4b77-a10c-817827c9c4c2",
       "modele": "Ford EcoSport 1.0 EcoBoost Titanium",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 8499,
       "note": "Kia Sportage SabanAuto écartée : toutes les photos SabanAuto trop serrées, voiture coupée"
     },
@@ -638,7 +638,7 @@
       "garage": "grs-auto-srl",
       "listing": "https://app.woto.be/listings/bmw/318/788f0878-d2e7-4cb3-aef8-c56f7237fbea",
       "modele": "BMW 318d",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 17490,
       "boucle": true
     },
@@ -647,7 +647,7 @@
       "garage": "dsh-cars",
       "listing": "https://app.woto.be/listings/mercedes-benz/cla-180/2c63e27d-2229-44c8-81c8-bacccfbdf34b",
       "modele": "Mercedes-Benz CLA 180 AMG Line",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 31990,
       "boucle": true
     },
@@ -656,7 +656,7 @@
       "garage": "wattiez-motors-srl",
       "listing": "https://app.woto.be/utilitaires/citroen/berlingo/715cac82-0e3c-4324-a5f8-ce0debbf6be1",
       "modele": "Citroën Berlingo 1.6 HDi Utilitaire",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 5999,
       "note": "Grand C4 Picasso (photos retouchées) puis Berlingo Multiplace (voiture coupée) écartés"
     }
