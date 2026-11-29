@@ -653,10 +653,11 @@
     {
       "slot": "2026-12-01T21:30",
       "garage": "wattiez-motors-srl",
-      "listing": "https://app.woto.be/listings/citroen/grand-c4-picasso/957b4c71-1476-4223-8ee8-a3cd35c79eb8",
-      "modele": "Citroën Grand C4 Picasso 1.6 THP",
+      "listing": "https://app.woto.be/listings/citroen/berlingo/6dbc59b7-9c1e-4fa3-8290-45928444dd89",
+      "modele": "Citroën Berlingo 1.6i Multiplace",
       "status": "reserve",
-      "prix": 6999
+      "prix": 5699,
+      "note": "Grand C4 Picasso écartée : photos retouchées, aspect image générée"
     }
   ]
 }
