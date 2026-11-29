@@ -536,7 +536,8 @@
       "listing": "https://app.woto.be/listings/mercedes-benz/gle-350/4be5952e-e5d5-4669-b9b8-9dfc5c9ef055",
       "modele": "Mercedes-Benz GLE 350 de Coupé 4MATIC",
       "status": "programme_fb_ig",
-      "prix": 85900
+      "prix": 85900,
+      "comment": "ok"
     },
     {
       "slot": "2026-11-29T12:15",
