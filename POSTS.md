@@ -5,12 +5,12 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Dimanche 29 novembre
 
-7h30 (Mercedes-Benz GLE 350 de Coupé 4MATIC, Ryan Khemir) sorti. Restent :
+7h30 (Mercedes-Benz GLE 350 de Coupé 4MATIC, Ryan Khemir) et 12h15 (Porsche 911 S 2.7 Targa, Garage Privé Wavre) sortis. Restent :
 
-| 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|
-| <img src="posts/2026-11-29/woto-porsche-911-targa-12h15-fb.jpg" width="160"> | <img src="posts/2026-11-29/woto-kia-xceed-17h-fb.jpg" width="160"> | <img src="posts/2026-11-29/woto-skoda-scala-19h30-fb.jpg" width="160"> | <img src="posts/2026-11-29/woto-mercedes-c-200-d-21h30-fb.jpg" width="160"> |
-| Porsche 911 S 2.7 Targa, Garage Privé Wavre (62 500 €) | Kia XCeed 1.0 T-GDi GT Line, Kia - La Louvière Motors (23 890 €) | Škoda Scala 1.0 TSI Ambition, Salaz Motors (14 990 €) | Mercedes-Benz C 200 d AMG Line, Garage des Chaufours (38 999 €) |
+| 17h | 19h30 | 21h30 |
+|---|---|---|
+| <img src="posts/2026-11-29/woto-kia-xceed-17h-fb.jpg" width="160"> | <img src="posts/2026-11-29/woto-skoda-scala-19h30-fb.jpg" width="160"> | <img src="posts/2026-11-29/woto-mercedes-c-200-d-21h30-fb.jpg" width="160"> |
+| Kia XCeed 1.0 T-GDi GT Line, Kia - La Louvière Motors (23 890 €) | Škoda Scala 1.0 TSI Ambition, Salaz Motors (14 990 €) | Mercedes-Benz C 200 d AMG Line, Garage des Chaufours (38 999 €) |
 
 ## Lundi 30 novembre
 
