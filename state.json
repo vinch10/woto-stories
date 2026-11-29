@@ -860,6 +860,76 @@
       "slot": "2026-11-29T21:00",
       "status": "programme_fb_ig",
       "note": "2e photo (1re avec cadre jaune Garage Privé)"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "sabanauto-quaregnon",
+      "listing": "https://www.woto.be/listings/volkswagen/taigo/b04da09d-9f4b-4696-9506-30eadc7ed04f",
+      "slot": "2026-11-30T07:30",
+      "status": "reserve"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "kia-la-louvire-motors",
+      "listing": "https://www.woto.be/listings/kia/stonic/f3ee189e-e7c0-4bd3-ad57-927cd7560ece",
+      "slot": "2026-11-30T09:00",
+      "status": "reserve"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "wattiez-motors-srl",
+      "listing": "https://www.woto.be/listings/ford/kuga/0f1b8316-7301-4df6-a658-bb1626c4d78e",
+      "slot": "2026-11-30T10:30",
+      "status": "reserve"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "garage-priv-wavre",
+      "listing": "https://www.woto.be/listings/volkswagen/golf/2e3830c1-e4ee-4abd-85fb-3d4741326298",
+      "slot": "2026-11-30T12:00",
+      "status": "reserve"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "salaz-motors",
+      "listing": "https://www.woto.be/listings/peugeot/308/2c699aea-1648-48a0-895f-8b2e8b462324",
+      "slot": "2026-11-30T13:30",
+      "status": "reserve"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "kia-la-louvire-motors",
+      "listing": "https://www.woto.be/listings/kia/ceed/cbb6ee53-91e7-40f9-8045-679bcdfe3c2a",
+      "slot": "2026-11-30T15:00",
+      "status": "reserve"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "sabanauto-quaregnon",
+      "listing": "https://www.woto.be/listings/bmw/318/0873fe52-0e7d-4630-bac0-1c5f141ad5a8",
+      "slot": "2026-11-30T16:30",
+      "status": "reserve"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "garage-priv-wavre",
+      "listing": "https://www.woto.be/listings/mini/1300/55d3fc6e-aa2f-4fd9-97c4-968369a1b28d",
+      "slot": "2026-11-30T18:00",
+      "status": "reserve"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "wattiez-motors-srl",
+      "listing": "https://www.woto.be/utilitaires/citroen/berlingo/cba102cc-2881-4f86-b1de-86d6c410e197",
+      "slot": "2026-11-30T19:30",
+      "status": "reserve"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "salaz-motors",
+      "listing": "https://www.woto.be/listings/volkswagen/golf/e235ad01-4dc1-4558-b018-db615fb2ad9e",
+      "slot": "2026-11-30T21:00",
+      "status": "reserve"
     }
   ]
 }
