@@ -863,8 +863,8 @@
     },
     {
       "channel": "meta_sticker",
-      "garage": "sabanauto-quaregnon",
-      "listing": "https://www.woto.be/listings/audi/a5/5f028a33-1fdb-453e-8574-fcae7e2ca858",
+      "garage": "garage-priv-wavre",
+      "listing": "https://www.woto.be/listings/volkswagen/golf/2e3830c1-e4ee-4abd-85fb-3d4741326298",
       "slot": "2026-11-30T07:30",
       "status": "reserve"
     },
@@ -885,49 +885,49 @@
     {
       "channel": "meta_sticker",
       "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/volkswagen/golf/2e3830c1-e4ee-4abd-85fb-3d4741326298",
+      "listing": "https://www.woto.be/listings/mini/1300/55d3fc6e-aa2f-4fd9-97c4-968369a1b28d",
       "slot": "2026-11-30T12:00",
-      "status": "reserve"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/peugeot/308/2c699aea-1648-48a0-895f-8b2e8b462324",
-      "slot": "2026-11-30T13:30",
       "status": "reserve"
     },
     {
       "channel": "meta_sticker",
       "garage": "kia-la-louvire-motors",
       "listing": "https://www.woto.be/listings/kia/ceed/cbb6ee53-91e7-40f9-8045-679bcdfe3c2a",
-      "slot": "2026-11-30T15:00",
-      "status": "reserve"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "sabanauto-quaregnon",
-      "listing": "https://www.woto.be/listings/renault/captur/c0d69f10-6c1d-4363-aef3-8499d6f28dd9",
-      "slot": "2026-11-30T16:30",
-      "status": "reserve"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/mini/1300/55d3fc6e-aa2f-4fd9-97c4-968369a1b28d",
-      "slot": "2026-11-30T18:00",
+      "slot": "2026-11-30T13:30",
       "status": "reserve"
     },
     {
       "channel": "meta_sticker",
       "garage": "wattiez-motors-srl",
       "listing": "https://www.woto.be/utilitaires/citroen/berlingo/cba102cc-2881-4f86-b1de-86d6c410e197",
+      "slot": "2026-11-30T15:00",
+      "status": "reserve"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "garage-priv-wavre",
+      "listing": "https://www.woto.be/listings/bmw/318/65e1867a-921b-4c9a-a845-d688b4ff9e43",
+      "slot": "2026-11-30T16:30",
+      "status": "reserve"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "kia-la-louvire-motors",
+      "listing": "https://www.woto.be/listings/kia/picanto/9a122fea-8897-42f1-afcc-9e444934a6f8",
+      "slot": "2026-11-30T18:00",
+      "status": "reserve"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "wattiez-motors-srl",
+      "listing": "https://www.woto.be/listings/fiat/punto-evo/1cf3d0d3-7f01-4e2c-8155-1daa35ea7f0b",
       "slot": "2026-11-30T19:30",
       "status": "reserve"
     },
     {
       "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/volkswagen/golf/e235ad01-4dc1-4558-b018-db615fb2ad9e",
+      "garage": "garage-priv-wavre",
+      "listing": "https://www.woto.be/listings/nissan/qashqai/a12d017d-b418-49e6-8cca-a3571ade8069",
       "slot": "2026-11-30T21:00",
       "status": "reserve"
     }
