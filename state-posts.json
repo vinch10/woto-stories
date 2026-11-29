@@ -614,6 +614,49 @@
       "modele": "Suzuki Alto 1.0",
       "status": "programme_fb_ig",
       "prix": 2850
+    },
+    {
+      "slot": "2026-12-01T07:30",
+      "garage": "bcs-franzese",
+      "listing": "https://app.woto.be/listings/mercedes-benz/a-45-amg/c2cd5ab4-a5e3-41cb-828c-3c216c319e82",
+      "modele": "Mercedes-AMG A 45 4MATIC Edition 1",
+      "status": "reserve",
+      "prix": 30990,
+      "boucle": true
+    },
+    {
+      "slot": "2026-12-01T12:15",
+      "garage": "sabanauto-quaregnon",
+      "listing": "https://app.woto.be/listings/kia/sportage/1f419710-7632-439a-8dc1-b66be37053bb",
+      "modele": "Kia Sportage Black Edition",
+      "status": "reserve",
+      "prix": 17990
+    },
+    {
+      "slot": "2026-12-01T17:00",
+      "garage": "grs-auto-srl",
+      "listing": "https://app.woto.be/listings/bmw/318/788f0878-d2e7-4cb3-aef8-c56f7237fbea",
+      "modele": "BMW 318d",
+      "status": "reserve",
+      "prix": 17490,
+      "boucle": true
+    },
+    {
+      "slot": "2026-12-01T19:30",
+      "garage": "dsh-cars",
+      "listing": "https://app.woto.be/listings/mercedes-benz/cla-180/2c63e27d-2229-44c8-81c8-bacccfbdf34b",
+      "modele": "Mercedes-Benz CLA 180 AMG Line",
+      "status": "reserve",
+      "prix": 31990,
+      "boucle": true
+    },
+    {
+      "slot": "2026-12-01T21:30",
+      "garage": "wattiez-motors-srl",
+      "listing": "https://app.woto.be/listings/citroen/grand-c4-picasso/957b4c71-1476-4223-8ee8-a3cd35c79eb8",
+      "modele": "Citroën Grand C4 Picasso 1.6 THP",
+      "status": "reserve",
+      "prix": 6999
     }
   ]
 }
