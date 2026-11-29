@@ -866,70 +866,80 @@
       "garage": "garage-priv-wavre",
       "listing": "https://www.woto.be/listings/volkswagen/golf/2e3830c1-e4ee-4abd-85fb-3d4741326298",
       "slot": "2026-11-30T07:30",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "2e photo, --photo-h 810 (1re avec cadre jaune Garage Privé) ; tour : SabanAuto et Salaz sautés (voiture coupée / bandeau sur toutes les photos), Mons (X1 : photos d'autres garages), Ryan Khemir (A 200 D et C 220 D : prix net TVA déductible), Chaufours (2e prix pro), MC Cars (photos inexploitables), Luxury (Giulia à restaurer)"
     },
     {
       "channel": "meta_sticker",
       "garage": "kia-la-louvire-motors",
       "listing": "https://www.woto.be/listings/kia/stonic/f3ee189e-e7c0-4bd3-ad57-927cd7560ece",
       "slot": "2026-11-30T09:00",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "1re photo (vitrine Kia)"
     },
     {
       "channel": "meta_sticker",
       "garage": "wattiez-motors-srl",
       "listing": "https://www.woto.be/listings/ford/kuga/0f1b8316-7301-4df6-a658-bb1626c4d78e",
       "slot": "2026-11-30T10:30",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "6e photo (3/4 arrière) ; photos avant : toit sous la courbe"
     },
     {
       "channel": "meta_sticker",
       "garage": "garage-priv-wavre",
       "listing": "https://www.woto.be/listings/mini/1300/55d3fc6e-aa2f-4fd9-97c4-968369a1b28d",
       "slot": "2026-11-30T12:00",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "2e photo (1re avec cadre jaune Garage Privé)"
     },
     {
       "channel": "meta_sticker",
       "garage": "kia-la-louvire-motors",
       "listing": "https://www.woto.be/listings/kia/ceed/cbb6ee53-91e7-40f9-8045-679bcdfe3c2a",
       "slot": "2026-11-30T13:30",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "1re photo (vitrine Kia)"
     },
     {
       "channel": "meta_sticker",
       "garage": "wattiez-motors-srl",
       "listing": "https://www.woto.be/utilitaires/citroen/berlingo/cba102cc-2881-4f86-b1de-86d6c410e197",
       "slot": "2026-11-30T15:00",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "7e photo (3/4 arrière) ; photos avant : enseigne de toit sous la courbe"
     },
     {
       "channel": "meta_sticker",
       "garage": "garage-priv-wavre",
       "listing": "https://www.woto.be/listings/bmw/318/65e1867a-921b-4c9a-a845-d688b4ff9e43",
       "slot": "2026-11-30T16:30",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "2e photo (1re avec cadre jaune Garage Privé)"
     },
     {
       "channel": "meta_sticker",
       "garage": "kia-la-louvire-motors",
       "listing": "https://www.woto.be/listings/kia/picanto/9a122fea-8897-42f1-afcc-9e444934a6f8",
       "slot": "2026-11-30T18:00",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "4e photo"
     },
     {
       "channel": "meta_sticker",
       "garage": "wattiez-motors-srl",
       "listing": "https://www.woto.be/listings/fiat/punto-evo/1cf3d0d3-7f01-4e2c-8155-1daa35ea7f0b",
       "slot": "2026-11-30T19:30",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "3e photo"
     },
     {
       "channel": "meta_sticker",
       "garage": "garage-priv-wavre",
       "listing": "https://www.woto.be/listings/nissan/qashqai/a12d017d-b418-49e6-8cca-a3571ade8069",
       "slot": "2026-11-30T21:00",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "2e photo (1re avec cadre jaune Garage Privé)"
     }
   ]
 }
