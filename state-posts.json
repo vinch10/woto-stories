@@ -554,7 +554,8 @@
       "listing": "https://app.woto.be/listings/kia/xceed/985002a3-ca52-4e59-a5ce-0d4a15ca5d2e",
       "modele": "Kia XCeed 1.0 T-GDi GT Line",
       "status": "programme_fb_ig",
-      "prix": 23890
+      "prix": 23890,
+      "comment": "ok"
     },
     {
       "slot": "2026-11-29T19:30",
