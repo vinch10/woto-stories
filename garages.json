@@ -97,5 +97,12 @@
     "logo": "assets/logos/ryan-khemir.png",
     "logo_box": "170x170",
     "note": "nouveau garage repéré au scan du 26/11/2026 14h (6 Mercedes), prioritaire au prochain passage"
+  },
+  "124ae3d7-dc48-4b11-ad60-4ff75f865af8": {
+    "name": "DBDS Automotive",
+    "page": "https://www.woto.be/professional/124ae3d7-dc48-4b11-ad60-4ff75f865af8",
+    "logo": "assets/logos/dbds.png",
+    "logo_box": "480x128",
+    "note": "nouveau garage repéré au scan du 29/11/2026 14h (1 fiche : Renault Clio V 12 490 €), prioritaire au prochain créneau libre (01/12)"
   }
 }

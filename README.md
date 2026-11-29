@@ -4,12 +4,7 @@ Mis à jour à chaque passage. Heures de Bruxelles. Sur chaque story, Facebook e
 
 ## Dimanche 29 novembre
 
-Sortie : 7h30 Mercedes A 200 d (Ryan Khemir). À venir :
-
-| 9h00 | 10h30 | 12h00 | 13h30 |
-|---|---|---|---|
-| <img src="stories/2026-11-29/woto-5008-9h00.jpg" width="160"> | <img src="stories/2026-11-29/woto-ibiza-10h30.jpg" width="160"> | <img src="stories/2026-11-29/woto-sportage-12h00.jpg" width="160"> | <img src="stories/2026-11-29/woto-model3-13h30.jpg" width="160"> |
-| Peugeot 5008, Wattiez Motors | Seat Ibiza, Mons Automobiles | Kia Sportage, Kia La Louvière | Tesla Model 3, Garage Privé Wavre |
+Sorties : 7h30 Mercedes A 200 d (Ryan Khemir), 9h00 Peugeot 5008 (Wattiez Motors), 10h30 Seat Ibiza (Mons Automobiles), 12h00 Kia Sportage (Kia La Louvière), 13h30 Tesla Model 3 (Garage Privé Wavre). À venir :
 
 | 15h00 | 16h30 | 18h00 | 19h30 | 21h00 |
 |---|---|---|---|---|
@@ -31,5 +26,7 @@ Sortie : 7h30 Mercedes A 200 d (Ryan Khemir). À venir :
 Toutes des voitures jamais montrées (pas de boucle). Seuls Kia La Louvière, Garage Privé Wavre et Wattiez avaient des voitures publiables ce tour-ci. Sautés : SabanAuto (voiture coupée sur toutes les photos ; Taigo et 318i écartées pour écart de km avec la description), Salaz Motors (bandeau Salaz et voiture coupée), Mons Automobiles (plus que Picanto, Trafic, EcoSport déjà écartés et un X1 dont la galerie montre d'autres garages), Ryan Khemir (A 200 D et C 220 D : 2e prix « net » TVA déductible), Garage des Chaufours (2e prix « Pour Professionnels »), MC Cars (Wagon R : photos inexploitables), Luxury Cars (seule fiche : Giulia 1978 à restaurer).
 
 Passage du 29/11 8h12 : scan 371 fiches (30 sans données structurées), 16 garages pros, aucun nouveau garage (un vendeur « Benoit Prevot » sans page pro, logo Chaufours, 5 fiches : pas ajouté) ; agenda Meta complet aujourd'hui (10/10) ; 30/11 : 10 stories programmées FB+IG ; aucun doublon avec les publications, toutes les stories à venir au stock, rien à rattraper.
+
+Passage du 29/11 14h12 : scan 372 fiches (30 sans données structurées), 17 garages pros ; nouveau garage DBDS Automotive (1 fiche, Renault Clio V 12 490 €) ajouté à garages.json avec son logo, prioritaire au prochain créneau libre (01/12) ; agenda Meta complet aujourd'hui et le 30/11 (10/10 chaque jour, FB+IG) ; aucun doublon avec les publications ; stories restantes d'aujourd'hui toutes au stock, prix inchangés ; rien à rattraper.
 
 Règles : [RULES.md](RULES.md)
