@@ -626,11 +626,12 @@
     },
     {
       "slot": "2026-12-01T12:15",
-      "garage": "sabanauto-quaregnon",
-      "listing": "https://app.woto.be/listings/kia/sportage/1f419710-7632-439a-8dc1-b66be37053bb",
-      "modele": "Kia Sportage Black Edition",
+      "garage": "mons-automobiles",
+      "listing": "https://app.woto.be/listings/ford/ecosport/7c9feba9-7b9b-4b77-a10c-817827c9c4c2",
+      "modele": "Ford EcoSport 1.0 EcoBoost Titanium",
       "status": "reserve",
-      "prix": 17990
+      "prix": 8499,
+      "note": "Kia Sportage SabanAuto écartée : toutes les photos SabanAuto trop serrées, voiture coupée"
     },
     {
       "slot": "2026-12-01T17:00",
@@ -653,11 +654,11 @@
     {
       "slot": "2026-12-01T21:30",
       "garage": "wattiez-motors-srl",
-      "listing": "https://app.woto.be/listings/citroen/berlingo/6dbc59b7-9c1e-4fa3-8290-45928444dd89",
-      "modele": "Citroën Berlingo 1.6i Multiplace",
+      "listing": "https://app.woto.be/utilitaires/citroen/berlingo/715cac82-0e3c-4324-a5f8-ce0debbf6be1",
+      "modele": "Citroën Berlingo 1.6 HDi Utilitaire",
       "status": "reserve",
-      "prix": 5699,
-      "note": "Grand C4 Picasso écartée : photos retouchées, aspect image générée"
+      "prix": 5999,
+      "note": "Grand C4 Picasso (photos retouchées) puis Berlingo Multiplace (voiture coupée) écartés"
     }
   ]
 }
