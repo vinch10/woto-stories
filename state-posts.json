@@ -691,19 +691,19 @@
     },
     {
       "slot": "2026-12-02T19:30",
-      "garage": "sabanauto-quaregnon",
-      "listing": "https://app.woto.be/listings/bmw/x3/b491e892-f686-4db9-9f85-632158038562",
-      "modele": "BMW X3 xDrive20d Pack M",
-      "status": "reserve",
-      "prix": 31990
-    },
-    {
-      "slot": "2026-12-02T21:30",
       "garage": "salaz-motors",
       "listing": "https://app.woto.be/listings/bmw/118/d4fc65c7-a274-49cf-8627-b12dac0cc286",
       "modele": "BMW 118d Pack M",
       "status": "reserve",
       "prix": 19990
+    },
+    {
+      "slot": "2026-12-02T21:30",
+      "garage": "garage-des-chaufours",
+      "listing": "https://app.woto.be/listings/audi/q5/cac81484-c144-42f1-b49e-2c0cb3997c8b",
+      "modele": "Audi Q5 Sportback 40 TFSI quattro S line",
+      "status": "reserve",
+      "prix": 36999
     }
   ]
 }
