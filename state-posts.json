@@ -580,7 +580,8 @@
       "modele": "BMW 116d",
       "status": "programme_fb_ig",
       "prix": 8490,
-      "boucle": true
+      "boucle": true,
+      "comment": "ok"
     },
     {
       "slot": "2026-11-30T12:15",
