@@ -5,12 +5,12 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Lundi 30 novembre
 
-7h30 (BMW 116d, PP Auto) sorti. Restent :
+7h30 (BMW 116d, PP Auto) et 12h15 (Maserati Ghibli, Luxury Cars Center By Alfonso) sortis. Restent :
 
-| 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|
-| <img src="posts/2026-11-30/woto-maserati-ghibli-12h15-fb.jpg" width="160"> | <img src="posts/2026-11-30/woto-vw-golf-sportsvan-17h-fb.jpg" width="160"> | <img src="posts/2026-11-30/woto-kia-sportage-19h30-fb.jpg" width="160"> | <img src="posts/2026-11-30/woto-suzuki-alto-21h30-fb.jpg" width="160"> |
-| Maserati Ghibli 2.0 V6 Biturbo, Luxury Cars Center By Alfonso (24 999 €, boucle) | Volkswagen Golf Sportsvan 1.0 TSI, Auto Vedette & Fils (12 990 €, boucle) | Kia Sportage 1.7 CRDi, Cardoen Mons (12 999 €, boucle) | Suzuki Alto 1.0, MC Cars (2 850 €) |
+| 17h | 19h30 | 21h30 |
+|---|---|---|
+| <img src="posts/2026-11-30/woto-vw-golf-sportsvan-17h-fb.jpg" width="160"> | <img src="posts/2026-11-30/woto-kia-sportage-19h30-fb.jpg" width="160"> | <img src="posts/2026-11-30/woto-suzuki-alto-21h30-fb.jpg" width="160"> |
+| Volkswagen Golf Sportsvan 1.0 TSI, Auto Vedette & Fils (12 990 €, boucle) | Kia Sportage 1.7 CRDi, Cardoen Mons (12 999 €, boucle) | Suzuki Alto 1.0, MC Cars (2 850 €) |
 
 ## Mardi 1er décembre
 
