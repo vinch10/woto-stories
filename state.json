@@ -946,70 +946,80 @@
       "garage": "124ae3d7-dc48-4b11-ad60-4ff75f865af8",
       "listing": "https://www.woto.be/listings/renault/clio/b99ccebc-1ea7-452b-96b2-51fc70ea5568",
       "slot": "2026-12-01T07:30",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "5e photo (vue avant), photos portrait recadrées en paysage ; DBDS Automotive, nouveau garage du 29/11"
     },
     {
       "channel": "meta_sticker",
       "garage": "kia-la-louvire-motors",
       "listing": "https://www.woto.be/listings/kia/sportage/65fc48e0-1ebd-4220-a52f-6f042f08bf64",
       "slot": "2026-12-01T09:00",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "1re photo (vitrine Kia)"
     },
     {
       "channel": "meta_sticker",
       "garage": "garage-priv-wavre",
       "listing": "https://www.woto.be/listings/mercedes-benz/a-200/3940535e-a9d9-47dc-8c99-43674490c2b7",
       "slot": "2026-12-01T10:30",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "2e photo (1re avec cadre jaune Garage Privé)"
     },
     {
       "channel": "meta_sticker",
       "garage": "kia-la-louvire-motors",
       "listing": "https://www.woto.be/listings/kia/rio/8307b61f-3b3d-4a49-a758-a999e7654147",
       "slot": "2026-12-01T12:00",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "1re photo (vitrine Kia) ; Wattiez écarté ce tour : XC60 « export ou marchand », 218 (galerie avec photo Chaufours), Grand C4 Picasso (photos trop étroites), Berlingo (sticker masquerait la voiture), Punto Evo (bruit moteur)"
     },
     {
       "channel": "meta_sticker",
       "garage": "garage-priv-wavre",
       "listing": "https://www.woto.be/listings/mini/cooper-s-clubman/ea4aec9d-96c8-4195-a003-833e2505140e",
       "slot": "2026-12-01T13:30",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "2e photo (1re avec cadre jaune Garage Privé)"
     },
     {
       "channel": "meta_sticker",
       "garage": "kia-la-louvire-motors",
       "listing": "https://www.woto.be/listings/kia/ceed/6715dff9-210a-48a8-9e8b-869cd95bdafd",
       "slot": "2026-12-01T15:00",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "1re photo (vitrine Kia), sticker abaissé sous la voiture"
     },
     {
       "channel": "meta_sticker",
       "garage": "garage-priv-wavre",
       "listing": "https://www.woto.be/listings/skoda/karoq/7405d69b-9be1-4bf6-aeb4-94f6afa5cf8c",
       "slot": "2026-12-01T16:30",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "2e photo (1re avec cadre jaune Garage Privé)"
     },
     {
       "channel": "meta_sticker",
       "garage": "kia-la-louvire-motors",
       "listing": "https://www.woto.be/listings/citroen/c4-cactus/7d5ce515-7fdf-4523-879b-1aed0d467683",
       "slot": "2026-12-01T18:00",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "1re photo (vitrine Kia)"
     },
     {
       "channel": "meta_sticker",
       "garage": "garage-priv-wavre",
       "listing": "https://www.woto.be/listings/volkswagen/touran/8264f1b6-6a00-411d-b7ba-ec9e433d8971",
       "slot": "2026-12-01T19:30",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "2e photo (1re avec cadre jaune Garage Privé)"
     },
     {
       "channel": "meta_sticker",
       "garage": "kia-la-louvire-motors",
       "listing": "https://www.woto.be/listings/kia/picanto/1f72f42e-f65c-496f-9c29-cd6f181521e0",
       "slot": "2026-12-01T21:00",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "note": "1re photo (vitrine Kia)"
     }
   ]
 }
