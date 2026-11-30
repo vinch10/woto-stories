@@ -1011,7 +1011,8 @@
       "listing": "https://www.woto.be/listings/volkswagen/touran/8264f1b6-6a00-411d-b7ba-ec9e433d8971",
       "slot": "2026-12-01T19:30",
       "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
+      "note": "2e photo (1re avec cadre jaune Garage Privé)",
+      "note_passage_30_11_14h": "IG en double : story IG supplémentaire programmée par erreur le 30/11 vers 14h45 (l'agenda Meta n'affichait pas la story IG du matin ; la liste Contenu > Stories > Planifié la montre). À supprimer à la main : une des deux stories IG de ce créneau."
     },
     {
       "channel": "meta_sticker",
@@ -1019,7 +1020,8 @@
       "listing": "https://www.woto.be/listings/kia/picanto/1f72f42e-f65c-496f-9c29-cd6f181521e0",
       "slot": "2026-12-01T21:00",
       "status": "programme_fb_ig",
-      "note": "1re photo (vitrine Kia)"
+      "note": "1re photo (vitrine Kia)",
+      "note_passage_30_11_14h": "IG en double : story IG supplémentaire programmée par erreur le 30/11 vers 14h45 (l'agenda Meta n'affichait pas la story IG du matin ; la liste Contenu > Stories > Planifié la montre). À supprimer à la main : une des deux stories IG de ce créneau."
     }
   ]
 }
