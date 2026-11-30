@@ -563,7 +563,8 @@
       "listing": "https://app.woto.be/listings/skoda/scala/52a6fa08-d1fd-4506-94d5-33223bdbe2a0",
       "modele": "Škoda Scala 1.0 TSI Ambition",
       "status": "programme_fb_ig",
-      "prix": 14990
+      "prix": 14990,
+      "comment": "ok (rattrapé le 30/11 vers 9h05)"
     },
     {
       "slot": "2026-11-29T21:30",
@@ -571,7 +572,8 @@
       "listing": "https://app.woto.be/listings/mercedes-benz/c-200/e9391b33-1b09-4757-a567-93feab20b5d7",
       "modele": "Mercedes-Benz C 200 d AMG Line",
       "status": "programme_fb_ig",
-      "prix": 38999
+      "prix": 38999,
+      "comment": "ok (rattrapé le 30/11 vers 9h05)"
     },
     {
       "slot": "2026-11-30T07:30",
