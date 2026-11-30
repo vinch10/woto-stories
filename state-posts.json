@@ -664,6 +664,46 @@
       "status": "programme_fb_ig",
       "prix": 5999,
       "note": "Grand C4 Picasso (photos retouchées) puis Berlingo Multiplace (voiture coupée) écartés"
+    },
+    {
+      "slot": "2026-12-02T07:30",
+      "garage": "ryan-khemir",
+      "listing": "https://app.woto.be/listings/mercedes-benz/c-220/a7dd7fe0-68b6-41cc-9d6c-cd2f09ee8a78",
+      "modele": "Mercedes-Benz C 220 d Pack AMG",
+      "status": "reserve",
+      "prix": 49900
+    },
+    {
+      "slot": "2026-12-02T12:15",
+      "garage": "garage-priv-wavre",
+      "listing": "https://app.woto.be/listings/tesla/model-3/e7d81a3f-420f-4bc0-869a-47cdac58f078",
+      "modele": "Tesla Model 3 Performance AWD",
+      "status": "reserve",
+      "prix": 32950
+    },
+    {
+      "slot": "2026-12-02T17:00",
+      "garage": "kia-la-louvire-motors",
+      "listing": "https://app.woto.be/listings/kia/sportage/f204c1b3-3519-4335-ae91-1d42c39f8778",
+      "modele": "Kia Sportage PHEV 1.6 T-GDi AWD GT Line",
+      "status": "reserve",
+      "prix": 29890
+    },
+    {
+      "slot": "2026-12-02T19:30",
+      "garage": "sabanauto-quaregnon",
+      "listing": "https://app.woto.be/listings/bmw/x3/b491e892-f686-4db9-9f85-632158038562",
+      "modele": "BMW X3 xDrive20d Pack M",
+      "status": "reserve",
+      "prix": 31990
+    },
+    {
+      "slot": "2026-12-02T21:30",
+      "garage": "salaz-motors",
+      "listing": "https://app.woto.be/listings/bmw/118/d4fc65c7-a274-49cf-8627-b12dac0cc286",
+      "modele": "BMW 118d Pack M",
+      "status": "reserve",
+      "prix": 19990
     }
   ]
 }
