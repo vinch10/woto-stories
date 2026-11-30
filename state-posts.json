@@ -612,7 +612,8 @@
       "modele": "Kia Sportage 1.7 CRDi",
       "status": "programme_fb_ig",
       "prix": 12999,
-      "boucle": true
+      "boucle": true,
+      "comment": "ok"
     },
     {
       "slot": "2026-11-30T21:30",
