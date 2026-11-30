@@ -670,7 +670,7 @@
       "garage": "ryan-khemir",
       "listing": "https://app.woto.be/listings/mercedes-benz/c-220/a7dd7fe0-68b6-41cc-9d6c-cd2f09ee8a78",
       "modele": "Mercedes-Benz C 220 d Pack AMG",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 49900
     },
     {
@@ -678,7 +678,7 @@
       "garage": "garage-priv-wavre",
       "listing": "https://app.woto.be/listings/tesla/model-3/e7d81a3f-420f-4bc0-869a-47cdac58f078",
       "modele": "Tesla Model 3 Performance AWD",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 32950
     },
     {
@@ -686,7 +686,7 @@
       "garage": "kia-la-louvire-motors",
       "listing": "https://app.woto.be/listings/kia/sportage/f204c1b3-3519-4335-ae91-1d42c39f8778",
       "modele": "Kia Sportage PHEV 1.6 T-GDi AWD GT Line",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 29890
     },
     {
@@ -694,7 +694,7 @@
       "garage": "salaz-motors",
       "listing": "https://app.woto.be/listings/bmw/118/d4fc65c7-a274-49cf-8627-b12dac0cc286",
       "modele": "BMW 118d Pack M",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 19990
     },
     {
@@ -702,7 +702,7 @@
       "garage": "garage-des-chaufours",
       "listing": "https://app.woto.be/listings/audi/q5/cac81484-c144-42f1-b49e-2c0cb3997c8b",
       "modele": "Audi Q5 Sportback 40 TFSI quattro S line",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 36999
     }
   ]
