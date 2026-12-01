@@ -715,7 +715,7 @@
       "garage": "luxury-cars-center-by-alfonso",
       "listing": "https://app.woto.be/listings/porsche/911/29174c5d-b83f-422a-ab71-3e051e9159af",
       "modele": "Porsche 911 Targa Carrera Turbo Look Gemballa",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 74999,
       "boucle": true
     },
@@ -724,7 +724,7 @@
       "garage": "cardoen-mons",
       "listing": "https://app.woto.be/listings/dacia/sandero/a02be491-6f79-4e5b-8ded-3d9b73e59cc6",
       "modele": "Dacia Sandero Stepway 1.5 Blue dCi",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 9499,
       "boucle": true
     },
@@ -733,7 +733,7 @@
       "garage": "bcs-franzese",
       "listing": "https://app.woto.be/listings/bmw/m4/3381a3db-6fe8-4d74-bdca-c7f81c107641",
       "modele": "BMW M4 Coupé Pack Carbone",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 75990,
       "boucle": true,
       "note": "BMW 318i SabanAuto écartée (aucune photo voiture entière), Wagon R MC Cars et Mons Automobiles écartés (galeries d'autres voitures)"
@@ -743,7 +743,7 @@
       "garage": "auto-vedette-fils-srl",
       "listing": "https://app.woto.be/listings/kia/sorento/d71000d7-5c17-4859-ae1b-8ad49f3f900f",
       "modele": "Kia Sorento 2.2 CRDi AWD 7 places",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 23990,
       "boucle": true
     },
@@ -752,7 +752,7 @@
       "garage": "ppauto",
       "listing": "https://app.woto.be/listings/renault/twingo/6a12acf9-3302-4c55-86c3-3e729691a230",
       "modele": "Renault Twingo 1.2 LEV Helios",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 4999,
       "boucle": true
     }
