@@ -730,11 +730,13 @@
     },
     {
       "slot": "2026-12-03T17:00",
-      "garage": "sabanauto-quaregnon",
-      "listing": "https://app.woto.be/listings/bmw/318/0873fe52-0e7d-4630-bac0-1c5f141ad5a8",
-      "modele": "BMW 318i Pack M",
+      "garage": "bcs-franzese",
+      "listing": "https://app.woto.be/listings/bmw/m4/3381a3db-6fe8-4d74-bdca-c7f81c107641",
+      "modele": "BMW M4 Coupé Pack Carbone",
       "status": "reserve",
-      "prix": 27990
+      "prix": 75990,
+      "boucle": true,
+      "note": "BMW 318i SabanAuto écartée (aucune photo voiture entière), Wagon R MC Cars et Mons Automobiles écartés (galeries d'autres voitures)"
     },
     {
       "slot": "2026-12-03T19:30",
