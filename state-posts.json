@@ -661,7 +661,8 @@
       "modele": "Mercedes-Benz CLA 180 AMG Line",
       "status": "programme_fb_ig",
       "prix": 31990,
-      "boucle": true
+      "boucle": true,
+      "comment": "ok"
     },
     {
       "slot": "2026-12-01T21:30",
