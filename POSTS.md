@@ -5,12 +5,12 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Mardi 1er décembre
 
-7h30 (Mercedes-AMG A 45, BCS Franzese) sorti. Restent :
+7h30 (Mercedes-AMG A 45, BCS Franzese) et 12h15 (Ford EcoSport, Mons Automobiles) sortis. Restent :
 
-| 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|
-| <img src="posts/2026-12-01/woto-ford-ecosport-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-01/woto-bmw-318d-17h-fb.jpg" width="160"> | <img src="posts/2026-12-01/woto-mercedes-cla-180-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-01/woto-citroen-berlingo-21h30-fb.jpg" width="160"> |
-| Ford EcoSport 1.0 EcoBoost, Mons Automobiles (8 499 €) | BMW 318d, Grs Auto (17 490 €, boucle) | Mercedes-Benz CLA 180, DSH Cars (31 990 €, boucle) | Citroën Berlingo 1.6 HDi, Wattiez Motors (5 999 €) |
+| 17h | 19h30 | 21h30 |
+|---|---|---|
+| <img src="posts/2026-12-01/woto-bmw-318d-17h-fb.jpg" width="160"> | <img src="posts/2026-12-01/woto-mercedes-cla-180-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-01/woto-citroen-berlingo-21h30-fb.jpg" width="160"> |
+| BMW 318d, Grs Auto (17 490 €, boucle) | Mercedes-Benz CLA 180, DSH Cars (31 990 €, boucle) | Citroën Berlingo 1.6 HDi, Wattiez Motors (5 999 €) |
 
 ## Mercredi 2 décembre
 
