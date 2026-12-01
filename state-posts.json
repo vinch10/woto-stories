@@ -651,7 +651,8 @@
       "modele": "BMW 318d",
       "status": "programme_fb_ig",
       "prix": 17490,
-      "boucle": true
+      "boucle": true,
+      "comment": "ok"
     },
     {
       "slot": "2026-12-01T19:30",
