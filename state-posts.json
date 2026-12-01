@@ -621,7 +621,8 @@
       "listing": "https://app.woto.be/listings/suzuki/alto/b6399188-10ff-4ebb-b591-f932b146b36e",
       "modele": "Suzuki Alto 1.0",
       "status": "programme_fb_ig",
-      "prix": 2850
+      "prix": 2850,
+      "comment": "ok"
     },
     {
       "slot": "2026-12-01T07:30",
