@@ -631,8 +631,7 @@
       "modele": "Mercedes-AMG A 45 4MATIC Edition 1",
       "status": "programme_fb_ig",
       "prix": 30990,
-      "boucle": true
-    },
+      "boucle": true, "comment": "ok"},
     {
       "slot": "2026-12-01T12:15",
       "garage": "mons-automobiles",
