@@ -1028,70 +1028,80 @@
       "garage": "officina-m-basta",
       "listing": "https://www.woto.be/listings/ford/tourneo-connect/43caa40f-47b9-4893-81f9-0515437abf73",
       "slot": "2026-12-02T07:30",
-      "status": "reserve"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/renault/clio/b5704cd5-94e4-4d34-ac46-ec975065a044",
-      "slot": "2026-12-02T09:00",
-      "status": "reserve"
+      "status": "reserve",
+      "note": "1re photo (3/4 avant), --photo-h 810 ; nouveau garage Officina M Basta (scan du 01/12)"
     },
     {
       "channel": "meta_sticker",
       "garage": "kia-la-louvire-motors",
       "listing": "https://www.woto.be/listings/kia/stonic/779758d7-fe6b-4cef-bb29-4d29b5d74824",
-      "slot": "2026-12-02T10:30",
-      "status": "reserve"
+      "slot": "2026-12-02T09:00",
+      "status": "reserve",
+      "note": "1re photo (vitrine Kia) ; Wattiez sauté : Clio Break (voiture coupée sur toutes les photos), autres déjà écartées"
     },
     {
       "channel": "meta_sticker",
       "garage": "garage-priv-wavre",
       "listing": "https://www.woto.be/listings/mini/cooper/57476c4d-b6a5-4a91-9b7a-661027f6410d",
-      "slot": "2026-12-02T12:00",
-      "status": "reserve"
+      "slot": "2026-12-02T10:30",
+      "status": "reserve",
+      "note": "2e photo (1re avec cadre jaune Garage Privé)"
     },
     {
       "channel": "meta_sticker",
       "garage": "luxury-cars-center-by-alfonso",
       "listing": "https://www.woto.be/listings/ferrari/f355/1786eed7-ea5b-4910-8390-52ac927be35e",
-      "slot": "2026-12-02T13:30",
-      "status": "reserve"
+      "slot": "2026-12-02T12:00",
+      "status": "reserve",
+      "note": "8e photo (3/4 avant), --photo-h 810"
     },
     {
       "channel": "meta_sticker",
       "garage": "bcs-franzese",
       "listing": "https://www.woto.be/listings/bmw/m3/996f8af3-f61f-4ba0-9e05-496f37ccad07",
-      "slot": "2026-12-02T15:00",
-      "status": "reserve"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "mons-automobiles",
-      "listing": "https://www.woto.be/listings/kia/picanto/329aae95-5384-419d-83c8-9f7ea927c2e8",
-      "slot": "2026-12-02T16:30",
-      "status": "reserve"
+      "slot": "2026-12-02T13:30",
+      "status": "reserve",
+      "note": "1re photo ; Mons sauté : Picanto GT Line (galerie = photos d'autres voitures), Trafic (2e prix HTVA dans le titre), X1 (déjà écarté)"
     },
     {
       "channel": "meta_sticker",
       "garage": "kia-la-louvire-motors",
       "listing": "https://www.woto.be/listings/kia/sportage/10c1c4ae-2a64-49b3-98f8-f06c87ddcb98",
-      "slot": "2026-12-02T18:00",
-      "status": "reserve"
+      "slot": "2026-12-02T15:00",
+      "status": "reserve",
+      "note": "1re photo (vitrine Kia)"
     },
     {
       "channel": "meta_sticker",
       "garage": "garage-priv-wavre",
       "listing": "https://www.woto.be/listings/mercedes-benz/c-180/18c8a3ba-ad61-43de-ab38-52effc49018e",
-      "slot": "2026-12-02T19:30",
-      "status": "reserve"
+      "slot": "2026-12-02T16:30",
+      "status": "reserve",
+      "note": "2e photo (1re avec cadre jaune Garage Privé)"
     },
     {
       "channel": "meta_sticker",
       "garage": "luxury-cars-center-by-alfonso",
       "listing": "https://www.woto.be/listings/ferrari/mondial/70c37a48-d67f-4caa-89d4-3f41ba7740c2",
+      "slot": "2026-12-02T18:00",
+      "status": "reserve",
+      "note": "1re photo ; boîte « semi automatic » sur la fiche (Valeo) : affichée « Semi-auto »"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "kia-la-louvire-motors",
+      "listing": "https://www.woto.be/listings/kia/stonic/b095cb86-73e3-4e18-a448-d38d496adfd4",
+      "slot": "2026-12-02T19:30",
+      "status": "reserve",
+      "note": "1re photo (vitrine Kia)"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "garage-priv-wavre",
+      "listing": "https://www.woto.be/listings/dacia/sandero/308d663f-8c5e-4253-8e1f-3eb952293254",
       "slot": "2026-12-02T21:00",
-      "status": "reserve"
+      "status": "reserve",
+      "note": "3e photo (1re avec cadre jaune Garage Privé)"
     }
   ]
 }
