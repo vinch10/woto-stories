@@ -104,5 +104,12 @@
     "logo": "assets/logos/dbds.png",
     "logo_box": "480x128",
     "note": "nouveau garage repéré au scan du 29/11/2026 14h (1 fiche : Renault Clio V 12 490 €), prioritaire au prochain créneau libre (01/12)"
+  },
+  "officina-m-basta": {
+    "name": "Officina M Basta",
+    "page": "https://www.woto.be/professional/officina-m-basta",
+    "logo": "assets/logos/officina-m-basta.png",
+    "logo_box": "170x170",
+    "note": "nouveau garage repéré au scan du 01/12/2026 8h (1 voiture), prioritaire"
   }
 }
