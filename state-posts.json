@@ -631,7 +631,9 @@
       "modele": "Mercedes-AMG A 45 4MATIC Edition 1",
       "status": "programme_fb_ig",
       "prix": 30990,
-      "boucle": true, "comment": "ok"},
+      "boucle": true,
+      "comment": "ok"
+    },
     {
       "slot": "2026-12-01T12:15",
       "garage": "mons-automobiles",
@@ -707,6 +709,50 @@
       "modele": "Audi Q5 Sportback 40 TFSI quattro S line",
       "status": "programme_fb_ig",
       "prix": 36999
+    },
+    {
+      "slot": "2026-12-03T07:30",
+      "garage": "luxury-cars-center-by-alfonso",
+      "listing": "https://app.woto.be/listings/porsche/911/29174c5d-b83f-422a-ab71-3e051e9159af",
+      "modele": "Porsche 911 Targa Carrera Turbo Look Gemballa",
+      "status": "reserve",
+      "prix": 74999,
+      "boucle": true
+    },
+    {
+      "slot": "2026-12-03T12:15",
+      "garage": "cardoen-mons",
+      "listing": "https://app.woto.be/listings/dacia/sandero/a02be491-6f79-4e5b-8ded-3d9b73e59cc6",
+      "modele": "Dacia Sandero Stepway 1.5 Blue dCi",
+      "status": "reserve",
+      "prix": 9499,
+      "boucle": true
+    },
+    {
+      "slot": "2026-12-03T17:00",
+      "garage": "sabanauto-quaregnon",
+      "listing": "https://app.woto.be/listings/bmw/318/0873fe52-0e7d-4630-bac0-1c5f141ad5a8",
+      "modele": "BMW 318i Pack M",
+      "status": "reserve",
+      "prix": 27990
+    },
+    {
+      "slot": "2026-12-03T19:30",
+      "garage": "auto-vedette-fils-srl",
+      "listing": "https://app.woto.be/listings/kia/sorento/d71000d7-5c17-4859-ae1b-8ad49f3f900f",
+      "modele": "Kia Sorento 2.2 CRDi AWD 7 places",
+      "status": "reserve",
+      "prix": 23990,
+      "boucle": true
+    },
+    {
+      "slot": "2026-12-03T21:30",
+      "garage": "ppauto",
+      "listing": "https://app.woto.be/listings/renault/twingo/6a12acf9-3302-4c55-86c3-3e729691a230",
+      "modele": "Renault Twingo 1.2 LEV Helios",
+      "status": "reserve",
+      "prix": 4999,
+      "boucle": true
     }
   ]
 }
