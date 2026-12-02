@@ -766,7 +766,7 @@
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://app.woto.be/listings/bmw/x1/61989138-16b6-449d-832b-df67ffbe0219",
       "modele": "BMW X1 sDrive18i Pack M",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 20990
     },
     {
@@ -774,7 +774,7 @@
       "garage": "grs-auto-srl",
       "listing": "https://app.woto.be/listings/ford/puma/88a34c3a-8540-4391-9ce7-3dba708d1457",
       "modele": "Ford Puma 1.0 EcoBoost mHEV Titanium",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 13990,
       "boucle": true,
       "note": "Taigo SabanAuto écarté : photos serrées, voiture coupée"
@@ -784,7 +784,7 @@
       "garage": "officina-m-basta",
       "listing": "https://app.woto.be/listings/peugeot/partner/8d360a06-94e2-45d2-8774-95354c8b15bb",
       "modele": "Peugeot Partner utilitaire",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 2390
     },
     {
@@ -792,7 +792,7 @@
       "garage": "mc-cars",
       "listing": "https://app.woto.be/listings/seat/ibiza/07348c76-3b8c-48de-959d-294ac36485bb",
       "modele": "Seat Ibiza 1.0",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 4300,
       "boucle": true
     },
@@ -801,7 +801,7 @@
       "garage": "wattiez-motors-srl",
       "listing": "https://app.woto.be/listings/renault/clio/b5704cd5-94e4-4d34-ac46-ec975065a044",
       "modele": "Renault Clio Break 1.2 Limited",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 6299,
       "note": "BMW 218 Gran Tourer écartée : seule photo extérieure coupée"
     }
