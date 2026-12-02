@@ -680,7 +680,8 @@
       "listing": "https://app.woto.be/listings/mercedes-benz/c-220/a7dd7fe0-68b6-41cc-9d6c-cd2f09ee8a78",
       "modele": "Mercedes-Benz C 220 d Pack AMG",
       "status": "programme_fb_ig",
-      "prix": 49900
+      "prix": 49900,
+      "comment": "ok"
     },
     {
       "slot": "2026-12-02T12:15",
