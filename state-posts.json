@@ -716,7 +716,8 @@
       "listing": "https://app.woto.be/listings/audi/q5/cac81484-c144-42f1-b49e-2c0cb3997c8b",
       "modele": "Audi Q5 Sportback 40 TFSI quattro S line",
       "status": "programme_fb_ig",
-      "prix": 36999
+      "prix": 36999,
+      "comment": "ok"
     },
     {
       "slot": "2026-12-03T07:30",
