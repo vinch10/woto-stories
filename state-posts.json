@@ -799,10 +799,11 @@
     {
       "slot": "2026-12-04T21:30",
       "garage": "wattiez-motors-srl",
-      "listing": "https://app.woto.be/listings/bmw/218/8f35a44b-8132-40be-89c4-e96f126d0ab5",
-      "modele": "BMW 218 Gran Tourer",
+      "listing": "https://app.woto.be/listings/renault/clio/b5704cd5-94e4-4d34-ac46-ec975065a044",
+      "modele": "Renault Clio Break 1.2 Limited",
       "status": "reserve",
-      "prix": 11799
+      "prix": 6299,
+      "note": "BMW 218 Gran Tourer écartée : seule photo extérieure coupée"
     }
   ]
 }
