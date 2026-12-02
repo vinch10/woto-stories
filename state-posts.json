@@ -771,11 +771,13 @@
     },
     {
       "slot": "2026-12-04T12:15",
-      "garage": "sabanauto-quaregnon",
-      "listing": "https://app.woto.be/listings/volkswagen/taigo/b04da09d-9f4b-4696-9506-30eadc7ed04f",
-      "modele": "Volkswagen Taigo 1.0 TSI R-Line",
+      "garage": "grs-auto-srl",
+      "listing": "https://app.woto.be/listings/ford/puma/88a34c3a-8540-4391-9ce7-3dba708d1457",
+      "modele": "Ford Puma 1.0 EcoBoost mHEV Titanium",
       "status": "reserve",
-      "prix": 26990
+      "prix": 13990,
+      "boucle": true,
+      "note": "Taigo SabanAuto écarté : photos serrées, voiture coupée"
     },
     {
       "slot": "2026-12-04T17:00",
