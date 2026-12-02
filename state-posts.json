@@ -760,6 +760,47 @@
       "status": "programme_fb_ig",
       "prix": 4999,
       "boucle": true
+    },
+    {
+      "slot": "2026-12-04T07:30",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://app.woto.be/listings/bmw/x1/61989138-16b6-449d-832b-df67ffbe0219",
+      "modele": "BMW X1 sDrive18i Pack M",
+      "status": "reserve",
+      "prix": 20990
+    },
+    {
+      "slot": "2026-12-04T12:15",
+      "garage": "sabanauto-quaregnon",
+      "listing": "https://app.woto.be/listings/volkswagen/taigo/b04da09d-9f4b-4696-9506-30eadc7ed04f",
+      "modele": "Volkswagen Taigo 1.0 TSI R-Line",
+      "status": "reserve",
+      "prix": 26990
+    },
+    {
+      "slot": "2026-12-04T17:00",
+      "garage": "officina-m-basta",
+      "listing": "https://app.woto.be/listings/peugeot/partner/8d360a06-94e2-45d2-8774-95354c8b15bb",
+      "modele": "Peugeot Partner utilitaire",
+      "status": "reserve",
+      "prix": 2390
+    },
+    {
+      "slot": "2026-12-04T19:30",
+      "garage": "mc-cars",
+      "listing": "https://app.woto.be/listings/seat/ibiza/07348c76-3b8c-48de-959d-294ac36485bb",
+      "modele": "Seat Ibiza 1.0",
+      "status": "reserve",
+      "prix": 4300,
+      "boucle": true
+    },
+    {
+      "slot": "2026-12-04T21:30",
+      "garage": "wattiez-motors-srl",
+      "listing": "https://app.woto.be/listings/bmw/218/8f35a44b-8132-40be-89c4-e96f126d0ab5",
+      "modele": "BMW 218 Gran Tourer",
+      "status": "reserve",
+      "prix": 11799
     }
   ]
 }
