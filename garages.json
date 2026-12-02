@@ -111,5 +111,12 @@
     "logo": "assets/logos/officina-m-basta.png",
     "logo_box": "230x230",
     "note": "nouveau garage repéré au scan du 01/12/2026 8h (1 voiture), prioritaire"
+  },
+  "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5": {
+    "name": "Siyam Cars",
+    "page": "https://app.woto.be/professional/cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+    "logo": "assets/logos/siyam-cars.png",
+    "logo_box": "480x180",
+    "note": "nouveau garage repéré au scan du 02/12/2026 8h (75 voitures), prioritaire"
   }
 }
