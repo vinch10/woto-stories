@@ -689,7 +689,8 @@
       "listing": "https://app.woto.be/listings/tesla/model-3/e7d81a3f-420f-4bc0-869a-47cdac58f078",
       "modele": "Tesla Model 3 Performance AWD",
       "status": "programme_fb_ig",
-      "prix": 32950
+      "prix": 32950,
+      "comment": "ok"
     },
     {
       "slot": "2026-12-02T17:00",
