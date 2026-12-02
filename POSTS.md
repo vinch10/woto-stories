@@ -24,4 +24,4 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
 | <img src="posts/2026-12-04/woto-bmw-x1-7h30-fb.jpg" width="160"> | <img src="posts/2026-12-04/woto-ford-puma-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-04/woto-peugeot-partner-17h-fb.jpg" width="160"> | <img src="posts/2026-12-04/woto-seat-ibiza-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-04/woto-renault-clio-break-21h30-fb.jpg" width="160"> |
-| BMW X1 sDrive18i Pack M, Siyam Cars (20 990 €, nouveau garage) | Ford Puma 1.0 EcoBoost, Grs Auto (13 990 €, boucle) | Peugeot Partner utilitaire, Officina M Basta (2 390 €) | Seat Ibiza 1.0, MC Cars (4 300 €, boucle) | Renault Clio Break 1.2, Wattiez Motors (6 299 €) |
+| BMW X1 sDrive18i Pack M, Siyam Cars (20 990 €, nouveau garage) | Ford Puma 1.0 EcoBoost, Grs Auto (13 990 €, boucle) | Peugeot Partner utilitaire, Officina M Basta (2 390 €) | Seat Ibiza 1.0, MC Cars (4 300 €, boucle) | Renault Clio Break 1.2, Wattiez Motors (6 299 €) ⚠️ fiche retirée de Woto au scan du 02/12 15h47 |
