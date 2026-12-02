@@ -707,7 +707,8 @@
       "listing": "https://app.woto.be/listings/bmw/118/d4fc65c7-a274-49cf-8627-b12dac0cc286",
       "modele": "BMW 118d Pack M",
       "status": "programme_fb_ig",
-      "prix": 19990
+      "prix": 19990,
+      "comment": "ok"
     },
     {
       "slot": "2026-12-02T21:30",
