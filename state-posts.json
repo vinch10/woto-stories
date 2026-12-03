@@ -726,7 +726,8 @@
       "modele": "Porsche 911 Targa Carrera Turbo Look Gemballa",
       "status": "programme_fb_ig",
       "prix": 74999,
-      "boucle": true
+      "boucle": true,
+      "comment": "ok"
     },
     {
       "slot": "2026-12-03T12:15",
