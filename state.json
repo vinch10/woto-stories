@@ -1208,90 +1208,100 @@
       "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
       "listing": "https://www.woto.be/listings/volkswagen/golf/062d5532-d874-49bc-844f-3d27490e1073",
       "slot": "2026-12-04T07:30",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 14799,
-      "modele": "Volkswagen Golf"
+      "modele": "Volkswagen Golf",
+      "note": "2e photo (profil), --photo-h 810 ; nouveau garage Niya Cars (scan du 03/12, 13 voitures)"
     },
     {
       "channel": "meta_sticker",
       "garage": "safety-motors",
       "listing": "https://www.woto.be/listings/volvo/v60/d131b766-5547-43fa-a374-8b0f475b5c42",
       "slot": "2026-12-04T09:00",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 18000,
-      "modele": "Volvo V60"
+      "modele": "Volvo V60",
+      "note": "8e photo (3/4 arrière), --photo-h 810 ; GTI et CLA Safety écartés (voiture coupée sur toutes les photos)"
     },
     {
       "channel": "meta_sticker",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://www.woto.be/listings/peugeot/3008/0cba352f-87d6-4ac8-862d-0af69729a63d",
       "slot": "2026-12-04T10:30",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 15990,
-      "modele": "Peugeot 3008"
+      "modele": "Peugeot 3008",
+      "note": "7e photo (3/4 avant)"
     },
     {
       "channel": "meta_sticker",
       "garage": "wattiez-motors-srl",
       "listing": "https://www.woto.be/listings/audi/a4/fa926323-883c-4916-8d5d-723afeb4c0d6",
       "slot": "2026-12-04T12:00",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 10499,
-      "modele": "Audi A4"
+      "modele": "Audi A4",
+      "note": "3e photo (3/4 avant), --photo-h 810 ; km = champ fiche (pas de km dans la description)"
     },
     {
       "channel": "meta_sticker",
       "garage": "grs-auto-srl",
       "listing": "https://www.woto.be/listings/ford/kuga/3a072118-693a-4198-9396-d57cd8934a0a",
       "slot": "2026-12-04T13:30",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 13790,
-      "modele": "Ford Kuga"
+      "modele": "Ford Kuga",
+      "note": "2e photo (3/4 avant) ; km certifié Car-Pass identique à la fiche"
     },
     {
       "channel": "meta_sticker",
       "garage": "kia-la-louvire-motors",
       "listing": "https://www.woto.be/listings/kia/stonic/20836dd4-5574-4733-96ad-ff48a29800e8",
       "slot": "2026-12-04T15:00",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 14490,
-      "modele": "Kia Stonic"
+      "modele": "Kia Stonic",
+      "note": "1re photo (vitrine Kia)"
     },
     {
       "channel": "meta_sticker",
       "garage": "garage-priv-wavre",
       "listing": "https://www.woto.be/listings/renault/grand-scenic/bcf9fd77-78e5-41f0-a519-7cb386fed308",
       "slot": "2026-12-04T16:30",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 5000,
-      "modele": "Renault Grand Scénic"
+      "modele": "Renault Grand Scénic",
+      "note": "2e photo (1re avec cadre jaune Garage Privé)"
     },
     {
       "channel": "meta_sticker",
       "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
       "listing": "https://www.woto.be/listings/bmw/x2/297040ef-e8c2-4854-881c-a6d3d0f56fb4",
       "slot": "2026-12-04T18:00",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 18599,
-      "modele": "BMW X2"
+      "modele": "BMW X2",
+      "note": "6e photo (profil), --photo-h 810 ; Octavia Niya écartée (voiture coupée)"
     },
     {
       "channel": "meta_sticker",
       "garage": "kia-la-louvire-motors",
       "listing": "https://www.woto.be/listings/kia/picanto/2a8ea53e-cb24-4c08-97b6-c42c5766b333",
       "slot": "2026-12-04T19:30",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 11890,
-      "modele": "Kia Picanto"
+      "modele": "Kia Picanto",
+      "note": "1re photo (vitrine Kia)"
     },
     {
       "channel": "meta_sticker",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://www.woto.be/listings/audi/a3/16c6a3ce-a1f7-488c-85df-68bafb9cd573",
       "slot": "2026-12-04T21:00",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 16490,
-      "modele": "Audi A3"
+      "modele": "Audi A3",
+      "note": "1re photo (3/4 avant) ; tour : Mons sauté (418 Gran Coupé « offre réservée aux professionnels »), Chaufours (2e prix « Pour Professionnels »), SabanAuto (voiture coupée), Salaz (bandeau), Ryan Khemir, MC Cars, Luxury (déjà écartées)"
     }
   ]
 }
