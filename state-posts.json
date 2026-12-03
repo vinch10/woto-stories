@@ -841,11 +841,12 @@
     },
     {
       "slot": "2026-12-05T19:30",
-      "garage": "safety-motors",
-      "listing": "https://app.woto.be/listings/volkswagen/golf-gti/2fb5077c-d967-4727-8e24-ee13b086958b",
-      "modele": "Volkswagen Golf GTI Performance DSG",
+      "garage": "salaz-motors",
+      "listing": "https://app.woto.be/listings/peugeot/308/2c699aea-1648-48a0-895f-8b2e8b462324",
+      "modele": "Peugeot 308 1.5 BlueHDi Active Pack Auto",
       "status": "reserve",
-      "prix": 19750
+      "prix": 17490,
+      "note": "nouvel arrivage (publiée le 29/11) ; Safety Motors sauté : photos panoramiques, Golf GTI, Tesla, Sportage, GLC toujours coupés"
     },
     {
       "slot": "2026-12-05T21:30",
