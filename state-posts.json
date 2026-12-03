@@ -810,6 +810,47 @@
       "prix": 6299,
       "note": "BMW 218 Gran Tourer écartée : seule photo extérieure coupée",
       "alerte_stock": "fiche introuvable (404) au scan du 02/12/2026 15h47 : vendue ou retirée ? publication laissée en place, à décider par Vincent"
+    },
+    {
+      "slot": "2026-12-05T07:30",
+      "garage": "dsh-cars",
+      "listing": "https://app.woto.be/listings/bmw/m2/ab5dee60-35fc-47a6-a4de-f44eb4b2e32d",
+      "modele": "BMW M2 Coupé G87",
+      "status": "reserve",
+      "prix": 57990,
+      "boucle": true
+    },
+    {
+      "slot": "2026-12-05T12:15",
+      "garage": "mons-automobiles",
+      "listing": "https://app.woto.be/listings/kia/picanto/329aae95-5384-419d-83c8-9f7ea927c2e8",
+      "modele": "Kia Picanto 1.2 GT Line",
+      "status": "reserve",
+      "prix": 16499
+    },
+    {
+      "slot": "2026-12-05T17:00",
+      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+      "listing": "https://app.woto.be/listings/skoda/octavia/9bbd6984-fe5b-4503-b919-a5f6cb234a8f",
+      "modele": "Skoda Octavia 1.0 TSI Ambition",
+      "status": "reserve",
+      "prix": 12499
+    },
+    {
+      "slot": "2026-12-05T19:30",
+      "garage": "safety-motors",
+      "listing": "https://app.woto.be/listings/volkswagen/golf-gti/2fb5077c-d967-4727-8e24-ee13b086958b",
+      "modele": "Volkswagen Golf GTI Performance DSG",
+      "status": "reserve",
+      "prix": 19750
+    },
+    {
+      "slot": "2026-12-05T21:30",
+      "garage": "sabanauto-quaregnon",
+      "listing": "https://app.woto.be/listings/bmw/x3/b491e892-f686-4db9-9f85-632158038562",
+      "modele": "BMW X3 xDrive20d Pack M",
+      "status": "reserve",
+      "prix": 31990
     }
   ]
 }
