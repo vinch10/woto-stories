@@ -767,7 +767,8 @@
       "modele": "Renault Twingo 1.2 LEV Helios",
       "status": "programme_fb_ig",
       "prix": 4999,
-      "boucle": true
+      "boucle": true,
+      "comment": "ok"
     },
     {
       "slot": "2026-12-04T07:30",
