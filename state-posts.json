@@ -818,15 +818,18 @@
       "modele": "BMW M2 Coupé G87",
       "status": "reserve",
       "prix": 57990,
-      "boucle": true
+      "boucle": true,
+      "note": "prix de la fiche 57 990 € (la description dit 58 990 €)"
     },
     {
       "slot": "2026-12-05T12:15",
       "garage": "mons-automobiles",
-      "listing": "https://app.woto.be/listings/kia/picanto/329aae95-5384-419d-83c8-9f7ea927c2e8",
-      "modele": "Kia Picanto 1.2 GT Line",
+      "listing": "https://app.woto.be/listings/abarth/595c/23fb3f9b-a906-46f7-9d3c-0a41a6a1f8dc",
+      "modele": "Abarth 595C 1.4 T-Jet Pista",
       "status": "reserve",
-      "prix": 16499
+      "prix": 11999,
+      "boucle": true,
+      "note": "Picanto GT Line écartée : galerie avec d'autres voitures"
     },
     {
       "slot": "2026-12-05T17:00",
@@ -846,11 +849,12 @@
     },
     {
       "slot": "2026-12-05T21:30",
-      "garage": "sabanauto-quaregnon",
-      "listing": "https://app.woto.be/listings/bmw/x3/b491e892-f686-4db9-9f85-632158038562",
-      "modele": "BMW X3 xDrive20d Pack M",
+      "garage": "ryan-khemir",
+      "listing": "https://app.woto.be/listings/mercedes-benz/gle-350/a830f2b0-8837-464b-8b86-afb2a4f900fd",
+      "modele": "Mercedes-Benz GLE 350 de 4MATIC PHEV AMG",
       "status": "reserve",
-      "prix": 31990
+      "prix": 44900,
+      "note": "SabanAuto sauté : X3, A5, X-Class, Sportage, XC60, Mini, toutes les photos coupent la voiture"
     }
   ]
 }
