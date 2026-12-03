@@ -18,7 +18,8 @@ Créneaux, heure de Bruxelles : 7h30, 12h15, 17h00, 19h30 et 21h30, tous les jou
 
 ## Boucle sans fin (règle de Vincent du 23 novembre 2026)
 - La diffusion ne s'arrête jamais. Priorité 1 : les voitures jamais montrées (ni dans `state.json`, ni dans `state-posts.json`), et parmi elles les nouveaux arrivages repérés au scan, en premier.
-- Quand il n'y a plus aucune voiture jamais montrée, on recommence la boucle : une voiture déjà montrée redevient possible, en prenant celle dont la dernière apparition (story ou publication) est la plus ancienne. Elle doit toujours être au stock, au même prix ou au nouveau prix affiché sur la fiche.
+- Pas de doublon tant qu'il reste au stock une voiture jamais montrée, tous garages confondus (rappel de Vincent du 3 décembre 2026, après la BMW M2 DSH reprogrammée) : un garage qui n'a plus de voiture jamais montrée est sauté dans le tour, on ne le fait pas passer en boucle.
+- Quand il n'y a plus aucune voiture jamais montrée dans tout le stock, on recommence la boucle : une voiture déjà montrée redevient possible, en prenant celle dont la dernière apparition (story ou publication) est la plus ancienne. Elle doit toujours être au stock, au même prix ou au nouveau prix affiché sur la fiche.
 - Même en boucle, une voiture ne repasse pas si elle est apparue (story ou publication) dans les 7 derniers jours, et jamais deux fois le même jour.
 - Les nouveaux arrivages restent toujours prioritaires, même au milieu d'une boucle.
 - Ne jamais laisser un créneau vide faute de voiture « neuve » : on passe à la boucle.
