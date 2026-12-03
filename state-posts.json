@@ -757,7 +757,8 @@
       "modele": "Kia Sorento 2.2 CRDi AWD 7 places",
       "status": "programme_fb_ig",
       "prix": 23990,
-      "boucle": true
+      "boucle": true,
+      "comment": "ok"
     },
     {
       "slot": "2026-12-03T21:30",
