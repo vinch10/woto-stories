@@ -1202,6 +1202,96 @@
       "prix": 3900,
       "modele": "Nissan Qashqai",
       "note": "3e photo (3/4 avant), --photo-h 810 ; description vide sur la fiche"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+      "listing": "https://www.woto.be/listings/volkswagen/golf/062d5532-d874-49bc-844f-3d27490e1073",
+      "slot": "2026-12-04T07:30",
+      "status": "reserve",
+      "prix": 14799,
+      "modele": "Volkswagen Golf"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "safety-motors",
+      "listing": "https://www.woto.be/listings/volkswagen/golf-gti/2fb5077c-d967-4727-8e24-ee13b086958b",
+      "slot": "2026-12-04T09:00",
+      "status": "reserve",
+      "prix": 19750,
+      "modele": "Volkswagen Golf GTI"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://www.woto.be/listings/peugeot/3008/0cba352f-87d6-4ac8-862d-0af69729a63d",
+      "slot": "2026-12-04T10:30",
+      "status": "reserve",
+      "prix": 15990,
+      "modele": "Peugeot 3008"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "wattiez-motors-srl",
+      "listing": "https://www.woto.be/listings/audi/a4/fa926323-883c-4916-8d5d-723afeb4c0d6",
+      "slot": "2026-12-04T12:00",
+      "status": "reserve",
+      "prix": 10499,
+      "modele": "Audi A4"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "grs-auto-srl",
+      "listing": "https://www.woto.be/listings/ford/kuga/3a072118-693a-4198-9396-d57cd8934a0a",
+      "slot": "2026-12-04T13:30",
+      "status": "reserve",
+      "prix": 13790,
+      "modele": "Ford Kuga"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "kia-la-louvire-motors",
+      "listing": "https://www.woto.be/listings/kia/stonic/20836dd4-5574-4733-96ad-ff48a29800e8",
+      "slot": "2026-12-04T15:00",
+      "status": "reserve",
+      "prix": 14490,
+      "modele": "Kia Stonic"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "garage-priv-wavre",
+      "listing": "https://www.woto.be/listings/renault/grand-scenic/bcf9fd77-78e5-41f0-a519-7cb386fed308",
+      "slot": "2026-12-04T16:30",
+      "status": "reserve",
+      "prix": 5000,
+      "modele": "Renault Grand Scénic"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+      "listing": "https://www.woto.be/listings/skoda/octavia/9bbd6984-fe5b-4503-b919-a5f6cb234a8f",
+      "slot": "2026-12-04T18:00",
+      "status": "reserve",
+      "prix": 12499,
+      "modele": "Škoda Octavia"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "safety-motors",
+      "listing": "https://www.woto.be/listings/mercedes-benz/cla-180/4582e17a-e821-4237-bcf6-d5aaf78d9ad3",
+      "slot": "2026-12-04T19:30",
+      "status": "reserve",
+      "prix": 23750,
+      "modele": "Mercedes CLA 180"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://www.woto.be/listings/audi/a3/16c6a3ce-a1f7-488c-85df-68bafb9cd573",
+      "slot": "2026-12-04T21:00",
+      "status": "reserve",
+      "prix": 16490,
+      "modele": "Audi A3"
     }
   ]
 }
