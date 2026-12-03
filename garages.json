@@ -125,5 +125,12 @@
     "logo": "assets/logos/safety-motors.png",
     "logo_box": "480x88",
     "note": "nouveau garage repéré au scan du 02/12/2026 15h47 (15 voitures, Thulin), prioritaire"
+  },
+  "a22d1a8b-05df-425d-a217-94aee452fb37": {
+    "name": "Niya Cars",
+    "page": "https://app.woto.be/professional/a22d1a8b-05df-425d-a217-94aee452fb37",
+    "logo": "assets/logos/niya-cars.png",
+    "logo_box": "300x170",
+    "note": "nouveau garage repéré au scan du 03/12/2026 8h (13 voitures), prioritaire"
   }
 }

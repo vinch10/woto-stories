@@ -1215,11 +1215,11 @@
     {
       "channel": "meta_sticker",
       "garage": "safety-motors",
-      "listing": "https://www.woto.be/listings/volkswagen/golf-gti/2fb5077c-d967-4727-8e24-ee13b086958b",
+      "listing": "https://www.woto.be/listings/volvo/v60/d131b766-5547-43fa-a374-8b0f475b5c42",
       "slot": "2026-12-04T09:00",
       "status": "reserve",
-      "prix": 19750,
-      "modele": "Volkswagen Golf GTI"
+      "prix": 18000,
+      "modele": "Volvo V60"
     },
     {
       "channel": "meta_sticker",
@@ -1269,20 +1269,20 @@
     {
       "channel": "meta_sticker",
       "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
-      "listing": "https://www.woto.be/listings/skoda/octavia/9bbd6984-fe5b-4503-b919-a5f6cb234a8f",
+      "listing": "https://www.woto.be/listings/bmw/x2/297040ef-e8c2-4854-881c-a6d3d0f56fb4",
       "slot": "2026-12-04T18:00",
       "status": "reserve",
-      "prix": 12499,
-      "modele": "Škoda Octavia"
+      "prix": 18599,
+      "modele": "BMW X2"
     },
     {
       "channel": "meta_sticker",
-      "garage": "safety-motors",
-      "listing": "https://www.woto.be/listings/mercedes-benz/cla-180/4582e17a-e821-4237-bcf6-d5aaf78d9ad3",
+      "garage": "kia-la-louvire-motors",
+      "listing": "https://www.woto.be/listings/kia/picanto/2a8ea53e-cb24-4c08-97b6-c42c5766b333",
       "slot": "2026-12-04T19:30",
       "status": "reserve",
-      "prix": 23750,
-      "modele": "Mercedes CLA 180"
+      "prix": 11890,
+      "modele": "Kia Picanto"
     },
     {
       "channel": "meta_sticker",
