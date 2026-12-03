@@ -736,7 +736,8 @@
       "modele": "Dacia Sandero Stepway 1.5 Blue dCi",
       "status": "programme_fb_ig",
       "prix": 9499,
-      "boucle": true
+      "boucle": true,
+      "comment": "ok"
     },
     {
       "slot": "2026-12-03T17:00",
