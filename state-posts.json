@@ -834,10 +834,11 @@
     {
       "slot": "2026-12-05T17:00",
       "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
-      "listing": "https://app.woto.be/listings/skoda/octavia/9bbd6984-fe5b-4503-b919-a5f6cb234a8f",
-      "modele": "Skoda Octavia 1.0 TSI Ambition",
+      "listing": "https://app.woto.be/listings/volkswagen/golf-variant/725721ae-07b3-4c63-9c75-6a7c5db11147",
+      "modele": "Volkswagen Golf SW 1.0 eTSI Life DSG",
       "status": "reserve",
-      "prix": 12499
+      "prix": 17299,
+      "note": "nouvel arrivage (publiée le 02/12) ; Octavia écartée : pare-chocs coupé sur toutes les photos"
     },
     {
       "slot": "2026-12-05T19:30",
