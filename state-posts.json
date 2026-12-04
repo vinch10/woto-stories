@@ -867,7 +867,7 @@
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://app.woto.be/listings/volkswagen/tiguan/66ef0503-82c0-4f4d-a297-59d7e032f6ea",
       "modele": "Volkswagen Tiguan 1.5 TSI Active DSG",
-      "status": "visuels_prets_non_programme",
+      "status": "programme_fb_ig",
       "prix": 22990,
       "note": "Safety Motors sauté : Golf GTI et CLA Shooting Brake, photos panoramiques, voiture toujours coupée"
     },
@@ -876,7 +876,7 @@
       "garage": "wattiez-motors-srl",
       "listing": "https://app.woto.be/listings/citroen/grand-c4-picasso/57a240ee-bf68-4ee9-87a8-b8083dbbe52e",
       "modele": "Citroën Grand C4 Picasso 1.6 THP 7 places",
-      "status": "visuels_prets_non_programme",
+      "status": "programme_fb_ig",
       "prix": 6999,
       "note": "Taigo SabanAuto écarté : photos serrées, voiture coupée"
     },
@@ -885,7 +885,7 @@
       "garage": "dsh-cars",
       "listing": "https://app.woto.be/listings/peugeot/508/8011d664-88af-4e8b-b8f7-3d7e40697f3e",
       "modele": "Peugeot 508 1.5 BlueHDi Allure",
-      "status": "visuels_prets_non_programme",
+      "status": "programme_fb_ig",
       "prix": 9490
     },
     {
@@ -893,7 +893,7 @@
       "garage": "garage-des-chaufours",
       "listing": "https://app.woto.be/listings/mercedes-benz/a-200/f68f211c-9886-4f3f-8160-bf9f69517824",
       "modele": "Mercedes-Benz A 200 AMG Line",
-      "status": "visuels_prets_non_programme",
+      "status": "programme_fb_ig",
       "prix": 32999
     },
     {
@@ -901,7 +901,7 @@
       "garage": "ppauto",
       "listing": "https://app.woto.be/listings/dacia/logan/33c6627a-0a09-453f-9bb2-7c1374d6b3d0",
       "modele": "Dacia Logan 1.2",
-      "status": "visuels_prets_non_programme",
+      "status": "programme_fb_ig",
       "prix": 3890
     }
   ]
