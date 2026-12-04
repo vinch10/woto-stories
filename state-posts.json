@@ -806,7 +806,8 @@
       "modele": "Seat Ibiza 1.0",
       "status": "programme_fb_ig",
       "prix": 4300,
-      "boucle": true
+      "boucle": true,
+      "comment": "ok"
     },
     {
       "slot": "2026-12-04T21:30",
