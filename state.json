@@ -1308,90 +1308,100 @@
       "garage": "wattiez-motors-srl",
       "listing": "https://www.woto.be/listings/opel/astra/33280cff-c8c5-4939-ade5-f5f4da2a508d",
       "slot": "2026-12-05T07:30",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 7599,
-      "modele": "Opel Astra"
+      "modele": "Opel Astra",
+      "note": "3e photo (3/4 avant), --photo-h 810"
     },
     {
       "channel": "meta_sticker",
       "garage": "grs-auto-srl",
       "listing": "https://www.woto.be/listings/fiat/500/9a09c14d-04c6-444b-9ed5-41ef79e64dc3",
       "slot": "2026-12-05T09:00",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 9490,
-      "modele": "Fiat 500"
+      "modele": "Fiat 500",
+      "note": "3e photo (3/4 avant), --photo-h 810 ; km = champ fiche (identique à la description)"
     },
     {
       "channel": "meta_sticker",
       "garage": "safety-motors",
       "listing": "https://www.woto.be/listings/mercedes-benz/glc-300/434ad042-0ce9-4d6c-b004-e791f47c6499",
       "slot": "2026-12-05T10:30",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 26900,
-      "modele": "Mercedes GLC 300"
+      "modele": "Mercedes GLC 300",
+      "note": "7e photo (3/4 arrière), --photo-h 810 ; sticker à cheval sur le bas de la photo"
     },
     {
       "channel": "meta_sticker",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://www.woto.be/listings/bmw/118/034d1f92-f0b1-44a8-a85d-6581747916b4",
       "slot": "2026-12-05T12:00",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 20790,
-      "modele": "BMW 118d"
+      "modele": "BMW 118d",
+      "note": "7e photo (3/4 avant), --photo-h 810"
     },
     {
       "channel": "meta_sticker",
       "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
       "listing": "https://www.woto.be/listings/volkswagen/passat-variant/7b9b8d1e-fbf2-49ae-91a3-5674d3cabbbf",
       "slot": "2026-12-05T13:30",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 10099,
-      "modele": "Volkswagen Passat"
+      "modele": "Volkswagen Passat",
+      "note": "2e photo (profil), --photo-h 810"
     },
     {
       "channel": "meta_sticker",
       "garage": "wattiez-motors-srl",
       "listing": "https://www.woto.be/listings/renault/modus/384ffb2d-f162-4aa2-9ae8-c41e5da441f2",
       "slot": "2026-12-05T15:00",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 3499,
-      "modele": "Renault Modus"
+      "modele": "Renault Modus",
+      "note": "3e photo (3/4 avant), --photo-h 810 ; remplace Duster SabanAuto (voiture coupée)"
     },
     {
       "channel": "meta_sticker",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://www.woto.be/listings/mercedes-benz/b-180/0a5637bd-9507-4092-8718-30c0d3c2f1ce",
       "slot": "2026-12-05T16:30",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 9490,
-      "modele": "Mercedes B 180"
+      "modele": "Mercedes B 180",
+      "note": "7e photo (3/4 avant), --photo-h 810 ; remplace Seat Mii Safety (voiture coupée)"
     },
     {
       "channel": "meta_sticker",
       "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
       "listing": "https://www.woto.be/listings/citroen/c3-aircross/6551ef84-daf9-4c5c-bb49-64348eefab22",
       "slot": "2026-12-05T18:00",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 6999,
-      "modele": "Citroën C3 Aircross"
+      "modele": "Citroën C3 Aircross",
+      "note": "2e photo (profil), --photo-h 810"
     },
     {
       "channel": "meta_sticker",
       "garage": "wattiez-motors-srl",
       "listing": "https://www.woto.be/utilitaires/citroen/berlingo/1f53e7e3-49b0-44b9-8da5-8f92a734055d",
       "slot": "2026-12-05T19:30",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 5999,
-      "modele": "Citroën Berlingo"
+      "modele": "Citroën Berlingo",
+      "note": "3e photo (3/4 avant), --photo-h 810"
     },
     {
       "channel": "meta_sticker",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://www.woto.be/listings/volkswagen/polo/10826ce7-8421-415d-8048-f000de67139e",
       "slot": "2026-12-05T21:00",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 12990,
-      "modele": "Volkswagen Polo"
+      "modele": "Volkswagen Polo",
+      "note": "7e photo (3/4 avant), --photo-h 810"
     }
   ]
 }
