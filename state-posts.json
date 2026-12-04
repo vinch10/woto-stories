@@ -863,11 +863,12 @@
     },
     {
       "slot": "2026-12-06T07:30",
-      "garage": "safety-motors",
-      "listing": "https://app.woto.be/listings/volkswagen/golf-gti/2fb5077c-d967-4727-8e24-ee13b086958b",
-      "modele": "Volkswagen Golf GTI 2.0 TSI Performance DSG",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://app.woto.be/listings/volkswagen/tiguan/66ef0503-82c0-4f4d-a297-59d7e032f6ea",
+      "modele": "Volkswagen Tiguan 1.5 TSI Active DSG",
       "status": "reserve",
-      "prix": 19750
+      "prix": 22990,
+      "note": "Safety Motors sauté : Golf GTI et CLA Shooting Brake, photos panoramiques, voiture toujours coupée"
     },
     {
       "slot": "2026-12-06T12:15",
