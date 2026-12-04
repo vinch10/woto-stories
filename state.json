@@ -1314,18 +1314,9 @@
     },
     {
       "channel": "meta_sticker",
-      "garage": "sabanauto-quaregnon",
-      "listing": "https://www.woto.be/listings/dacia/duster/157348c2-1fed-4958-bb0f-6308f3f64c22",
-      "slot": "2026-12-05T09:00",
-      "status": "reserve",
-      "prix": 12490,
-      "modele": "Dacia Duster"
-    },
-    {
-      "channel": "meta_sticker",
       "garage": "grs-auto-srl",
       "listing": "https://www.woto.be/listings/fiat/500/9a09c14d-04c6-444b-9ed5-41ef79e64dc3",
-      "slot": "2026-12-05T10:30",
+      "slot": "2026-12-05T09:00",
       "status": "reserve",
       "prix": 9490,
       "modele": "Fiat 500"
@@ -1334,7 +1325,7 @@
       "channel": "meta_sticker",
       "garage": "safety-motors",
       "listing": "https://www.woto.be/listings/mercedes-benz/glc-300/434ad042-0ce9-4d6c-b004-e791f47c6499",
-      "slot": "2026-12-05T12:00",
+      "slot": "2026-12-05T10:30",
       "status": "reserve",
       "prix": 26900,
       "modele": "Mercedes GLC 300"
@@ -1343,7 +1334,7 @@
       "channel": "meta_sticker",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://www.woto.be/listings/bmw/118/034d1f92-f0b1-44a8-a85d-6581747916b4",
-      "slot": "2026-12-05T13:30",
+      "slot": "2026-12-05T12:00",
       "status": "reserve",
       "prix": 20790,
       "modele": "BMW 118d"
@@ -1352,7 +1343,7 @@
       "channel": "meta_sticker",
       "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
       "listing": "https://www.woto.be/listings/volkswagen/passat-variant/7b9b8d1e-fbf2-49ae-91a3-5674d3cabbbf",
-      "slot": "2026-12-05T15:00",
+      "slot": "2026-12-05T13:30",
       "status": "reserve",
       "prix": 10099,
       "modele": "Volkswagen Passat"
@@ -1360,11 +1351,20 @@
     {
       "channel": "meta_sticker",
       "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/utilitaires/citroen/berlingo/1f53e7e3-49b0-44b9-8da5-8f92a734055d",
+      "listing": "https://www.woto.be/listings/renault/modus/384ffb2d-f162-4aa2-9ae8-c41e5da441f2",
+      "slot": "2026-12-05T15:00",
+      "status": "reserve",
+      "prix": 3499,
+      "modele": "Renault Modus"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "safety-motors",
+      "listing": "https://www.woto.be/listings/seat/mii/5ce8d85c-290c-4ea1-86ce-555b6053ccbe",
       "slot": "2026-12-05T16:30",
       "status": "reserve",
-      "prix": 5999,
-      "modele": "Citroën Berlingo"
+      "prix": 4300,
+      "modele": "Seat Mii"
     },
     {
       "channel": "meta_sticker",
@@ -1377,12 +1377,12 @@
     },
     {
       "channel": "meta_sticker",
-      "garage": "safety-motors",
-      "listing": "https://www.woto.be/listings/seat/mii/5ce8d85c-290c-4ea1-86ce-555b6053ccbe",
+      "garage": "wattiez-motors-srl",
+      "listing": "https://www.woto.be/utilitaires/citroen/berlingo/1f53e7e3-49b0-44b9-8da5-8f92a734055d",
       "slot": "2026-12-05T19:30",
       "status": "reserve",
-      "prix": 4300,
-      "modele": "Seat Mii"
+      "prix": 5999,
+      "modele": "Citroën Berlingo"
     },
     {
       "channel": "meta_sticker",
