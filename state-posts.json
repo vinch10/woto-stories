@@ -787,7 +787,8 @@
       "status": "programme_fb_ig",
       "prix": 13990,
       "boucle": true,
-      "note": "Taigo SabanAuto écarté : photos serrées, voiture coupée"
+      "note": "Taigo SabanAuto écarté : photos serrées, voiture coupée",
+      "comment": "ok"
     },
     {
       "slot": "2026-12-04T17:00",
