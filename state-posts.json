@@ -776,7 +776,8 @@
       "listing": "https://app.woto.be/listings/bmw/x1/61989138-16b6-449d-832b-df67ffbe0219",
       "modele": "BMW X1 sDrive18i Pack M",
       "status": "programme_fb_ig",
-      "prix": 20990
+      "prix": 20990,
+      "comment": "ok"
     },
     {
       "slot": "2026-12-04T12:15",
