@@ -860,6 +860,46 @@
       "status": "programme_fb_ig",
       "prix": 44900,
       "note": "SabanAuto sauté : X3, A5, X-Class, Sportage, XC60, Mini, toutes les photos coupent la voiture"
+    },
+    {
+      "slot": "2026-12-06T07:30",
+      "garage": "safety-motors",
+      "listing": "https://app.woto.be/listings/volkswagen/golf-gti/2fb5077c-d967-4727-8e24-ee13b086958b",
+      "modele": "Volkswagen Golf GTI 2.0 TSI Performance DSG",
+      "status": "reserve",
+      "prix": 19750
+    },
+    {
+      "slot": "2026-12-06T12:15",
+      "garage": "sabanauto-quaregnon",
+      "listing": "https://app.woto.be/listings/volkswagen/taigo/b04da09d-9f4b-4696-9506-30eadc7ed04f",
+      "modele": "Volkswagen Taigo 1.0 TSI R-Line Auto",
+      "status": "reserve",
+      "prix": 26990
+    },
+    {
+      "slot": "2026-12-06T17:00",
+      "garage": "dsh-cars",
+      "listing": "https://app.woto.be/listings/peugeot/508/8011d664-88af-4e8b-b8f7-3d7e40697f3e",
+      "modele": "Peugeot 508 1.5 BlueHDi Allure",
+      "status": "reserve",
+      "prix": 9490
+    },
+    {
+      "slot": "2026-12-06T19:30",
+      "garage": "garage-des-chaufours",
+      "listing": "https://app.woto.be/listings/mercedes-benz/a-200/f68f211c-9886-4f3f-8160-bf9f69517824",
+      "modele": "Mercedes-Benz A 200 AMG Line",
+      "status": "reserve",
+      "prix": 32999
+    },
+    {
+      "slot": "2026-12-06T21:30",
+      "garage": "ppauto",
+      "listing": "https://app.woto.be/listings/dacia/logan/33c6627a-0a09-453f-9bb2-7c1374d6b3d0",
+      "modele": "Dacia Logan 1.2",
+      "status": "reserve",
+      "prix": 3890
     }
   ]
 }
