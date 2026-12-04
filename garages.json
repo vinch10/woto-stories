@@ -132,5 +132,12 @@
     "logo": "assets/logos/niya-cars.png",
     "logo_box": "300x170",
     "note": "nouveau garage repéré au scan du 03/12/2026 8h (13 voitures), prioritaire"
+  },
+  "492cd13f-2cff-4136-bf51-33af2631c1dd": {
+    "name": "CARS TO SALE",
+    "page": "https://app.woto.be/professional/492cd13f-2cff-4136-bf51-33af2631c1dd",
+    "logo": null,
+    "logo_box": "355x170",
+    "note": "Nouveau garage repéré au scan du 04/12 14h12 (16 fiches). Aucun logo sur sa page pro ni sur ses fiches (le logo relevé par le scan est celui d'une autre carte de la page) : prioritaire, mais logo à fournir avant le premier visuel."
   }
 }
