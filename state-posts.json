@@ -796,7 +796,8 @@
       "listing": "https://app.woto.be/listings/peugeot/partner/8d360a06-94e2-45d2-8774-95354c8b15bb",
       "modele": "Peugeot Partner utilitaire",
       "status": "programme_fb_ig",
-      "prix": 2390
+      "prix": 2390,
+      "comment": "ok"
     },
     {
       "slot": "2026-12-04T19:30",
