@@ -1359,12 +1359,12 @@
     },
     {
       "channel": "meta_sticker",
-      "garage": "safety-motors",
-      "listing": "https://www.woto.be/listings/seat/mii/5ce8d85c-290c-4ea1-86ce-555b6053ccbe",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://www.woto.be/listings/mercedes-benz/b-180/0a5637bd-9507-4092-8718-30c0d3c2f1ce",
       "slot": "2026-12-05T16:30",
       "status": "reserve",
-      "prix": 4300,
-      "modele": "Seat Mii"
+      "prix": 9490,
+      "modele": "Mercedes B 180"
     },
     {
       "channel": "meta_sticker",
