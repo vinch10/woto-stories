@@ -827,7 +827,8 @@
       "modele": "Mercedes-Benz A 180 d AMG",
       "status": "programme_fb_ig",
       "prix": 19490,
-      "note": "remplace la BMW M2 DSH (déjà publiée le 16/11, doublon signalé par Vincent le 03/12 ; publication FB programmée supprimée)"
+      "note": "remplace la BMW M2 DSH (déjà publiée le 16/11, doublon signalé par Vincent le 03/12 ; publication FB programmée supprimée)",
+      "comment": "ok"
     },
     {
       "slot": "2026-12-05T12:15",
