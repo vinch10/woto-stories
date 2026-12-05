@@ -907,6 +907,50 @@
       "modele": "Dacia Logan 1.2",
       "status": "programme_fb_ig",
       "prix": 3890
+    },
+    {
+      "slot": "2026-12-07T07:30",
+      "garage": "garage-priv-wavre",
+      "listing": "https://app.woto.be/listings/bmw/m3/0c67ec91-f708-4c4c-88d7-2238001d6266",
+      "modele": "BMW M3 Competition Touring",
+      "status": "reserve",
+      "prix": 99657,
+      "note": "nouvel arrivage (publiée le 02/12), neuve, dispo sous 30 jours ; CARS TO SALE toujours sans logo ; Mons sauté (BMW 418d offre réservée aux professionnels, autres fiches avec galerie d'autres voitures)"
+    },
+    {
+      "slot": "2026-12-07T12:15",
+      "garage": "safety-motors",
+      "listing": "https://app.woto.be/listings/mercedes-benz/cla-180/4582e17a-e821-4237-bcf6-d5aaf78d9ad3",
+      "modele": "Mercedes-Benz CLA 180 d Shooting Brake AMG",
+      "status": "reserve",
+      "prix": 23750,
+      "note": "nouvel arrivage (publiée le 02/12)"
+    },
+    {
+      "slot": "2026-12-07T17:00",
+      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+      "listing": "https://app.woto.be/utilitaires/volkswagen/caddy/4dbfd21e-1f87-4673-9455-ae35226bc4d1",
+      "modele": "Volkswagen Caddy 1.6 TDI utilitaire",
+      "status": "reserve",
+      "prix": 15999,
+      "note": "nouvel arrivage (publiée le 02/12), TVA comprise ; X2 Niya déjà en story"
+    },
+    {
+      "slot": "2026-12-07T19:30",
+      "garage": "salaz-motors",
+      "listing": "https://app.woto.be/listings/mercedes-benz/c-300/4064f685-6813-47cd-86da-953596d32afd",
+      "modele": "Mercedes-Benz C 300 e Break AMG Line",
+      "status": "reserve",
+      "prix": 28490,
+      "note": "nouvel arrivage (publiée le 02/12) ; SabanAuto sauté (photos serrées, voiture coupée), MC Cars Wagon R (captures d'écran), Alfa Giulia Luxury (km absent)"
+    },
+    {
+      "slot": "2026-12-07T21:30",
+      "garage": "ryan-khemir",
+      "listing": "https://app.woto.be/listings/mercedes-benz/a-200/47f78b6e-b24c-4fda-bc41-2c0db0b32000",
+      "modele": "Mercedes-Benz A 200 d AMG Line",
+      "status": "reserve",
+      "prix": 34900
     }
   ]
 }
