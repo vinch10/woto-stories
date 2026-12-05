@@ -837,7 +837,8 @@
       "modele": "Ford Kuga 1.5 EcoBoost",
       "status": "programme_fb_ig",
       "prix": 7999,
-      "note": "remplace l'Abarth 595C Mons (déjà en story le 04/11, boucle refusée par Vincent le 03/12)"
+      "note": "remplace l'Abarth 595C Mons (déjà en story le 04/11, boucle refusée par Vincent le 03/12)",
+      "comment": "ok"
     },
     {
       "slot": "2026-12-05T17:00",
