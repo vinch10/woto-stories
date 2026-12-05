@@ -5,12 +5,12 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Samedi 5 décembre
 
-7h30 (Mercedes-Benz A 180 d AMG, Siyam Cars) sorti. Restent :
+7h30 (Mercedes-Benz A 180 d AMG, Siyam Cars) et 12h15 (Ford Kuga 1.5 EcoBoost, Wattiez Motors) sortis. Restent :
 
-| 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|
-| <img src="posts/2026-12-05/woto-ford-kuga-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-05/woto-vw-golf-sw-17h-fb.jpg" width="160"> | <img src="posts/2026-12-05/woto-peugeot-308-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-05/woto-mercedes-gle-21h30-fb.jpg" width="160"> |
-| Ford Kuga 1.5 EcoBoost, Wattiez Motors (7 999 €) | Volkswagen Golf SW eTSI, Niya Cars (17 299 €, nouvel arrivage) | Peugeot 308 1.5 BlueHDi, Salaz Motors (17 490 €, nouvel arrivage) | Mercedes-Benz GLE 350 de, Mercedes-Center Wasmuel (44 900 €) |
+| 17h | 19h30 | 21h30 |
+|---|---|---|
+| <img src="posts/2026-12-05/woto-vw-golf-sw-17h-fb.jpg" width="160"> | <img src="posts/2026-12-05/woto-peugeot-308-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-05/woto-mercedes-gle-21h30-fb.jpg" width="160"> |
+| Volkswagen Golf SW eTSI, Niya Cars (17 299 €, nouvel arrivage) | Peugeot 308 1.5 BlueHDi, Salaz Motors (17 490 €, nouvel arrivage) | Mercedes-Benz GLE 350 de, Mercedes-Center Wasmuel (44 900 €) |
 
 ## Dimanche 6 décembre
 
