@@ -1477,12 +1477,13 @@
     },
     {
       "channel": "meta_sticker",
-      "garage": "safety-motors",
-      "listing": "https://www.woto.be/listings/volvo/v60/32e61230-a500-40be-b861-e2b19831e303",
+      "garage": "wattiez-motors-srl",
+      "listing": "https://www.woto.be/listings/opel/zafira-tourer/9c1e7240-f93e-4070-9fa0-66b5dbc38046",
       "slot": "2026-12-06T19:30",
       "status": "reserve",
-      "prix": 9200,
-      "modele": "Volvo V60"
+      "prix": 5699,
+      "modele": "Opel Zafira Tourer",
+      "note": "Volvo V60 Safety écartée (voiture coupée sur toutes les photos)"
     },
     {
       "channel": "meta_sticker",
