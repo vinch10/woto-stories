@@ -1402,6 +1402,96 @@
       "prix": 12990,
       "modele": "Volkswagen Polo",
       "note": "7e photo (3/4 avant), --photo-h 810"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://www.woto.be/listings/audi/a1/1fae4aec-a6cc-4168-adc9-bd1f42c63934",
+      "slot": "2026-12-06T07:30",
+      "status": "reserve",
+      "prix": 17990,
+      "modele": "Audi A1"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "garage-priv-wavre",
+      "listing": "https://www.woto.be/listings/jaguar/f-type/fde6defa-1757-432e-af1b-fd7d2e6eebaa",
+      "slot": "2026-12-06T09:00",
+      "status": "reserve",
+      "prix": 34680,
+      "modele": "Jaguar F-Type"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+      "listing": "https://www.woto.be/listings/peugeot/308/cac90f97-f700-4557-add8-38e7b5486c31",
+      "slot": "2026-12-06T10:30",
+      "status": "reserve",
+      "prix": 12499,
+      "modele": "Peugeot 308 SW"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "safety-motors",
+      "listing": "https://www.woto.be/listings/tesla/model-s/a7079478-a26b-47b9-9003-3b9edb29bf04",
+      "slot": "2026-12-06T12:00",
+      "status": "reserve",
+      "prix": 18750,
+      "modele": "Tesla Model S"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "bcs-franzese",
+      "listing": "https://www.woto.be/listings/bmw/m2/b1a7b2f2-5680-45f5-ad62-1e118951d3b0",
+      "slot": "2026-12-06T13:30",
+      "status": "reserve",
+      "prix": 51990,
+      "modele": "BMW M2 Competition"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "wattiez-motors-srl",
+      "listing": "https://www.woto.be/listings/ford/grand-c-max/9ea13cfe-9286-48cb-91c7-9faed0fabe89",
+      "slot": "2026-12-06T15:00",
+      "status": "reserve",
+      "prix": 5999,
+      "modele": "Ford Grand C-Max"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+      "listing": "https://www.woto.be/listings/hyundai/i20/c58aece3-917e-4c77-930f-05c4021c5d87",
+      "slot": "2026-12-06T16:30",
+      "status": "reserve",
+      "prix": 7499,
+      "modele": "Hyundai i20"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "garage-priv-wavre",
+      "listing": "https://www.woto.be/listings/mercedes-benz/a-200/3e6f7550-0d80-4f33-8484-822ec753563f",
+      "slot": "2026-12-06T18:00",
+      "status": "reserve",
+      "prix": 25500,
+      "modele": "Mercedes A 200"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "safety-motors",
+      "listing": "https://www.woto.be/listings/volvo/v60/32e61230-a500-40be-b861-e2b19831e303",
+      "slot": "2026-12-06T19:30",
+      "status": "reserve",
+      "prix": 9200,
+      "modele": "Volvo V60"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://www.woto.be/listings/mercedes-benz/cla-180/1ce7e165-d69e-41a4-be32-d1ca22edb8b0",
+      "slot": "2026-12-06T21:00",
+      "status": "reserve",
+      "prix": 13990,
+      "modele": "Mercedes CLA 180"
     }
   ]
 }
