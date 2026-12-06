@@ -962,40 +962,45 @@
       "garage": "garage-des-chaufours",
       "listing": "https://app.woto.be/listings/mazda/mx-5/0fb887f2-7b90-477b-8936-cdeddf50bb51",
       "modele": "Mazda MX-5 1.5 Skyactiv",
-      "status": "reserve",
-      "prix": 15999
+      "status": "programme_fb_ig",
+      "prix": 15999,
+      "note": "Garage Privé sauté (Tiguan PHEV = offre configurateur, pas un véhicule), Mons, MC Cars, Luxury sautés (cf. notes précédentes), SabanAuto sauté (photos serrées), CARS TO SALE toujours sans logo"
     },
     {
       "slot": "2026-12-08T12:15",
       "garage": "safety-motors",
       "listing": "https://app.woto.be/listings/fiat/500x/ac873fe5-6c64-474c-add9-c177bb148703",
       "modele": "Fiat 500X 1.3 Multijet Mirror",
-      "status": "reserve",
-      "prix": 9750
+      "status": "programme_fb_ig",
+      "prix": 9750,
+      "note": "photo profil (5e)"
     },
     {
       "slot": "2026-12-08T17:00",
       "garage": "wattiez-motors-srl",
       "listing": "https://app.woto.be/listings/peugeot/308/cf2caa11-460d-4f5f-810a-0cd576d4ee40",
       "modele": "Peugeot 308 1.6",
-      "status": "reserve",
-      "prix": 5699
+      "status": "programme_fb_ig",
+      "prix": 5699,
+      "note": "Berlingo auto écarté (voiture coupée sur toutes les photos)"
     },
     {
       "slot": "2026-12-08T19:30",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://app.woto.be/listings/bmw/116/8a7fdd82-b773-434d-a4a9-69ccd34e2e0a",
       "modele": "BMW 116d Pack M",
-      "status": "reserve",
-      "prix": 16490
+      "status": "programme_fb_ig",
+      "prix": 16490,
+      "note": "nouveau tour des garages"
     },
     {
       "slot": "2026-12-08T21:30",
       "garage": "salaz-motors",
       "listing": "https://app.woto.be/listings/volkswagen/taigo/d47c2480-b288-4aec-83a5-31ac8558ecb5",
       "modele": "Volkswagen Taigo 1.0 TSI Life",
-      "status": "reserve",
-      "prix": 16490
+      "status": "programme_fb_ig",
+      "prix": 16490,
+      "note": "Q5 Salaz écartée (galerie d'un autre garage)"
     }
   ]
 }
