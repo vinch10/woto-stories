@@ -1541,15 +1541,6 @@
     },
     {
       "channel": "meta_sticker",
-      "garage": "safety-motors",
-      "listing": "https://www.woto.be/listings/mercedes-benz/cla-180/4582e17a-e821-4237-bcf6-d5aaf78d9ad3",
-      "slot": "2026-12-07T13:30",
-      "status": "reserve",
-      "prix": 23750,
-      "modele": "Mercedes CLA 180"
-    },
-    {
-      "channel": "meta_sticker",
       "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
       "listing": "https://www.woto.be/listings/mercedes-benz/a-180/b2f22402-73fe-4a89-9515-344ca6580162",
       "slot": "2026-12-07T15:00",
@@ -1579,7 +1570,7 @@
       "channel": "meta_sticker",
       "garage": "safety-motors",
       "listing": "https://www.woto.be/listings/seat/mii/5ce8d85c-290c-4ea1-86ce-555b6053ccbe",
-      "slot": "2026-12-07T19:30",
+      "slot": "2026-12-07T13:30",
       "status": "reserve",
       "prix": 4300,
       "modele": "Seat Mii"
@@ -1592,6 +1583,15 @@
       "status": "reserve",
       "prix": 14990,
       "modele": "Nissan Qashqai"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+      "listing": "https://www.woto.be/listings/bmw/525/a2d43444-c7dd-4f94-81c7-5edd220907f6",
+      "slot": "2026-12-07T19:30",
+      "status": "reserve",
+      "prix": 9260,
+      "modele": "BMW 525"
     }
   ]
 }
