@@ -905,7 +905,8 @@
       "listing": "https://app.woto.be/listings/mercedes-benz/a-200/f68f211c-9886-4f3f-8160-bf9f69517824",
       "modele": "Mercedes-Benz A 200 AMG Line",
       "status": "programme_fb_ig",
-      "prix": 32999
+      "prix": 32999,
+      "comment": "ok"
     },
     {
       "slot": "2026-12-06T21:30",
