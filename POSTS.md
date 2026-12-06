@@ -5,12 +5,12 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Dimanche 6 décembre
 
-7h30 (Volkswagen Tiguan 1.5 TSI DSG, Siyam Cars) sorti. Restent :
+7h30 (Volkswagen Tiguan 1.5 TSI DSG, Siyam Cars) et 12h15 (Citroën Grand C4 Picasso, Wattiez Motors) sortis. Restent :
 
-| 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|
-| <img src="posts/2026-12-06/woto-citroen-c4-picasso-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-06/woto-peugeot-508-17h-fb.jpg" width="160"> | <img src="posts/2026-12-06/woto-mercedes-a200-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-06/woto-dacia-logan-21h30-fb.jpg" width="160"> |
-| Citroën Grand C4 Picasso 7 places, Wattiez Motors (6 999 €) | Peugeot 508 1.5 BlueHDi, DSH Cars (9 490 €) | Mercedes-Benz A 200 AMG Line, Garage des Chaufours (32 999 €) | Dacia Logan 1.2, PP Auto (3 890 €) |
+| 17h | 19h30 | 21h30 |
+|---|---|---|
+| <img src="posts/2026-12-06/woto-peugeot-508-17h-fb.jpg" width="160"> | <img src="posts/2026-12-06/woto-mercedes-a200-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-06/woto-dacia-logan-21h30-fb.jpg" width="160"> |
+| Peugeot 508 1.5 BlueHDi, DSH Cars (9 490 €) | Mercedes-Benz A 200 AMG Line, Garage des Chaufours (32 999 €) | Dacia Logan 1.2, PP Auto (3 890 €) |
 
 ## Lundi 7 décembre
 
