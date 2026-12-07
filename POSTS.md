@@ -5,12 +5,12 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Lundi 7 décembre
 
-7h30 (BMW M3 Competition Touring, Garage Privé Wavre) sorti. Restent :
+7h30 (BMW M3 Competition Touring, Garage Privé Wavre) et 12h15 (Audi A6 Avant 2.0 TDI, Siyam Cars) sortis. Restent :
 
-| 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|
-| <img src="posts/2026-12-07/woto-audi-a6-avant-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-07/woto-vw-caddy-17h-fb.jpg" width="160"> | <img src="posts/2026-12-07/woto-kia-stonic-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-07/woto-mercedes-a200d-21h30-fb.jpg" width="160"> |
-| Audi A6 Avant 2.0 TDI, Siyam Cars (18 290 €) | Volkswagen Caddy 1.6 TDI utilitaire, Niya Cars (15 999 €, nouvel arrivage) | Kia Stonic 1.0 T-GDi DCT, Salaz Motors (15 490 €, nouvel arrivage) | Mercedes-Benz A 200 d AMG Line, Mercedes-Center Wasmuel (34 900 €) |
+| 17h | 19h30 | 21h30 |
+|---|---|---|
+| <img src="posts/2026-12-07/woto-vw-caddy-17h-fb.jpg" width="160"> | <img src="posts/2026-12-07/woto-kia-stonic-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-07/woto-mercedes-a200d-21h30-fb.jpg" width="160"> |
+| Volkswagen Caddy 1.6 TDI utilitaire, Niya Cars (15 999 €, nouvel arrivage) | Kia Stonic 1.0 T-GDi DCT, Salaz Motors (15 490 €, nouvel arrivage) | Mercedes-Benz A 200 d AMG Line, Mercedes-Center Wasmuel (34 900 €) |
 
 ## Mardi 8 décembre
 
