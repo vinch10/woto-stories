@@ -1012,42 +1012,47 @@
       "garage": "garage-des-chaufours",
       "listing": "https://app.woto.be/listings/audi/q5/431c0edc-8f3a-4333-b879-56f28ad236b5",
       "modele": "Audi Q5 Sportback 40 TFSI Quattro S line",
-      "status": "reserve",
-      "prix": 35999
+      "status": "visuels_prets_non_programme",
+      "prix": 35999,
+      "visuel": "posts/2026-12-09/woto-audi-q5-sportback-7h30-fb.jpg"
     },
     {
       "slot": "2026-12-09T12:15",
       "garage": "salaz-motors",
       "listing": "https://app.woto.be/listings/kia/ceed/cee2ee9c-f457-44ad-82d6-cd0781052d2a",
       "modele": "Kia Ceed SW 1.6 CRDi",
-      "status": "reserve",
+      "status": "visuels_prets_non_programme",
       "prix": 12990,
-      "note": "Safety Motors sauté (Golf GTI et reste du stock : photos panoramiques serrées, voiture coupée)"
+      "note": "Safety Motors sauté (Golf GTI et reste du stock : photos panoramiques serrées, voiture coupée)",
+      "visuel": "posts/2026-12-09/woto-kia-ceed-sw-12h15-fb.jpg"
     },
     {
       "slot": "2026-12-09T17:00",
       "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
       "listing": "https://app.woto.be/utilitaires/volkswagen/caddy/65a8e813-9f75-4428-8694-6a8360215b0f",
       "modele": "Volkswagen Caddy Maxi Life 1.6 TDI DSG",
-      "status": "reserve",
-      "prix": 6499
+      "status": "visuels_prets_non_programme",
+      "prix": 6499,
+      "visuel": "posts/2026-12-09/woto-vw-caddy-maxi-17h-fb.jpg"
     },
     {
       "slot": "2026-12-09T19:30",
       "garage": "wattiez-motors-srl",
       "listing": "https://app.woto.be/listings/peugeot/3008/f51e2815-ac5d-4f61-8dbf-619b01e5ad47",
       "modele": "Peugeot 3008 1.6i",
-      "status": "reserve",
+      "status": "visuels_prets_non_programme",
       "prix": 4699,
-      "note": "BMW 218 Gran Tourer écartée (seule photo extérieure coupe l'arrière)"
+      "note": "BMW 218 Gran Tourer écartée (seule photo extérieure coupe l'arrière)",
+      "visuel": "posts/2026-12-09/woto-peugeot-3008-19h30-fb.jpg"
     },
     {
       "slot": "2026-12-09T21:30",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://app.woto.be/listings/seat/ateca/b2f04fc2-88b3-45a1-b36e-3f0dc8ea9509",
       "modele": "SEAT Ateca 1.0 TSI",
-      "status": "reserve",
-      "prix": 14790
+      "status": "visuels_prets_non_programme",
+      "prix": 14790,
+      "visuel": "posts/2026-12-09/woto-seat-ateca-21h30-fb.jpg"
     }
   ]
 }
