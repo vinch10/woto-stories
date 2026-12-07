@@ -1034,10 +1034,11 @@
     {
       "slot": "2026-12-09T19:30",
       "garage": "wattiez-motors-srl",
-      "listing": "https://app.woto.be/listings/bmw/218/0be5a39c-d0bb-4fa1-ac37-34c4eaaf1dab",
-      "modele": "BMW 218i Gran Tourer",
+      "listing": "https://app.woto.be/listings/peugeot/3008/f51e2815-ac5d-4f61-8dbf-619b01e5ad47",
+      "modele": "Peugeot 3008 1.6i",
       "status": "reserve",
-      "prix": 11799
+      "prix": 4699,
+      "note": "BMW 218 Gran Tourer écartée (seule photo extérieure coupe l'arrière)"
     },
     {
       "slot": "2026-12-09T21:30",
