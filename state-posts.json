@@ -1006,6 +1006,46 @@
       "status": "programme_fb_ig",
       "prix": 16490,
       "note": "Q5 Salaz écartée (galerie d'un autre garage)"
+    },
+    {
+      "slot": "2026-12-09T07:30",
+      "garage": "safety-motors",
+      "listing": "https://app.woto.be/listings/volkswagen/golf-gti/2fb5077c-d967-4727-8e24-ee13b086958b",
+      "modele": "Volkswagen Golf GTI Performance",
+      "status": "reserve",
+      "prix": 19750
+    },
+    {
+      "slot": "2026-12-09T12:15",
+      "garage": "garage-des-chaufours",
+      "listing": "https://app.woto.be/listings/audi/q5/431c0edc-8f3a-4333-b879-56f28ad236b5",
+      "modele": "Audi Q5 Sportback 40 TFSI Quattro S line",
+      "status": "reserve",
+      "prix": 35999
+    },
+    {
+      "slot": "2026-12-09T17:00",
+      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+      "listing": "https://app.woto.be/utilitaires/volkswagen/caddy/65a8e813-9f75-4428-8694-6a8360215b0f",
+      "modele": "Volkswagen Caddy Maxi Life 1.6 TDI DSG",
+      "status": "reserve",
+      "prix": 6499
+    },
+    {
+      "slot": "2026-12-09T19:30",
+      "garage": "wattiez-motors-srl",
+      "listing": "https://app.woto.be/listings/bmw/218/0be5a39c-d0bb-4fa1-ac37-34c4eaaf1dab",
+      "modele": "BMW 218i Gran Tourer",
+      "status": "reserve",
+      "prix": 11799
+    },
+    {
+      "slot": "2026-12-09T21:30",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://app.woto.be/listings/seat/ateca/b2f04fc2-88b3-45a1-b36e-3f0dc8ea9509",
+      "modele": "SEAT Ateca 1.0 TSI",
+      "status": "reserve",
+      "prix": 14790
     }
   ]
 }
