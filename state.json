@@ -1606,92 +1606,102 @@
     {
       "channel": "meta_sticker",
       "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/bmw/218/0be5a39c-d0bb-4fa1-ac37-34c4eaaf1dab",
+      "listing": "https://www.woto.be/listings/nissan/x-trail/740b6894-698a-46b6-8711-8bc914536a90",
       "slot": "2026-12-08T07:30",
       "status": "reserve",
-      "prix": 11799,
-      "modele": "BMW 218 Gran Tourer"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "safety-motors",
-      "listing": "https://www.woto.be/utilitaires/mercedes-benz/citan/db9811a8-1ba9-4928-b404-8a5c280450b7",
-      "slot": "2026-12-08T09:00",
-      "status": "reserve",
-      "prix": 8590,
-      "modele": "Mercedes Citan"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/nissan/x-trail/740b6894-698a-46b6-8711-8bc914536a90",
-      "slot": "2026-12-08T10:30",
-      "status": "reserve",
       "prix": 15990,
-      "modele": "Nissan X-Trail"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
-      "listing": "https://www.woto.be/utilitaires/volkswagen/caddy/65a8e813-9f75-4428-8694-6a8360215b0f",
-      "slot": "2026-12-08T12:00",
-      "status": "reserve",
-      "prix": 6499,
-      "modele": "Volkswagen Caddy Maxi"
+      "modele": "Nissan X-Trail",
+      "note": "1re photo (3/4 avant), --photo-h 812"
     },
     {
       "channel": "meta_sticker",
       "garage": "wattiez-motors-srl",
       "listing": "https://www.woto.be/listings/citroen/berlingo/c376b8d9-8f3a-4882-9bfa-eb6cc025d5e6",
-      "slot": "2026-12-08T13:30",
+      "slot": "2026-12-08T09:00",
       "status": "reserve",
       "prix": 5699,
-      "modele": "Citroën Berlingo"
+      "modele": "Citroën Berlingo",
+      "note": "3e photo (3/4 avant), --photo-h 812"
     },
     {
       "channel": "meta_sticker",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://www.woto.be/listings/fiat/500-abarth/f096c57f-2d46-42d8-a76a-894a0bb7aca0",
-      "slot": "2026-12-08T15:00",
+      "slot": "2026-12-08T10:30",
       "status": "reserve",
       "prix": 13790,
-      "modele": "Abarth 500"
+      "modele": "Fiat 500 Abarth",
+      "note": "1re photo (3/4 avant), --photo-h 812"
     },
     {
       "channel": "meta_sticker",
       "garage": "wattiez-motors-srl",
       "listing": "https://www.woto.be/listings/ford/kuga/117f6876-b84c-46bf-bae1-b2bb6bedcd26",
-      "slot": "2026-12-08T16:30",
+      "slot": "2026-12-08T12:00",
       "status": "reserve",
       "prix": 7499,
-      "modele": "Ford Kuga"
+      "modele": "Ford Kuga",
+      "note": "1re photo (3/4 avant), --photo-h 812"
     },
     {
       "channel": "meta_sticker",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/audi/a3/f8231f22-c5d5-4be9-a243-350cfb3e08e8",
-      "slot": "2026-12-08T18:00",
+      "listing": "https://www.woto.be/listings/peugeot/rifter/787cbf00-a461-440d-a6a0-9628020cba76",
+      "slot": "2026-12-08T13:30",
       "status": "reserve",
-      "prix": 18990,
-      "modele": "Audi A3"
+      "prix": 15490,
+      "modele": "Peugeot Rifter",
+      "note": "1re photo (3/4 avant), --photo-h 812"
     },
     {
       "channel": "meta_sticker",
       "garage": "wattiez-motors-srl",
       "listing": "https://www.woto.be/listings/fiat/punto-evo/9ebdb09b-2484-49bb-9020-ed610eab40d2",
-      "slot": "2026-12-08T19:30",
+      "slot": "2026-12-08T15:00",
       "status": "reserve",
       "prix": 4599,
-      "modele": "Fiat Punto Evo"
+      "modele": "Fiat Punto Evo",
+      "note": "3e photo (3/4 avant), --photo-h 812"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://www.woto.be/listings/audi/a3/f8231f22-c5d5-4be9-a243-350cfb3e08e8",
+      "slot": "2026-12-08T16:30",
+      "status": "reserve",
+      "prix": 18990,
+      "modele": "Audi A3",
+      "note": "1re photo (3/4 avant), --photo-h 812"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "wattiez-motors-srl",
+      "listing": "https://www.woto.be/utilitaires/mercedes-benz/vito/a271dc61-e977-4779-afa2-51651d03bdd3",
+      "slot": "2026-12-08T18:00",
+      "status": "reserve",
+      "prix": 12499,
+      "modele": "Mercedes Vito",
+      "note": "3e photo (3/4 avant), --photo-h 812, prix TVA comprise"
     },
     {
       "channel": "meta_sticker",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://www.woto.be/listings/peugeot/508/4485f4d1-03d9-49fe-8e44-df55081ced92",
-      "slot": "2026-12-08T21:00",
+      "slot": "2026-12-08T19:30",
       "status": "reserve",
       "prix": 12990,
-      "modele": "Peugeot 508"
+      "modele": "Peugeot 508",
+      "note": "1re photo (3/4 avant), --photo-h 812"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://www.woto.be/listings/renault/twingo/b2cc7804-08c0-449c-b0c5-79b92323b6f9",
+      "slot": "2026-12-08T21:00",
+      "status": "reserve",
+      "prix": 9490,
+      "modele": "Renault Twingo",
+      "note": "1re photo (3/4 avant), --photo-h 812 ; écartées ce passage : BMW 218 Gran Tourer Wattiez (arrière coupé sur la seule photo extérieure), Mercedes 180 Wattiez (une seule photo serrée), Citan Safety et Caddy Niya (voiture coupée sur toutes les photos), Punto Evo dc69 Wattiez (galerie avec photos d'autres garages), Sportage Safety (14.500 € en description contre 14 490 €)"
     }
   ]
 }
