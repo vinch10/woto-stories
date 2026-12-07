@@ -1602,6 +1602,96 @@
       "prix": 3699,
       "modele": "Opel Astra",
       "note": "6e photo (profil), --photo-h 810 ; écartées ce passage : Golf GTI, CLA 180 et Seat Mii Safety (voiture coupée ou toit sous la courbe sur toutes les photos), Peugeot 3008 Wattiez (toit coupé), Polo Safety (« Offre à saisir : 6.700 € » contre 6 290 €), Corsa 2500 Safety (accidentée, export), BMW 520 Niya (marchand/export)"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "wattiez-motors-srl",
+      "listing": "https://www.woto.be/listings/bmw/218/0be5a39c-d0bb-4fa1-ac37-34c4eaaf1dab",
+      "slot": "2026-12-08T07:30",
+      "status": "reserve",
+      "prix": 11799,
+      "modele": "BMW 218 Gran Tourer"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "safety-motors",
+      "listing": "https://www.woto.be/utilitaires/mercedes-benz/citan/db9811a8-1ba9-4928-b404-8a5c280450b7",
+      "slot": "2026-12-08T09:00",
+      "status": "reserve",
+      "prix": 8590,
+      "modele": "Mercedes Citan"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://www.woto.be/listings/nissan/x-trail/740b6894-698a-46b6-8711-8bc914536a90",
+      "slot": "2026-12-08T10:30",
+      "status": "reserve",
+      "prix": 15990,
+      "modele": "Nissan X-Trail"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+      "listing": "https://www.woto.be/utilitaires/volkswagen/caddy/65a8e813-9f75-4428-8694-6a8360215b0f",
+      "slot": "2026-12-08T12:00",
+      "status": "reserve",
+      "prix": 6499,
+      "modele": "Volkswagen Caddy Maxi"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "wattiez-motors-srl",
+      "listing": "https://www.woto.be/listings/mercedes-benz/180/bb99f1ef-3a77-45b8-a369-a904f19ca5f5",
+      "slot": "2026-12-08T13:30",
+      "status": "reserve",
+      "prix": 6599,
+      "modele": "Mercedes 180"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://www.woto.be/listings/fiat/500-abarth/f096c57f-2d46-42d8-a76a-894a0bb7aca0",
+      "slot": "2026-12-08T15:00",
+      "status": "reserve",
+      "prix": 13790,
+      "modele": "Abarth 500"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "wattiez-motors-srl",
+      "listing": "https://www.woto.be/listings/ford/kuga/117f6876-b84c-46bf-bae1-b2bb6bedcd26",
+      "slot": "2026-12-08T16:30",
+      "status": "reserve",
+      "prix": 7499,
+      "modele": "Ford Kuga"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://www.woto.be/listings/audi/a3/f8231f22-c5d5-4be9-a243-350cfb3e08e8",
+      "slot": "2026-12-08T18:00",
+      "status": "reserve",
+      "prix": 18990,
+      "modele": "Audi A3"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "wattiez-motors-srl",
+      "listing": "https://www.woto.be/listings/fiat/punto-evo/9ebdb09b-2484-49bb-9020-ed610eab40d2",
+      "slot": "2026-12-08T19:30",
+      "status": "reserve",
+      "prix": 4599,
+      "modele": "Fiat Punto Evo"
+    },
+    {
+      "channel": "meta_sticker",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://www.woto.be/listings/peugeot/508/4485f4d1-03d9-49fe-8e44-df55081ced92",
+      "slot": "2026-12-08T21:00",
+      "status": "reserve",
+      "prix": 12990,
+      "modele": "Peugeot 508"
     }
   ]
 }
