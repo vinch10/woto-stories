@@ -1009,19 +1009,20 @@
     },
     {
       "slot": "2026-12-09T07:30",
-      "garage": "safety-motors",
-      "listing": "https://app.woto.be/listings/volkswagen/golf-gti/2fb5077c-d967-4727-8e24-ee13b086958b",
-      "modele": "Volkswagen Golf GTI Performance",
-      "status": "reserve",
-      "prix": 19750
-    },
-    {
-      "slot": "2026-12-09T12:15",
       "garage": "garage-des-chaufours",
       "listing": "https://app.woto.be/listings/audi/q5/431c0edc-8f3a-4333-b879-56f28ad236b5",
       "modele": "Audi Q5 Sportback 40 TFSI Quattro S line",
       "status": "reserve",
       "prix": 35999
+    },
+    {
+      "slot": "2026-12-09T12:15",
+      "garage": "salaz-motors",
+      "listing": "https://app.woto.be/listings/kia/ceed/cee2ee9c-f457-44ad-82d6-cd0781052d2a",
+      "modele": "Kia Ceed SW 1.6 CRDi",
+      "status": "reserve",
+      "prix": 12990,
+      "note": "Safety Motors sauté (Golf GTI et reste du stock : photos panoramiques serrées, voiture coupée)"
     },
     {
       "slot": "2026-12-09T17:00",
