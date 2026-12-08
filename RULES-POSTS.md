@@ -28,18 +28,35 @@ Créneaux, heure de Bruxelles : 7h30, 12h15, 17h00, 19h30 et 21h30, tous les jou
 - `scripts/render_post.py`, gabarit B validé par Vincent le 6 novembre 2026. Deux fichiers par créneau : `--format fb` (1080 × 1080) et `--format ig` (1080 × 1350), dans `posts/AAAA-MM-JJ/woto-<voiture>-<7h30|12h15|17h|19h30|21h30>-<fb|ig>.jpg`.
 - Logo de `assets/logos/` et sa bulle blanche. Première photo sans cadre ni bandeau, voiture entière : régler `--focus`, `--vfocus` et `--photo-h` (790 à 850 en ig) pour que toit, roues et pare-chocs ne soient jamais coupés. Regarder chaque JPEG avant publication. Jamais d'image générée par IA.
 
-## Texte de la publication (identique Facebook et Instagram)
+## Texte de la publication (nouveau format validé par Vincent le 7 décembre 2026)
+Facebook :
 ```
-Véhicule disponible sur Woto.
+<Marque Modèle complet>
+💚 Disponible sur Woto
 
-<Modèle court> · <prix>
-<km> · <année> · <carburant> · <Auto|Manuelle>
-Chez <nom du garage>
+<année> · <km> km
+<carburant> · <Boîte automatique|Boîte manuelle>
+<prix>
 
-L'annonce complète vous attend sur l'app et le site Woto.
+✅ Chez <nom du garage, tagué si page vérifiée>
+🟢 L'annonce complète et le contact du vendeur sur Woto : lien en commentaire
+
+#Woto #VoitureOccasion #Belgique #<Marque> #<Modèle>
 ```
+Exemple : « Kia Stonic 1.0 T-GDi DCT / 💚 Disponible sur Woto / 2020 · 42 590 km / Essence · Boîte automatique DCT / 15 490 € / ✅ Chez @Salaz Motors / 🟢 L'annonce complète et le contact du vendeur sur Woto : lien en commentaire / #Woto #VoitureOccasion #Belgique #Kia #Stonic ».
+- Vouvoiement. Trois émojis verts seulement (💚 ✅ 🟢), jamais un émoji par ligne.
+- Lignes facultatives, uniquement si l'info figure sur la fiche Woto (jamais inventée) : nombre de propriétaires, Car-Pass, puissance, 3 options principales maximum, ville du garage. Après la ligne du prix, sans émoji.
+- Hashtags marque et modèle sans espace ni accent (#Kia #Stonic, #MercedesBenz #ClasseA).
+- Instagram : même texte, « Chez @<compte Instagram du garage> » seulement si ce compte est confirmé (lien depuis son site ou sa page Facebook vérifiée), sinon le nom du garage en texte simple.
 Pas de lien dans le texte : la page a épuisé son quota mensuel de liens dans les publications (Meta, compte sans Meta One, retour le 1er de chaque mois). Même « woto.be » écrit seul est détecté et bloque la programmation. Les liens Woto vont donc dans le premier commentaire, où ils restent cliquables (vérifié le 6 novembre 2026).
-Jamais de tag de page : en tapant le nom du garage, Facebook propose une page (ex. « Luxury Cars Center SRL ») et le retour à la ligne l'accepte. Toujours appuyer sur Échap juste après le nom du garage, puis vérifier dans l'aperçu que la ligne « Chez … » est en noir, sans lien. Attention : l'aperçu de l'agenda peut masquer un tag (vu le 7 novembre : « BCS Franzese » est sorti en « BCS Franzese Automobile 🔥 »). Après programmation, rouvrir la publication Facebook avec « Modifier la publication » et vérifier que le texte du champ est exactement celui tapé. Le but est de ramener les gens sur Woto, jamais sur une page Facebook.
+
+### Tag et like du garage (règle de Vincent du 7 décembre 2026, remplace l'ancienne règle « jamais de tag »)
+- But : le pro est notifié à chaque publication et voit que ça bouge pour lui.
+- Taguer la page Facebook du garage dans la ligne « Chez … » : taper @ puis le nom, et ne choisir la suggestion que si c'est bien la page du garage (même nom, même ville ou adresse, logo identique à `assets/logos/`). Noter la page dans `garages.json` (champ `fb_page`).
+- Page introuvable ou incertaine : pas de tag (Échap, nom en texte simple), et le signaler dans le résumé. Ne jamais taguer une mauvaise page.
+- Page confirmée : la page Woto aime (ou suit) la page du garage, une seule fois, noté dans `garages.json` (`fb_like`: true).
+- Après programmation, rouvrir la publication Facebook avec « Modifier la publication » et vérifier le texte et le tag.
+- Le premier commentaire, lui, ne tague jamais de page. Tous les liens écrits mènent à woto.be.
 Ne jamais citer AutoScout24 ni un autre site d'annonces.
 
 ## Programmation (Meta Business Suite, Claude in Chrome)
