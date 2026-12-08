@@ -5,12 +5,12 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Mardi 8 décembre
 
-7h30 (Mazda MX-5 1.5 Skyactiv, Garage des Chaufours) sorti. Restent :
+7h30 (Mazda MX-5 1.5 Skyactiv, Garage des Chaufours) et 12h15 (Fiat 500X 1.3 Multijet, Safety Motors) sortis. Restent :
 
-| 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|
-| <img src="posts/2026-12-08/woto-fiat-500x-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-08/woto-peugeot-308-17h-fb.jpg" width="160"> | <img src="posts/2026-12-08/woto-bmw-116d-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-08/woto-vw-taigo-21h30-fb.jpg" width="160"> |
-| Fiat 500X 1.3 Multijet, Safety Motors (9 750 €) | Peugeot 308 1.6, Wattiez Motors (5 699 €) ⚠️ fiche retirée de Woto le 08/12 | BMW 116d Pack M, Siyam Cars (16 490 €) | Volkswagen Taigo 1.0 TSI, Salaz Motors (16 490 €) |
+| 17h | 19h30 | 21h30 |
+|---|---|---|
+| <img src="posts/2026-12-08/woto-peugeot-308-17h-fb.jpg" width="160"> | <img src="posts/2026-12-08/woto-bmw-116d-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-08/woto-vw-taigo-21h30-fb.jpg" width="160"> |
+| Peugeot 308 1.6, Wattiez Motors (5 699 €) ⚠️ fiche retirée de Woto (absente du scan du 08/12 15h47) | BMW 116d Pack M, Siyam Cars (16 490 €) | Volkswagen Taigo 1.0 TSI, Salaz Motors (16 490 €) |
 
 ## Mercredi 9 décembre
 
