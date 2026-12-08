@@ -1708,90 +1708,100 @@
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://www.woto.be/listings/bmw/520/1dd6cc1c-e8d6-42c5-9a83-4918eec103d3",
       "slot": "2026-12-09T07:30",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 16490,
-      "modele": "BMW 520 Touring"
+      "modele": "BMW 520 Touring",
+      "note": "1re photo (3/4 avant), --photo-h 812"
     },
     {
       "channel": "meta_sticker",
       "garage": "salaz-motors",
       "listing": "https://www.woto.be/listings/seat/leon/d158122c-bc56-43b7-b18a-36077973dd0f",
       "slot": "2026-12-09T09:00",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 13990,
-      "modele": "SEAT Leon ST"
+      "modele": "SEAT Leon ST",
+      "note": "6e photo (3/4 arrière), --photo-h 812 ; 1re photo écartée (arrière coupé) ; bandeau Salaz recouvert par la courbe"
     },
     {
       "channel": "meta_sticker",
       "garage": "auto-vedette-fils-srl",
       "listing": "https://www.woto.be/listings/opel/zafira-tourer/5e64d79c-e790-4ccc-a520-6248b83a6754",
       "slot": "2026-12-09T10:30",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 5750,
-      "modele": "Opel Zafira Tourer"
+      "modele": "Opel Zafira Tourer",
+      "note": "4e photo (profil), --photo-h 812 ; 3e photo écartée (arrière coupé)"
     },
     {
       "channel": "meta_sticker",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://www.woto.be/listings/volkswagen/tiguan/a5168c46-ddc7-4808-b037-256b0eeaee05",
       "slot": "2026-12-09T12:00",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 12990,
-      "modele": "Volkswagen Tiguan"
+      "modele": "Volkswagen Tiguan",
+      "note": "1re photo (3/4 avant), --photo-h 812"
     },
     {
       "channel": "meta_sticker",
       "garage": "wattiez-motors-srl",
       "listing": "https://www.woto.be/utilitaires/citroen/berlingo/9c1f5c36-9899-4ec1-87a4-ef9040c99a17",
       "slot": "2026-12-09T13:30",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 9999,
-      "modele": "Citroën Berlingo"
+      "modele": "Citroën Berlingo",
+      "note": "4e photo (3/4 avant), --photo-h 812"
     },
     {
       "channel": "meta_sticker",
       "garage": "salaz-motors",
       "listing": "https://www.woto.be/listings/seat/arona/fa7004ba-10e4-482d-bceb-e3d8cdca5140",
       "slot": "2026-12-09T15:00",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 10990,
-      "modele": "SEAT Arona"
+      "modele": "SEAT Arona",
+      "note": "1re photo (3/4 avant), --photo-h 812"
     },
     {
       "channel": "meta_sticker",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://www.woto.be/listings/citroen/c4-spacetourer/92ab1311-9aa5-46f0-8ad8-76a6cd1a2660",
       "slot": "2026-12-09T16:30",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 14490,
-      "modele": "Citroën C4 SpaceTourer"
+      "modele": "Citroën C4 SpaceTourer",
+      "note": "1re photo (3/4 avant), --photo-h 812"
     },
     {
       "channel": "meta_sticker",
       "garage": "salaz-motors",
       "listing": "https://www.woto.be/listings/bmw/318/e4cb31ce-7ffa-43a7-89cc-cb3da0813a98",
       "slot": "2026-12-09T18:00",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 14990,
-      "modele": "BMW 318d"
+      "modele": "BMW 318d",
+      "note": "3e photo (face), --photo-h 812 ; 1re et 6e photos écartées (voiture coupée)"
     },
     {
       "channel": "meta_sticker",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://www.woto.be/listings/kia/sportage/153c0632-c869-4735-b8f6-e2b398133f05",
       "slot": "2026-12-09T19:30",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 16990,
-      "modele": "Kia Sportage"
+      "modele": "Kia Sportage",
+      "note": "1re photo (3/4 avant), --photo-h 812"
     },
     {
       "channel": "meta_sticker",
       "garage": "salaz-motors",
       "listing": "https://www.woto.be/listings/renault/twingo/a5a1861c-cea3-4e95-9614-085e8e161053",
       "slot": "2026-12-09T21:00",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 6790,
-      "modele": "Renault Twingo"
+      "modele": "Renault Twingo",
+      "note": "1re photo (3/4 avant), --photo-h 812 ; écartées ce passage : Chaufours (2e prix « Pour Professionnels » toujours présent), Mons Picanto, X1 et Trafic (photos d'autres garages), Cardoen Yeti (marchand/export), Garage Privé Tiguan neuf (0 km, à configurer), Safety et Niya (déjà écartées)"
     }
   ]
 }
