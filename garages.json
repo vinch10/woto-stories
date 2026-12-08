@@ -15,7 +15,9 @@
     "name": "Garage des Chaufours",
     "page": "https://app.woto.be/professional/garage-des-chaufours",
     "logo": "assets/logos/chaufours.png",
-    "logo_box": "355x170"
+    "logo_box": "355x170",
+    "fb_page": "https://www.facebook.com/garagedeschaufours",
+    "fb_like": false
   },
   "kia-la-louvire-motors": {
     "name": "Kia - La Louvière Motors",
@@ -39,7 +41,9 @@
     "name": "Salaz Motors",
     "page": "https://app.woto.be/professional/salaz-motors",
     "logo": "assets/logos/salaz.png",
-    "logo_box": "960x530"
+    "logo_box": "960x530",
+    "fb_page": "https://www.facebook.com/SALAZAUTO",
+    "fb_like": false
   },
   "grs-auto-srl": {
     "name": "Grs Auto",
@@ -117,7 +121,9 @@
     "page": "https://app.woto.be/professional/cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
     "logo": "assets/logos/siyam-cars.png",
     "logo_box": "480x180",
-    "note": "nouveau garage repéré au scan du 02/12/2026 8h (75 voitures), prioritaire"
+    "note": "nouveau garage repéré au scan du 02/12/2026 8h (75 voitures), prioritaire",
+    "fb_page": "Siyam-Cars (Rue de la Fontaine 125, Hornu, 6,9 K followers)",
+    "fb_like": false
   },
   "safety-motors": {
     "name": "Safety Motors",

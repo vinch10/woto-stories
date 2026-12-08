@@ -992,7 +992,8 @@
       "modele": "Peugeot 308 1.6",
       "status": "programme_fb_ig",
       "prix": 5699,
-      "note": "Berlingo auto écarté (voiture coupée sur toutes les photos)"
+      "note": "Berlingo auto écarté (voiture coupée sur toutes les photos)",
+      "alerte": "fiche retirée de Woto (« Cette annonce n'est plus disponible », constaté le 08/12 à 9h50) ; publication laissée programmée, à décider par Vincent"
     },
     {
       "slot": "2026-12-08T19:30",
@@ -1064,41 +1065,61 @@
       "garage": "garage-des-chaufours",
       "listing": "https://app.woto.be/listings/audi/a5/670a014a-eb03-4dbd-95c5-e5c78e6de9be",
       "modele": "Audi A5 Sportback 35 TFSI S tronic",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 28999,
-      "note": "Safety Motors (Kia Sportage) et Salaz T6 Caravelle écartés au rendu (voiture coupée sur toutes les photos) ; BMW 520d Niya écartée (offre marchand/export) ; Wattiez, SabanAuto, Mons, Cardoen sautés (une seule photo, photos serrées ou galerie d'autres voitures) ; CARS TO SALE et Autobedrijf D&B toujours sans logo"
+      "note": "Safety Motors (Kia Sportage) et Salaz T6 Caravelle écartés au rendu (voiture coupée sur toutes les photos) ; BMW 520d Niya écartée (offre marchand/export) ; Wattiez, SabanAuto, Mons, Cardoen sautés (une seule photo, photos serrées ou galerie d'autres voitures) ; CARS TO SALE et Autobedrijf D&B toujours sans logo",
+      "tag": "ok",
+      "texte": "nouveau format 07/12",
+      "visuel": "posts/2026-12-10/woto-audi-a5-sportback-7h30-fb.jpg",
+      "tag_ig": "aucun (compte Instagram du garage non confirmé)"
     },
     {
       "slot": "2026-12-10T12:15",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://app.woto.be/listings/audi/q2/957a1a29-c897-4228-927a-7f0fabefa3ee",
       "modele": "Audi Q2 1.6 TDI",
-      "status": "reserve",
-      "prix": 15990
+      "status": "programme_fb_ig",
+      "prix": 15990,
+      "tag": "ok",
+      "texte": "nouveau format 07/12",
+      "visuel": "posts/2026-12-10/woto-audi-q2-12h15-fb.jpg",
+      "tag_ig": "aucun (compte Instagram du garage non confirmé)"
     },
     {
       "slot": "2026-12-10T17:00",
       "garage": "salaz-motors",
       "listing": "https://app.woto.be/listings/seat/ibiza/07985718-a74f-484a-b0e5-d9656514f7ea",
       "modele": "SEAT Ibiza 1.0 MPI Reference",
-      "status": "reserve",
-      "prix": 5990
+      "status": "programme_fb_ig",
+      "prix": 5990,
+      "tag": "ok",
+      "texte": "nouveau format 07/12",
+      "visuel": "posts/2026-12-10/woto-seat-ibiza-17h-fb.jpg",
+      "tag_ig": "aucun (compte Instagram du garage non confirmé)"
     },
     {
       "slot": "2026-12-10T19:30",
       "garage": "garage-des-chaufours",
       "listing": "https://app.woto.be/listings/bmw/120/44e81108-fcac-488d-94cd-d94ae9cca468",
       "modele": "BMW 120i Pack M",
-      "status": "reserve",
-      "prix": 23999
+      "status": "programme_fb_ig",
+      "prix": 23999,
+      "tag": "ok",
+      "texte": "nouveau format 07/12",
+      "visuel": "posts/2026-12-10/woto-bmw-120i-19h30-fb.jpg",
+      "tag_ig": "aucun (compte Instagram du garage non confirmé)"
     },
     {
       "slot": "2026-12-10T21:30",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://app.woto.be/listings/mercedes-benz/cla-180/8749061e-975c-44cf-8478-dfd9372efdc1",
       "modele": "Mercedes-Benz CLA 180 d",
-      "status": "reserve",
-      "prix": 14790
+      "status": "programme_fb_ig",
+      "prix": 14790,
+      "tag": "ok",
+      "texte": "nouveau format 07/12",
+      "visuel": "posts/2026-12-10/woto-mercedes-cla-180d-21h30-fb.jpg",
+      "tag_ig": "aucun (compte Instagram du garage non confirmé)"
     }
   ]
 }
