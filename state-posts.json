@@ -1050,7 +1050,8 @@
       "prix": 16490,
       "note": "Q5 Salaz écartée (galerie d'un autre garage)",
       "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
-      "tag": "ok"
+      "tag": "ok",
+      "comment": "ok"
     },
     {
       "slot": "2026-12-09T07:30",
