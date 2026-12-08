@@ -1093,11 +1093,12 @@
     },
     {
       "slot": "2026-12-10T21:30",
-      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
-      "listing": "https://app.woto.be/listings/bmw/520/20bed542-2e8a-48ed-a67f-48b259d5461b",
-      "modele": "BMW 520d",
+      "garage": "garage-des-chaufours",
+      "listing": "https://app.woto.be/listings/bmw/120/44e81108-fcac-488d-94cd-d94ae9cca468",
+      "modele": "BMW 120i Pack M",
       "status": "reserve",
-      "prix": 5999
+      "prix": 23999,
+      "note": "BMW 520d Niya écartée (offre marchand/export, vendue dans l'état) ; Wattiez, SabanAuto, Mons, Cardoen sautés (une seule photo, photos serrées ou galerie d'autres voitures) ; CARS TO SALE et Autobedrijf D&B toujours sans logo"
     }
   ]
 }
