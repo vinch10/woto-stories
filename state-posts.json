@@ -1026,7 +1026,8 @@
       "status": "programme_fb_ig",
       "prix": 5699,
       "note": "Berlingo auto écarté (voiture coupée sur toutes les photos)",
-      "alerte": "fiche retirée de Woto (« Cette annonce n'est plus disponible », constaté le 08/12 à 9h50) ; publication laissée programmée, à décider par Vincent"
+      "alerte": "fiche retirée de Woto (« Cette annonce n'est plus disponible », constaté le 08/12 à 9h50) ; publication laissée programmée, à décider par Vincent",
+      "comment": "ok"
     },
     {
       "slot": "2026-12-08T19:30",
@@ -1037,7 +1038,8 @@
       "prix": 16490,
       "note": "nouveau tour des garages",
       "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
-      "tag": "ok"
+      "tag": "ok",
+      "comment": "ok"
     },
     {
       "slot": "2026-12-08T21:30",
