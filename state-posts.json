@@ -1061,30 +1061,15 @@
     },
     {
       "slot": "2026-12-10T07:30",
-      "garage": "safety-motors",
-      "listing": "https://app.woto.be/listings/kia/sportage/9651571b-ae18-4445-9f55-e5c6a223f990",
-      "modele": "Kia Sportage 1.6 CRDi GT Line",
-      "status": "reserve",
-      "prix": 14490
-    },
-    {
-      "slot": "2026-12-10T12:15",
       "garage": "garage-des-chaufours",
       "listing": "https://app.woto.be/listings/audi/a5/670a014a-eb03-4dbd-95c5-e5c78e6de9be",
       "modele": "Audi A5 Sportback 35 TFSI S tronic",
       "status": "reserve",
-      "prix": 28999
+      "prix": 28999,
+      "note": "Safety Motors (Kia Sportage) et Salaz T6 Caravelle écartés au rendu (voiture coupée sur toutes les photos) ; BMW 520d Niya écartée (offre marchand/export) ; Wattiez, SabanAuto, Mons, Cardoen sautés (une seule photo, photos serrées ou galerie d'autres voitures) ; CARS TO SALE et Autobedrijf D&B toujours sans logo"
     },
     {
-      "slot": "2026-12-10T17:00",
-      "garage": "salaz-motors",
-      "listing": "https://app.woto.be/utilitaires/volkswagen/t6-transporter/baf461e9-d3d5-4d80-8798-b87051f4dc8c",
-      "modele": "Volkswagen T6 Caravelle",
-      "status": "reserve",
-      "prix": 19450
-    },
-    {
-      "slot": "2026-12-10T19:30",
+      "slot": "2026-12-10T12:15",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://app.woto.be/listings/audi/q2/957a1a29-c897-4228-927a-7f0fabefa3ee",
       "modele": "Audi Q2 1.6 TDI",
@@ -1092,13 +1077,28 @@
       "prix": 15990
     },
     {
-      "slot": "2026-12-10T21:30",
+      "slot": "2026-12-10T17:00",
+      "garage": "salaz-motors",
+      "listing": "https://app.woto.be/listings/seat/ibiza/07985718-a74f-484a-b0e5-d9656514f7ea",
+      "modele": "SEAT Ibiza 1.0 MPI Reference",
+      "status": "reserve",
+      "prix": 5990
+    },
+    {
+      "slot": "2026-12-10T19:30",
       "garage": "garage-des-chaufours",
       "listing": "https://app.woto.be/listings/bmw/120/44e81108-fcac-488d-94cd-d94ae9cca468",
       "modele": "BMW 120i Pack M",
       "status": "reserve",
-      "prix": 23999,
-      "note": "BMW 520d Niya écartée (offre marchand/export, vendue dans l'état) ; Wattiez, SabanAuto, Mons, Cardoen sautés (une seule photo, photos serrées ou galerie d'autres voitures) ; CARS TO SALE et Autobedrijf D&B toujours sans logo"
+      "prix": 23999
+    },
+    {
+      "slot": "2026-12-10T21:30",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://app.woto.be/listings/mercedes-benz/cla-180/8749061e-975c-44cf-8478-dfd9372efdc1",
+      "modele": "Mercedes-Benz CLA 180 d",
+      "status": "reserve",
+      "prix": 14790
     }
   ]
 }
