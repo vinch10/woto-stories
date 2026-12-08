@@ -838,7 +838,9 @@
       "status": "programme_fb_ig",
       "prix": 7999,
       "note": "remplace l'Abarth 595C Mons (déjà en story le 04/11, boucle refusée par Vincent le 03/12)",
-      "comment": "ok"
+      "comment": "ok",
+      "texte": "ancien (hors des 15 dernières)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-05T17:00",
@@ -848,7 +850,9 @@
       "status": "programme_fb_ig",
       "prix": 17299,
       "note": "nouvel arrivage (publiée le 02/12) ; Octavia écartée : pare-chocs coupé sur toutes les photos",
-      "comment": "ok"
+      "comment": "ok",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-05T19:30",
@@ -858,7 +862,9 @@
       "status": "programme_fb_ig",
       "prix": 17490,
       "note": "nouvel arrivage (publiée le 29/11) ; Safety Motors sauté : photos panoramiques, Golf GTI, Tesla, Sportage, GLC toujours coupés",
-      "comment": "ok"
+      "comment": "ok",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-05T21:30",
@@ -868,7 +874,9 @@
       "status": "programme_fb_ig",
       "prix": 44900,
       "note": "SabanAuto sauté : X3, A5, X-Class, Sportage, XC60, Mini, toutes les photos coupent la voiture",
-      "comment": "ok"
+      "comment": "ok",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-06T07:30",
@@ -878,7 +886,9 @@
       "status": "programme_fb_ig",
       "prix": 22990,
       "note": "Safety Motors sauté : Golf GTI et CLA Shooting Brake, photos panoramiques, voiture toujours coupée",
-      "comment": "ok"
+      "comment": "ok",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-06T12:15",
@@ -888,7 +898,9 @@
       "status": "programme_fb_ig",
       "prix": 6999,
       "note": "Taigo SabanAuto écarté : photos serrées, voiture coupée",
-      "comment": "ok"
+      "comment": "ok",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-06T17:00",
@@ -897,7 +909,9 @@
       "modele": "Peugeot 508 1.5 BlueHDi Allure",
       "status": "programme_fb_ig",
       "prix": 9490,
-      "comment": "ok FB ; IG posté tronqué (« ée en matière. L'annonce et tout le stock de DSH Cars sont sur Woto. », début perdu à la saisie), laissé en place sans suppression, Vincent prévenu"
+      "comment": "ok FB ; IG posté tronqué (« ée en matière. L'annonce et tout le stock de DSH Cars sont sur Woto. », début perdu à la saisie), laissé en place sans suppression, Vincent prévenu",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-06T19:30",
@@ -906,7 +920,9 @@
       "modele": "Mercedes-Benz A 200 AMG Line",
       "status": "programme_fb_ig",
       "prix": 32999,
-      "comment": "ok"
+      "comment": "ok",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-06T21:30",
@@ -915,7 +931,9 @@
       "modele": "Dacia Logan 1.2",
       "status": "programme_fb_ig",
       "prix": 3890,
-      "comment": "ok"
+      "comment": "ok",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "aucun"
     },
     {
       "slot": "2026-12-07T07:30",
@@ -925,7 +943,9 @@
       "status": "programme_fb_ig",
       "prix": 99657,
       "note": "nouvel arrivage (publiée le 02/12), neuve, dispo sous 30 jours ; CARS TO SALE toujours sans logo ; Mons sauté (BMW 418d offre réservée aux professionnels, autres fiches avec galerie d'autres voitures)",
-      "comment": "ok"
+      "comment": "ok",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "aucun"
     },
     {
       "slot": "2026-12-07T12:15",
@@ -935,7 +955,9 @@
       "status": "programme_fb_ig",
       "prix": 18290,
       "note": "Safety Motors sauté : CLA Shooting Brake, photos panoramiques serrées, voiture toujours coupée ; tour des garages bouclé, Siyam reprend",
-      "comment": "ok"
+      "comment": "ok",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-07T17:00",
@@ -945,7 +967,9 @@
       "status": "programme_fb_ig",
       "prix": 15999,
       "note": "nouvel arrivage (publiée le 02/12), TVA comprise ; X2 Niya déjà en story",
-      "comment": "ok"
+      "comment": "ok",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-07T19:30",
@@ -955,7 +979,9 @@
       "status": "programme_fb_ig",
       "prix": 15490,
       "note": "nouvel arrivage (publiée le 03/12) ; C 300 e Break Salaz écartée (aucune photo où la voiture entière tient au format) ; SabanAuto sauté (photos serrées), MC Cars Wagon R (captures d'écran), Alfa Giulia Luxury (km absent)",
-      "comment": "ok"
+      "comment": "ok",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-07T21:30",
@@ -964,7 +990,9 @@
       "modele": "Mercedes-Benz A 200 d AMG Line",
       "status": "programme_fb_ig",
       "prix": 34900,
-      "comment": "ok"
+      "comment": "ok",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-08T07:30",
@@ -974,7 +1002,9 @@
       "status": "programme_fb_ig",
       "prix": 15999,
       "note": "Garage Privé sauté (Tiguan PHEV = offre configurateur, pas un véhicule), Mons, MC Cars, Luxury sautés (cf. notes précédentes), SabanAuto sauté (photos serrées), CARS TO SALE toujours sans logo",
-      "comment": "ok"
+      "comment": "ok",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-08T12:15",
@@ -984,7 +1014,9 @@
       "status": "programme_fb_ig",
       "prix": 9750,
       "note": "photo profil (5e)",
-      "comment": "ok"
+      "comment": "ok",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-08T17:00",
@@ -1003,7 +1035,9 @@
       "modele": "BMW 116d Pack M",
       "status": "programme_fb_ig",
       "prix": 16490,
-      "note": "nouveau tour des garages"
+      "note": "nouveau tour des garages",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-08T21:30",
@@ -1012,7 +1046,9 @@
       "modele": "Volkswagen Taigo 1.0 TSI Life",
       "status": "programme_fb_ig",
       "prix": 16490,
-      "note": "Q5 Salaz écartée (galerie d'un autre garage)"
+      "note": "Q5 Salaz écartée (galerie d'un autre garage)",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-09T07:30",
@@ -1021,7 +1057,9 @@
       "modele": "Audi Q5 Sportback 40 TFSI Quattro S line",
       "status": "programme_fb_ig",
       "prix": 35999,
-      "visuel": "posts/2026-12-09/woto-audi-q5-sportback-7h30-fb.jpg"
+      "visuel": "posts/2026-12-09/woto-audi-q5-sportback-7h30-fb.jpg",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-09T12:15",
@@ -1031,7 +1069,9 @@
       "status": "programme_fb_ig",
       "prix": 12990,
       "note": "Safety Motors sauté (Golf GTI et reste du stock : photos panoramiques serrées, voiture coupée)",
-      "visuel": "posts/2026-12-09/woto-kia-ceed-sw-12h15-fb.jpg"
+      "visuel": "posts/2026-12-09/woto-kia-ceed-sw-12h15-fb.jpg",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-09T17:00",
@@ -1040,7 +1080,9 @@
       "modele": "Volkswagen Caddy Maxi Life 1.6 TDI DSG",
       "status": "programme_fb_ig",
       "prix": 6499,
-      "visuel": "posts/2026-12-09/woto-vw-caddy-maxi-17h-fb.jpg"
+      "visuel": "posts/2026-12-09/woto-vw-caddy-maxi-17h-fb.jpg",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-09T19:30",
@@ -1050,7 +1092,9 @@
       "status": "programme_fb_ig",
       "prix": 4699,
       "note": "BMW 218 Gran Tourer écartée (seule photo extérieure coupe l'arrière)",
-      "visuel": "posts/2026-12-09/woto-peugeot-3008-19h30-fb.jpg"
+      "visuel": "posts/2026-12-09/woto-peugeot-3008-19h30-fb.jpg",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-09T21:30",
@@ -1059,7 +1103,9 @@
       "modele": "SEAT Ateca 1.0 TSI",
       "status": "programme_fb_ig",
       "prix": 14790,
-      "visuel": "posts/2026-12-09/woto-seat-ateca-21h30-fb.jpg"
+      "visuel": "posts/2026-12-09/woto-seat-ateca-21h30-fb.jpg",
+      "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
+      "tag": "ok"
     },
     {
       "slot": "2026-12-10T07:30",
