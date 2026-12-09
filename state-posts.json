@@ -1172,6 +1172,46 @@
       "texte": "nouveau format 07/12",
       "visuel": "posts/2026-12-10/woto-mercedes-cla-180d-21h30-fb.jpg",
       "tag_ig": "aucun (compte Instagram du garage non confirmé)"
+    },
+    {
+      "slot": "2026-12-11T07:30",
+      "garage": "safety-motors",
+      "listing": "https://app.woto.be/listings/volkswagen/golf-gti/2fb5077c-d967-4727-8e24-ee13b086958b",
+      "modele": "Volkswagen Golf GTI 2.0 TSI Performance DSG",
+      "status": "reserve",
+      "format": "v2"
+    },
+    {
+      "slot": "2026-12-11T12:15",
+      "garage": "mons-automobiles",
+      "listing": "https://app.woto.be/listings/bmw/418/13633f03-6223-4f25-930a-c2ffda64b411",
+      "modele": "BMW 418d Gran Coupé",
+      "status": "reserve",
+      "format": "v2"
+    },
+    {
+      "slot": "2026-12-11T17:00",
+      "garage": "wattiez-motors-srl",
+      "listing": "https://app.woto.be/listings/mercedes-benz/180/bb99f1ef-3a77-45b8-a369-a904f19ca5f5",
+      "modele": "Mercedes-Benz B 180 Avantgarde",
+      "status": "reserve",
+      "format": "v2"
+    },
+    {
+      "slot": "2026-12-11T19:30",
+      "garage": "salaz-motors",
+      "listing": "https://app.woto.be/listings/ford/probe/178ade77-b966-48b1-af0f-317cb882508e",
+      "modele": "Ford Probe 2.0i 16v",
+      "status": "reserve",
+      "format": "v2"
+    },
+    {
+      "slot": "2026-12-11T21:30",
+      "garage": "garage-des-chaufours",
+      "listing": "https://app.woto.be/listings/volkswagen/t-roc/6dc878e0-d9c5-44ab-9eb5-c1acfb6f4a67",
+      "modele": "Volkswagen T-Roc Cabriolet 1.5 TSI Style",
+      "status": "reserve",
+      "format": "v2"
     }
   ]
 }
