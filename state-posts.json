@@ -1063,7 +1063,7 @@
       "visuel": "posts/2026-12-09/woto-audi-q5-sportback-7h30-fb.jpg",
       "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
       "tag": "ok",
-      "comment": "erreur : Chrome du Mac injoignable à 15h34, 15h35, 17h36, 19h36 et 19h37 (extension Claude non connectée), aucun commentaire posté ; à rattraper au passage suivant"
+      "comment": "erreur : Chrome du Mac injoignable à 15h34, 15h35, 17h36, 19h36, 19h37, 21h36 et 21h37 (extension Claude non connectée), aucun commentaire posté ; à rattraper au passage suivant"
     },
     {
       "slot": "2026-12-09T12:15",
@@ -1076,7 +1076,7 @@
       "visuel": "posts/2026-12-09/woto-kia-ceed-sw-12h15-fb.jpg",
       "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
       "tag": "ok",
-      "comment": "erreur : Chrome du Mac injoignable à 15h34, 15h35, 17h36, 19h36 et 19h37 (extension Claude non connectée), aucun commentaire posté ; à rattraper au passage suivant"
+      "comment": "erreur : Chrome du Mac injoignable à 15h34, 15h35, 17h36, 19h36, 19h37, 21h36 et 21h37 (extension Claude non connectée), aucun commentaire posté ; à rattraper au passage suivant"
     },
     {
       "slot": "2026-12-09T17:00",
@@ -1088,7 +1088,7 @@
       "visuel": "posts/2026-12-09/woto-vw-caddy-maxi-17h-fb.jpg",
       "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
       "tag": "ok",
-      "comment": "erreur : Chrome du Mac injoignable à 15h34, 15h35, 17h36, 19h36 et 19h37 (extension Claude non connectée), aucun commentaire posté ; à rattraper au passage suivant"
+      "comment": "erreur : Chrome du Mac injoignable à 15h34, 15h35, 17h36, 19h36, 19h37, 21h36 et 21h37 (extension Claude non connectée), aucun commentaire posté ; à rattraper au passage suivant"
     },
     {
       "slot": "2026-12-09T19:30",
@@ -1101,7 +1101,7 @@
       "visuel": "posts/2026-12-09/woto-peugeot-3008-19h30-fb.jpg",
       "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
       "tag": "ok",
-      "comment": "erreur : Chrome du Mac injoignable à 19h36 et 19h37 (extension Claude non connectée), aucun commentaire posté ; à rattraper au passage suivant"
+      "comment": "erreur : Chrome du Mac injoignable à 19h36, 19h37, 21h36 et 21h37 (extension Claude non connectée), aucun commentaire posté ; à rattraper au passage suivant"
     },
     {
       "slot": "2026-12-09T21:30",
@@ -1112,7 +1112,8 @@
       "prix": 14790,
       "visuel": "posts/2026-12-09/woto-seat-ateca-21h30-fb.jpg",
       "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
-      "tag": "ok"
+      "tag": "ok",
+      "comment": "erreur : Chrome du Mac injoignable à 21h36 et 21h37 (extension Claude non connectée), aucun commentaire posté ; à rattraper au passage suivant"
     },
     {
       "slot": "2026-12-10T07:30",
