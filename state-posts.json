@@ -1175,14 +1175,6 @@
     },
     {
       "slot": "2026-12-11T07:30",
-      "garage": "safety-motors",
-      "listing": "https://app.woto.be/listings/volkswagen/golf-gti/2fb5077c-d967-4727-8e24-ee13b086958b",
-      "modele": "Volkswagen Golf GTI 2.0 TSI Performance DSG",
-      "status": "reserve",
-      "format": "v2"
-    },
-    {
-      "slot": "2026-12-11T12:15",
       "garage": "mons-automobiles",
       "listing": "https://app.woto.be/listings/bmw/418/13633f03-6223-4f25-930a-c2ffda64b411",
       "modele": "BMW 418d Gran Coupé",
@@ -1190,10 +1182,18 @@
       "format": "v2"
     },
     {
+      "slot": "2026-12-11T12:15",
+      "garage": "garage-des-chaufours",
+      "listing": "https://app.woto.be/listings/volkswagen/t-roc/6dc878e0-d9c5-44ab-9eb5-c1acfb6f4a67",
+      "modele": "Volkswagen T-Roc Cabriolet 1.5 TSI Style",
+      "status": "reserve",
+      "format": "v2"
+    },
+    {
       "slot": "2026-12-11T17:00",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://app.woto.be/listings/mercedes-benz/180/bb99f1ef-3a77-45b8-a369-a904f19ca5f5",
-      "modele": "Mercedes-Benz B 180 Avantgarde",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://app.woto.be/listings/audi/a3/dd6216be-587b-4c34-93e9-a4f9c0761f1a",
+      "modele": "Audi A3 Sportback 30 TDI S line",
       "status": "reserve",
       "format": "v2"
     },
@@ -1208,10 +1208,11 @@
     {
       "slot": "2026-12-11T21:30",
       "garage": "garage-des-chaufours",
-      "listing": "https://app.woto.be/listings/volkswagen/t-roc/6dc878e0-d9c5-44ab-9eb5-c1acfb6f4a67",
-      "modele": "Volkswagen T-Roc Cabriolet 1.5 TSI Style",
+      "listing": "https://app.woto.be/listings/audi/e-tron/e95d5403-a7c4-4ff1-917d-04e657ed1929",
+      "modele": "Audi e-tron Sportback 50 S line",
       "status": "reserve",
-      "format": "v2"
+      "format": "v2",
+      "note": "Safety Motors (Golf GTI, V60, Polo : photos serrées, voiture coupée) et Wattiez (Mercedes 180 : arrière coupé sur la seule photo extérieure) écartés au rendu ; Chaufours deux fois faute d'autre garage avec photos utilisables ; CARS TO SALE et Autobedrijf D&B toujours sans logo"
     }
   ]
 }
