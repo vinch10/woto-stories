@@ -1178,41 +1178,71 @@
       "garage": "mons-automobiles",
       "listing": "https://app.woto.be/listings/bmw/418/13633f03-6223-4f25-930a-c2ffda64b411",
       "modele": "BMW 418d Gran Coupé",
-      "status": "reserve",
-      "format": "v2"
+      "status": "visuels_prets_non_programme",
+      "format": "v2",
+      "texte": "BMW 418d Gran Coupé\n💚 Disponible sur Woto\n\n2019 · 135 435 km\nDiesel · Boîte manuelle\n13 500 €\n\n✅ Chez Mons Automobiles\n🟢 L'annonce complète et le contact du vendeur sur Woto : lien en commentaire\n\n#Woto #VoitureOccasion #Belgique #BMW #Serie4",
+      "visuels": [
+        "posts/2026-12-11/woto-bmw-418d-7h30-fb.jpg",
+        "posts/2026-12-11/woto-bmw-418d-7h30-ig.jpg"
+      ],
+      "erreur": "09/12 15h47 : Chrome du Mac injoignable (extension non connectée), rien programmé dans Meta ; tag FB à poser à la programmation"
     },
     {
       "slot": "2026-12-11T12:15",
       "garage": "garage-des-chaufours",
       "listing": "https://app.woto.be/listings/volkswagen/t-roc/6dc878e0-d9c5-44ab-9eb5-c1acfb6f4a67",
       "modele": "Volkswagen T-Roc Cabriolet 1.5 TSI Style",
-      "status": "reserve",
-      "format": "v2"
+      "status": "visuels_prets_non_programme",
+      "format": "v2",
+      "texte": "Volkswagen T-Roc Cabriolet 1.5 TSI Style\n💚 Disponible sur Woto\n\n2021 · 96 113 km\nEssence · Boîte manuelle\n18 999 €\n\n✅ Chez Garage des Chaufours\n🟢 L'annonce complète et le contact du vendeur sur Woto : lien en commentaire\n\n#Woto #VoitureOccasion #Belgique #Volkswagen #TRoc",
+      "visuels": [
+        "posts/2026-12-11/woto-vw-t-roc-cabriolet-12h15-fb.jpg",
+        "posts/2026-12-11/woto-vw-t-roc-cabriolet-12h15-ig.jpg"
+      ],
+      "erreur": "09/12 15h47 : Chrome du Mac injoignable (extension non connectée), rien programmé dans Meta ; tag FB à poser à la programmation"
     },
     {
       "slot": "2026-12-11T17:00",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://app.woto.be/listings/audi/a3/dd6216be-587b-4c34-93e9-a4f9c0761f1a",
       "modele": "Audi A3 Sportback 30 TDI S line",
-      "status": "reserve",
-      "format": "v2"
+      "status": "visuels_prets_non_programme",
+      "format": "v2",
+      "texte": "Audi A3 Sportback 30 TDI S line\n💚 Disponible sur Woto\n\n2020 · 158 000 km\nDiesel · Boîte manuelle\n13 490 €\n\n✅ Chez Siyam Cars\n🟢 L'annonce complète et le contact du vendeur sur Woto : lien en commentaire\n\n#Woto #VoitureOccasion #Belgique #Audi #A3",
+      "visuels": [
+        "posts/2026-12-11/woto-audi-a3-sportback-17h-fb.jpg",
+        "posts/2026-12-11/woto-audi-a3-sportback-17h-ig.jpg"
+      ],
+      "erreur": "09/12 15h47 : Chrome du Mac injoignable (extension non connectée), rien programmé dans Meta ; tag FB à poser à la programmation"
     },
     {
       "slot": "2026-12-11T19:30",
       "garage": "salaz-motors",
       "listing": "https://app.woto.be/listings/ford/probe/178ade77-b966-48b1-af0f-317cb882508e",
       "modele": "Ford Probe 2.0i 16v",
-      "status": "reserve",
-      "format": "v2"
+      "status": "visuels_prets_non_programme",
+      "format": "v2",
+      "texte": "Ford Probe 2.0i 16v\n💚 Disponible sur Woto\n\n1995 · 156 080 km\nEssence · Boîte manuelle\n1 990 €\n\n✅ Chez Salaz Motors\n🟢 L'annonce complète et le contact du vendeur sur Woto : lien en commentaire\n\n#Woto #VoitureOccasion #Belgique #Ford #Probe",
+      "visuels": [
+        "posts/2026-12-11/woto-ford-probe-19h30-fb.jpg",
+        "posts/2026-12-11/woto-ford-probe-19h30-ig.jpg"
+      ],
+      "erreur": "09/12 15h47 : Chrome du Mac injoignable (extension non connectée), rien programmé dans Meta ; tag FB à poser à la programmation"
     },
     {
       "slot": "2026-12-11T21:30",
       "garage": "garage-des-chaufours",
       "listing": "https://app.woto.be/listings/audi/e-tron/e95d5403-a7c4-4ff1-917d-04e657ed1929",
       "modele": "Audi e-tron Sportback 50 S line",
-      "status": "reserve",
+      "status": "visuels_prets_non_programme",
       "format": "v2",
-      "note": "Safety Motors (Golf GTI, V60, Polo : photos serrées, voiture coupée) et Wattiez (Mercedes 180 : arrière coupé sur la seule photo extérieure) écartés au rendu ; Chaufours deux fois faute d'autre garage avec photos utilisables ; CARS TO SALE et Autobedrijf D&B toujours sans logo"
+      "note": "Safety Motors (Golf GTI, V60, Polo : photos serrées, voiture coupée) et Wattiez (Mercedes 180 : arrière coupé sur la seule photo extérieure) écartés au rendu ; Chaufours deux fois faute d'autre garage avec photos utilisables ; CARS TO SALE et Autobedrijf D&B toujours sans logo",
+      "texte": "Audi e-tron Sportback 50 S line\n💚 Disponible sur Woto\n\n2021 · 98 000 km\nÉlectrique · Boîte automatique\n29 999 €\n\n✅ Chez Garage des Chaufours\n🟢 L'annonce complète et le contact du vendeur sur Woto : lien en commentaire\n\n#Woto #VoitureOccasion #Belgique #Audi #etron",
+      "visuels": [
+        "posts/2026-12-11/woto-audi-e-tron-sportback-21h30-fb.jpg",
+        "posts/2026-12-11/woto-audi-e-tron-sportback-21h30-ig.jpg"
+      ],
+      "erreur": "09/12 15h47 : Chrome du Mac injoignable (extension non connectée), rien programmé dans Meta ; tag FB à poser à la programmation"
     }
   ]
 }
