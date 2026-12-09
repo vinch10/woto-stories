@@ -1062,7 +1062,8 @@
       "prix": 35999,
       "visuel": "posts/2026-12-09/woto-audi-q5-sportback-7h30-fb.jpg",
       "texte": "nouveau format 07/12 (mis à jour le 08/12 à la demande de Vincent)",
-      "tag": "ok"
+      "tag": "ok",
+      "comment": "erreur : Chrome du Mac injoignable à 7h36 et 7h38 (extension Claude non connectée), aucun commentaire posté ; à rattraper au passage suivant"
     },
     {
       "slot": "2026-12-09T12:15",
