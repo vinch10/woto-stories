@@ -1252,7 +1252,7 @@
       "slot": "2026-12-12T07:30",
       "garage": "492cd13f-2cff-4136-bf51-33af2631c1dd",
       "listing": "https://app.woto.be/listings/ford/focus/000724de-9136-4f87-9cde-7c1d7e0045a3",
-      "modele": "Ford Focus 1.0 EcoBoost",
+      "modele": "Ford Focus 1.0",
       "status": "reserve",
       "prix": 5500
     },
@@ -1267,18 +1267,18 @@
     {
       "slot": "2026-12-12T17:00",
       "garage": "luxury-cars-center-by-alfonso",
-      "listing": "https://app.woto.be/listings/alfa-romeo/147/152f83e6-5af2-4df9-b0f5-5ba0948c11e2",
-      "modele": "Alfa Romeo 147 GTA",
+      "listing": "https://app.woto.be/listings/lancia/fulvia/a68cc040-2f9e-4e43-8c5b-824a1ead7620",
+      "modele": "Lancia Fulvia 3 1.3 S",
       "status": "reserve",
-      "prix": 17499
+      "prix": 18999
     },
     {
       "slot": "2026-12-12T19:30",
-      "garage": "safety-motors",
-      "listing": "https://app.woto.be/listings/mercedes-benz/cla-180/4582e17a-e821-4237-bcf6-d5aaf78d9ad3",
-      "modele": "Mercedes-Benz CLA 180 d Shooting Brake AMG",
+      "garage": "salaz-motors",
+      "listing": "https://app.woto.be/listings/seat/ibiza/42a64e3a-9b65-41b7-9a51-af6e5295bfd1",
+      "modele": "SEAT Ibiza SC 1.6 TDI 30 Years",
       "status": "reserve",
-      "prix": 23750
+      "prix": 3890
     },
     {
       "slot": "2026-12-12T21:30",
