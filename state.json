@@ -1808,18 +1808,20 @@
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://www.woto.be/listings/audi/a4/37f34230-de56-4b2d-b80c-e550356aaece",
       "slot": "2026-12-10T07:30",
-      "status": "reserve",
+      "status": "publie_fb_ig",
       "prix": 13990,
       "modele": "Audi A4 Avant",
       "visuel": "stories/2026-12-10/woto-a4-7h30.jpg",
-      "note": "1re photo, --photo-h 812 ; visuel prêt et déposé dans le dossier Mac Woto Stories le 09/12 15h40, pas encore programmé (extension Chrome non connectée aux passages 8h12 et 14h12)"
+      "note": "1re photo, --photo-h 812 ; visuel prêt et déposé dans le dossier Mac Woto Stories le 09/12 15h40, pas encore programmé (extension Chrome non connectée aux passages 8h12 et 14h12) ; rattrapage « Partager maintenant » le 10/12 à 8h16 (créneau 7h30 manqué)",
+      "publie_a": "2026-12-10T08:16",
+      "rattrapage": true
     },
     {
       "channel": "meta_sticker",
       "garage": "salaz-motors",
       "listing": "https://www.woto.be/listings/mercedes-benz/c-300/4064f685-6813-47cd-86da-953596d32afd",
       "slot": "2026-12-10T09:00",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 28490,
       "modele": "Mercedes C 300 e",
       "visuel": "stories/2026-12-10/woto-c300e-9h00.jpg",
