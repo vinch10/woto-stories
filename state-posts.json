@@ -1247,6 +1247,46 @@
         "posts/2026-12-11/woto-audi-e-tron-sportback-21h30-ig.jpg"
       ],
       "erreur": "09/12 15h47 : Chrome du Mac injoignable (extension non connectée), rien programmé dans Meta ; tag FB à poser à la programmation"
+    },
+    {
+      "slot": "2026-12-12T07:30",
+      "garage": "492cd13f-2cff-4136-bf51-33af2631c1dd",
+      "listing": "https://app.woto.be/listings/ford/focus/000724de-9136-4f87-9cde-7c1d7e0045a3",
+      "modele": "Ford Focus 1.0 EcoBoost",
+      "status": "reserve",
+      "prix": 5500
+    },
+    {
+      "slot": "2026-12-12T12:15",
+      "garage": "garage-des-chaufours",
+      "listing": "https://app.woto.be/listings/audi/q2/16484527-143d-46d8-afa3-7bc071b200f4",
+      "modele": "Audi Q2 35 TFSI S tronic",
+      "status": "reserve",
+      "prix": 18999
+    },
+    {
+      "slot": "2026-12-12T17:00",
+      "garage": "luxury-cars-center-by-alfonso",
+      "listing": "https://app.woto.be/listings/alfa-romeo/147/152f83e6-5af2-4df9-b0f5-5ba0948c11e2",
+      "modele": "Alfa Romeo 147 GTA",
+      "status": "reserve",
+      "prix": 17499
+    },
+    {
+      "slot": "2026-12-12T19:30",
+      "garage": "safety-motors",
+      "listing": "https://app.woto.be/listings/mercedes-benz/cla-180/4582e17a-e821-4237-bcf6-d5aaf78d9ad3",
+      "modele": "Mercedes-Benz CLA 180 d Shooting Brake AMG",
+      "status": "reserve",
+      "prix": 23750
+    },
+    {
+      "slot": "2026-12-12T21:30",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://app.woto.be/listings/volkswagen/golf/678557ec-7ab5-4ef8-b327-06b3d3bcd69a",
+      "modele": "Volkswagen Golf 1.6 TDI",
+      "status": "reserve",
+      "prix": 13490
     }
   ]
 }
