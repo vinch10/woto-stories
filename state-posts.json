@@ -1273,40 +1273,86 @@
       "garage": "492cd13f-2cff-4136-bf51-33af2631c1dd",
       "listing": "https://app.woto.be/listings/ford/focus/000724de-9136-4f87-9cde-7c1d7e0045a3",
       "modele": "Ford Focus 1.0",
-      "status": "reserve",
-      "prix": 5500
+      "status": "programme_fb_ig",
+      "prix": 5500,
+      "tag": "aucun",
+      "tag_page": "page Facebook CARS TO SALE introuvable (seulement des groupes)",
+      "format": "v2",
+      "visuels": [
+        "posts/2026-12-12/woto-ford-focus-7h30-fb.jpg",
+        "posts/2026-12-12/woto-ford-focus-7h30-ig.jpg"
+      ],
+      "tag_ig": "aucun (compte Instagram du garage non confirmé)",
+      "programme": "10/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée",
+      "nouveau_garage": true
     },
     {
       "slot": "2026-12-12T12:15",
       "garage": "garage-des-chaufours",
       "listing": "https://app.woto.be/listings/audi/q2/16484527-143d-46d8-afa3-7bc071b200f4",
       "modele": "Audi Q2 35 TFSI S tronic",
-      "status": "reserve",
-      "prix": 18999
+      "status": "programme_fb_ig",
+      "prix": 18999,
+      "tag": "ok",
+      "tag_page": "Garage des Chaufours SRL",
+      "format": "v2",
+      "visuels": [
+        "posts/2026-12-12/woto-audi-q2-12h15-fb.jpg",
+        "posts/2026-12-12/woto-audi-q2-12h15-ig.jpg"
+      ],
+      "tag_ig": "aucun (compte Instagram du garage non confirmé)",
+      "programme": "10/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée"
     },
     {
       "slot": "2026-12-12T17:00",
       "garage": "luxury-cars-center-by-alfonso",
       "listing": "https://app.woto.be/listings/lancia/fulvia/a68cc040-2f9e-4e43-8c5b-824a1ead7620",
       "modele": "Lancia Fulvia 3 1.3 S",
-      "status": "reserve",
-      "prix": 18999
+      "status": "programme_fb_ig",
+      "prix": 18999,
+      "tag": "ok",
+      "tag_page": "Luxury Cars Center SRL (logo identique)",
+      "format": "v2",
+      "visuels": [
+        "posts/2026-12-12/woto-lancia-fulvia-17h-fb.jpg",
+        "posts/2026-12-12/woto-lancia-fulvia-17h-ig.jpg"
+      ],
+      "tag_ig": "aucun (compte Instagram du garage non confirmé)",
+      "programme": "10/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée"
     },
     {
       "slot": "2026-12-12T19:30",
       "garage": "salaz-motors",
       "listing": "https://app.woto.be/listings/seat/ibiza/42a64e3a-9b65-41b7-9a51-af6e5295bfd1",
       "modele": "SEAT Ibiza SC 1.6 TDI 30 Years",
-      "status": "reserve",
-      "prix": 3890
+      "status": "programme_fb_ig",
+      "prix": 3890,
+      "tag": "ok",
+      "tag_page": "Salaz Motors",
+      "format": "v2",
+      "visuels": [
+        "posts/2026-12-12/woto-seat-ibiza-sc-19h30-fb.jpg",
+        "posts/2026-12-12/woto-seat-ibiza-sc-19h30-ig.jpg"
+      ],
+      "tag_ig": "aucun (compte Instagram du garage non confirmé)",
+      "programme": "10/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée"
     },
     {
       "slot": "2026-12-12T21:30",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://app.woto.be/listings/volkswagen/golf/678557ec-7ab5-4ef8-b327-06b3d3bcd69a",
       "modele": "Volkswagen Golf 1.6 TDI",
-      "status": "reserve",
-      "prix": 13490
+      "status": "programme_fb_ig",
+      "prix": 13490,
+      "tag": "ok",
+      "tag_page": "Siyam-Cars",
+      "format": "v2",
+      "visuels": [
+        "posts/2026-12-12/woto-vw-golf-21h30-fb.jpg",
+        "posts/2026-12-12/woto-vw-golf-21h30-ig.jpg"
+      ],
+      "tag_ig": "aucun (compte Instagram du garage non confirmé)",
+      "programme": "10/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée"
     }
   ]
 }
