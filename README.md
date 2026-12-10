@@ -2,33 +2,36 @@
 
 Mis à jour à chaque passage. Heures de Bruxelles. Sur chaque story, Facebook et Instagram : sticker « Voir l'annonce → ».
 
-## Mercredi 9 décembre
+## Jeudi 10 décembre
 
-Sorties : 7h30 BMW 520 Touring, 9h00 SEAT Leon ST, 10h30 Opel Zafira Tourer, 12h00 VW Tiguan, 13h30 Citroën Berlingo, 15h00 SEAT Arona. À venir (programmées FB+IG) :
+Sortie : 7h30 Audi A4 Avant (Siyam Cars), publiée en rattrapage à 8h16 avec « Partager maintenant ». À venir (programmées FB+IG, sticker « Voir l'annonce → ») :
+
+| 9h00 | 10h30 | 12h00 | 13h30 | 15h00 |
+|---|---|---|---|---|
+| <img src="stories/2026-12-10/woto-c300e-9h00.jpg" width="160"> | <img src="stories/2026-12-10/woto-golf-10h30.jpg" width="160"> | <img src="stories/2026-12-10/woto-a3-cabriolet-12h00.jpg" width="160"> | <img src="stories/2026-12-10/woto-b180-13h30.jpg" width="160"> | <img src="stories/2026-12-10/woto-t6-caravelle-15h00.jpg" width="160"> |
+| Mercedes C 300 e, Salaz Motors | Volkswagen Golf, Siyam Cars | Audi A3 Cabriolet, Salaz Motors | Mercedes B 180, Siyam Cars | Volkswagen T6 Caravelle, Salaz Motors |
 
 | 16h30 | 18h00 | 19h30 | 21h00 |
 |---|---|---|---|
-| <img src="stories/2026-12-09/woto-c4-spacetourer-16h30.jpg" width="160"> | <img src="stories/2026-12-09/woto-bmw318-18h00.jpg" width="160"> | <img src="stories/2026-12-09/woto-sportage-19h30.jpg" width="160"> | <img src="stories/2026-12-09/woto-twingo-21h00-0912.jpg" width="160"> |
-| Citroën C4 SpaceTourer, Siyam Cars | BMW 318d, Salaz Motors | Kia Sportage, Siyam Cars | Renault Twingo, Salaz Motors |
+| <img src="stories/2026-12-10/woto-p2008-16h30.jpg" width="160"> | <img src="stories/2026-12-10/woto-mercedes190-18h00.jpg" width="160"> | <img src="stories/2026-12-10/woto-superb-19h30.jpg" width="160"> | <img src="stories/2026-12-10/woto-polo-21h00.jpg" width="160"> |
+| Peugeot 2008, Siyam Cars | Mercedes 190, Salaz Motors | Škoda Superb, Siyam Cars | Volkswagen Polo, Siyam Cars |
 
-## Jeudi 10 décembre
+## Vendredi 11 décembre
 
-⚠️ Visuels prêts, voitures réservées et JPEG déposés dans le dossier Mac, **toujours pas programmés dans Meta** : extension Chrome non connectée aux passages de 8h12 et de 14h12. Prochain passage le 10/12 à 8h12 : le 7h30 sera rattrapé avec « Partager maintenant » (moins de 2 h de retard), le reste programmé. Si Chrome est rouvert avant, relancer la tâche suffit.
+Programmées FB+IG avec sticker :
 
 | 7h30 | 9h00 | 10h30 | 12h00 | 13h30 |
 |---|---|---|---|---|
-| <img src="stories/2026-12-10/woto-a4-7h30.jpg" width="160"> | <img src="stories/2026-12-10/woto-c300e-9h00.jpg" width="160"> | <img src="stories/2026-12-10/woto-golf-10h30.jpg" width="160"> | <img src="stories/2026-12-10/woto-a3-cabriolet-12h00.jpg" width="160"> | <img src="stories/2026-12-10/woto-b180-13h30.jpg" width="160"> |
-| Audi A4 Avant, Siyam Cars | Mercedes C 300 e, Salaz Motors | Volkswagen Golf, Siyam Cars | Audi A3 Cabriolet, Salaz Motors | Mercedes B 180, Siyam Cars |
+| <img src="stories/2026-12-11/woto-alfa-spider-7h30.jpg" width="160"> | <img src="stories/2026-12-11/woto-fiat500x-9h00.jpg" width="160"> | <img src="stories/2026-12-11/woto-fiat1100-10h30.jpg" width="160"> | <img src="stories/2026-12-11/woto-duster-12h00.jpg" width="160"> | <img src="stories/2026-12-11/woto-alfetta-13h30.jpg" width="160"> |
+| Alfa Romeo Spider, Luxury Cars Center | Fiat 500X, Siyam Cars | Fiat 1100, Luxury Cars Center | Dacia Duster, Siyam Cars | Alfa Romeo Alfetta, Luxury Cars Center |
 
 | 15h00 | 16h30 | 18h00 | 19h30 | 21h00 |
 |---|---|---|---|---|
-| <img src="stories/2026-12-10/woto-t6-caravelle-15h00.jpg" width="160"> | <img src="stories/2026-12-10/woto-p2008-16h30.jpg" width="160"> | <img src="stories/2026-12-10/woto-mercedes190-18h00.jpg" width="160"> | <img src="stories/2026-12-10/woto-superb-19h30.jpg" width="160"> | <img src="stories/2026-12-10/woto-polo-21h00.jpg" width="160"> |
-| Volkswagen T6 Caravelle, Salaz Motors | Peugeot 2008, Siyam Cars | Mercedes 190, Salaz Motors | Škoda Superb, Siyam Cars | Volkswagen Polo, Siyam Cars |
+| <img src="stories/2026-12-11/woto-a180-15h00.jpg" width="160"> | <img src="stories/2026-12-11/woto-alfasud-16h30.jpg" width="160"> | <img src="stories/2026-12-11/woto-mokka-18h00.jpg" width="160"> | <img src="stories/2026-12-11/woto-sj410-19h30.jpg" width="160"> | <img src="stories/2026-12-11/woto-polo-21h00-1112.jpg" width="160"> |
+| Mercedes A 180, Siyam Cars | Alfa Romeo Alfasud, Luxury Cars Center | Opel Mokka X, Siyam Cars | Suzuki SJ 410, Luxury Cars Center | Volkswagen Polo, Siyam Cars |
 
-Toutes des voitures jamais montrées (pas de boucle). Écartées ce passage : Mons BMW 418 Gran Coupé (« offre réservée aux professionnels »), Suzuki Wagon R MC Cars (avant coupé sur la seule photo correcte), Audi Q3 Sportback, Audi Q5 et VW Tiguan Salaz (galeries avec photos d'un autre garage), Garage des Chaufours (2e prix « Pour Professionnels » toujours présent) ; Wattiez, Cardoen, Garage Privé, Safety et Niya sans voiture nouvelle présentable.
+Toutes des voitures jamais montrées (pas de boucle). Alternance Luxury / Siyam : seuls garages avec des voitures nouvelles présentables. Écartées : VW Eos Salaz et Volvo XC60 Wattiez (vente marchand/export, XC60 incendié), Lancia Fulvia Luxury (72 158 km en description contre 72 518 sur la fiche), Kia Sportage SabanAuto (104 000 km en description contre 83 000), Captur, Mini Cooper et Stonic SabanAuto (voiture coupée sur toutes les photos, rendus vérifiés). Sautés : Garage des Chaufours (2e prix « Professionnels » toujours présent), CARS TO SALE, Autobedrijf D&B et Imperial Motors Belgium (sans logo propre), Salaz (photos à bandeau ou fiches marchand), les autres sans voiture nouvelle présentable.
 
-Passage du 09/12 8h12 : scan 499 fiches sur 499 du sitemap (25 en erreur), 23 garages pros, aucun nouveau garage. Stories du 09/12 toutes au stock, prix inchangés, aucun doublon avec les publications. Chrome (extension non connectée) puis le Mac injoignables : agenda Meta non vérifié, 10/12 non programmé.
-
-Passage du 09/12 14h12 (15h32) : scan 499 fiches sur 499 (25 en erreur), 23 garages pros, aucun nouveau garage. Stories restantes du 09/12 et réservations du 10/12 toutes au stock, prix inchangés, aucun doublon avec les publications. Agenda Meta non vérifié (Chrome injoignable).
+Passage du 10/12 8h12 : scan 512 fiches sur 512 du sitemap (25 en erreur, motos sans données structurées), 24 garages pros. Nouveau garage : Imperial Motors Belgium (2 fiches : BMW 116i, Audi A3 Sportback), ajouté à `garages.json` mais son logo de page pro est celui de Garage des Chaufours : logo à fournir avant son premier visuel. Chrome de nouveau connecté : 7h30 rattrapé à 8h16, 9 stories du 10/12 et 10 du 11/12 programmées FB+IG avec sticker, vues dans l'agenda (Instagram n'y affiche pas les stories, comme les jours précédents). Aucun doublon avec les publications ; stories du jour toutes au stock, prix inchangés.
 
 Règles : [RULES.md](RULES.md)
