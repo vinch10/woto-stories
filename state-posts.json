@@ -1371,43 +1371,87 @@
       "garage": "ryan-khemir",
       "listing": "https://www.woto.be/listings/mercedes-benz/gla-200/726861a2-17d1-4e7e-81cc-206d3cfe6f17",
       "modele": "Mercedes-Benz GLA 200 d 8G-DCT",
-      "status": "reserve",
-      "prix": 34900
+      "status": "programme_fb_ig",
+      "prix": 34900,
+      "tag": "ok",
+      "tag_page": "Mercedes-Center Wasmuel (7,1 K followers)",
+      "tag_ig": "aucun (compte Instagram non confirmé)",
+      "visuels": [
+        "posts/2026-12-13/woto-mercedes-gla-200d-7h30-fb.jpg",
+        "posts/2026-12-13/woto-mercedes-gla-200d-7h30-ig.jpg"
+      ],
+      "note": "nouvel arrivage (« Nouvel arrivage » dans la description) ; photo 5 (profil, voiture entière)",
+      "format": "v2",
+      "programme": "11/12 passage 15h47 (lancé 16h23) : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
     },
     {
       "slot": "2026-12-13T12:15",
       "garage": "luxury-cars-center-by-alfonso",
       "listing": "https://www.woto.be/listings/alfa-romeo/gt/d5b8d0f8-3571-45b2-b3bb-ee937c988d9c",
       "modele": "Alfa Romeo GT 1750 Veloce Série 2",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 43999,
-      "note": "Safety Motors écarté au rendu (Golf GTI, CLA, Polo : toutes les photos serrées, voiture coupée)"
+      "note": "Safety Motors écarté au rendu (Golf GTI, CLA, Polo : toutes les photos serrées, voiture coupée)",
+      "tag": "ok",
+      "tag_page": "Luxury Cars Center SRL (876 followers)",
+      "tag_ig": "aucun (compte Instagram non confirmé)",
+      "visuels": [
+        "posts/2026-12-13/woto-alfa-romeo-gt-1750-12h15-fb.jpg",
+        "posts/2026-12-13/woto-alfa-romeo-gt-1750-12h15-ig.jpg"
+      ],
+      "format": "v2",
+      "programme": "11/12 passage 15h47 (lancé 16h23) : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
     },
     {
       "slot": "2026-12-13T17:00",
       "garage": "ppauto",
       "listing": "https://www.woto.be/listings/renault/clio/f85516fa-f766-4df4-8424-a2051c5919b2",
       "modele": "Renault Clio 0.9 TCe Cool",
-      "status": "reserve",
-      "prix": 6999
+      "status": "programme_fb_ig",
+      "prix": 6999,
+      "tag": "aucun",
+      "tag_page": "page Facebook PP Auto introuvable",
+      "visuels": [
+        "posts/2026-12-13/woto-renault-clio-17h-fb.jpg",
+        "posts/2026-12-13/woto-renault-clio-17h-ig.jpg"
+      ],
+      "format": "v2",
+      "programme": "11/12 passage 15h47 (lancé 16h23) : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
     },
     {
       "slot": "2026-12-13T19:30",
       "garage": "wattiez-motors-srl",
       "listing": "https://www.woto.be/listings/fiat/punto/288513e4-b473-4b35-94f2-7689509a1ec3",
       "modele": "Fiat Punto 1.2i 5 portes",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 5799,
-      "note": "BMW 218i Gran Tourer et Peugeot 3008 Wattiez écartées (une seule photo extérieure, voiture coupée)"
+      "note": "BMW 218i Gran Tourer et Peugeot 3008 Wattiez écartées (une seule photo extérieure, voiture coupée)",
+      "tag": "ok",
+      "tag_page": "Wattiez Motors SRL (445 followers)",
+      "tag_ig": "aucun",
+      "visuels": [
+        "posts/2026-12-13/woto-fiat-punto-19h30-fb.jpg",
+        "posts/2026-12-13/woto-fiat-punto-19h30-ig.jpg"
+      ],
+      "format": "v2",
+      "programme": "11/12 passage 15h47 (lancé 16h23) : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
     },
     {
       "slot": "2026-12-13T21:30",
       "garage": "492cd13f-2cff-4136-bf51-33af2631c1dd",
       "listing": "https://www.woto.be/listings/opel/insignia/6cedba84-0fd5-4724-aecc-fbf11e8e390a",
       "modele": "Opel Insignia 1.6 CDTI",
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "prix": 6500,
-      "note": "BMW iX2 Garage Privé écartée (offre configurateur, images constructeur) ; Ford Fiesta ST Mons écartée (galerie avec d'autres voitures) ; C3 et 500X CARS TO SALE accidentées"
+      "note": "BMW iX2 Garage Privé écartée (offre configurateur, images constructeur) ; Ford Fiesta ST Mons écartée (galerie avec d'autres voitures) ; C3 et 500X CARS TO SALE accidentées",
+      "tag": "aucun",
+      "tag_page": "page Facebook CARS TO SALE introuvable",
+      "visuels": [
+        "posts/2026-12-13/woto-opel-insignia-21h30-fb.jpg",
+        "posts/2026-12-13/woto-opel-insignia-21h30-ig.jpg"
+      ],
+      "format": "v2",
+      "programme": "11/12 passage 15h47 (lancé 16h23) : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
     }
   ]
 }

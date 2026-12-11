@@ -12,7 +12,8 @@
     "page": "https://app.woto.be/professional/luxury-cars-center-by-alfonso",
     "logo": "assets/logos/luxury.png",
     "logo_box": "284x170",
-    "fb_page": "Luxury Cars Center SRL (876 followers, logo identique)"
+    "fb_page": "Luxury Cars Center SRL (876 followers, logo identique)",
+    "fb_like": true
   },
   "garage-des-chaufours": {
     "name": "Garage des Chaufours",
