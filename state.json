@@ -2045,30 +2045,30 @@
   },
   {
    "channel": "meta_sticker",
-   "garage": "safety-motors",
-   "listing": "https://www.woto.be/listings/mercedes-benz/cla-180/4582e17a-e821-4237-bcf6-d5aaf78d9ad3",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/volkswagen/tiguan/c31255cf-9317-4267-bf2e-40af934fe5f0",
    "slot": "2026-12-12T07:30",
    "status": "reserve",
-   "prix": 23750,
-   "modele": "Mercedes CLA 180 d"
-  },
-  {
-   "channel": "meta_sticker",
-   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-   "listing": "https://www.woto.be/listings/skoda/karoq/560f6ec4-5dc6-4aae-966e-fd412e7086ba",
-   "slot": "2026-12-12T09:00",
-   "status": "reserve",
-   "prix": 18990,
-   "modele": "Škoda Karoq"
+   "prix": 16990,
+   "modele": "Volkswagen Tiguan"
   },
   {
    "channel": "meta_sticker",
    "garage": "wattiez-motors-srl",
    "listing": "https://www.woto.be/listings/bmw/218/0be5a39c-d0bb-4fa1-ac37-34c4eaaf1dab",
-   "slot": "2026-12-12T10:30",
+   "slot": "2026-12-12T09:00",
    "status": "reserve",
    "prix": 11899,
    "modele": "BMW 218 Gran Tourer"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/skoda/karoq/560f6ec4-5dc6-4aae-966e-fd412e7086ba",
+   "slot": "2026-12-12T10:30",
+   "status": "reserve",
+   "prix": 18990,
+   "modele": "Škoda Karoq"
   },
   {
    "channel": "meta_sticker",
@@ -2099,12 +2099,12 @@
   },
   {
    "channel": "meta_sticker",
-   "garage": "safety-motors",
-   "listing": "https://www.woto.be/listings/volkswagen/golf-gti/883f6073-86f2-4424-9de8-be2a70a0897d",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/audi/a3/d108ee56-c602-4358-8cde-8cfcae9c0f41",
    "slot": "2026-12-12T16:30",
    "status": "reserve",
-   "prix": 18990,
-   "modele": "Volkswagen Golf GTI"
+   "prix": 13990,
+   "modele": "Audi A3"
   },
   {
    "channel": "meta_sticker",
@@ -2117,12 +2117,12 @@
   },
   {
    "channel": "meta_sticker",
-   "garage": "wattiez-motors-srl",
-   "listing": "https://www.woto.be/listings/alfa-romeo/mito/25ccce31-2ad0-481e-91f3-711eba327c33",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/renault/megane/ca8647de-2d94-4a44-8ac2-b29e6bfda6d1",
    "slot": "2026-12-12T19:30",
    "status": "reserve",
-   "prix": 6999,
-   "modele": "Alfa Romeo MiTo"
+   "prix": 10990,
+   "modele": "Renault Mégane"
   },
   {
    "channel": "meta_sticker",
