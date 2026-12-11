@@ -1,2029 +1,2137 @@
 {
-  "posts": [
-    {
-      "slot": "2026-11-04T11:55",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://app.woto.be/listings/opel/zafira-tourer/a26ca806-3acf-47f7-9cb5-e9b608692489",
-      "channel": "ghl_bouton_dessine"
-    },
-    {
-      "slot": "2026-11-04T16:00",
-      "garage": "luxury-cars-center-by-alfonso",
-      "listing": "https://app.woto.be/utilitaires/renault/trafic-vip-tva-deductible/570b2d97-a660-4709-9988-cdc81eb4b605",
-      "channel": "ghl_bouton_dessine"
-    },
-    {
-      "slot": "2026-11-04T17:58",
-      "garage": "mons-automobiles",
-      "listing": "https://app.woto.be/listings/abarth/595c/23fb3f9b-a906-46f7-9d3c-0a41a6a1f8dc",
-      "note": "test via Meta Business Suite : lien à balayer sur Facebook à 17h57, sticker lien « Voir l'annonce → » sur Instagram à 18h16, à la demande de Vincent"
-    },
-    {
-      "slot": "2026-11-04T20:00",
-      "garage": "garage-des-chaufours",
-      "listing": "https://app.woto.be/listings/bmw/x4/342970fb-119f-436b-b7f2-80f4a702c44f",
-      "channel": "meta_sticker"
-    },
-    {
-      "slot": "2026-11-05T07:30",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://app.woto.be/listings/kia/picanto/04b1272b-6c8e-40db-95bb-69301d05675a",
-      "channel": "meta_sticker"
-    },
-    {
-      "slot": "2026-11-05T16:00",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://app.woto.be/utilitaires/citroen/berlingo/ed2c6075-edb3-4a5c-b126-ca5d85568ca1",
-      "channel": "meta_sticker"
-    },
-    {
-      "slot": "2026-11-05T20:00",
-      "garage": "garage-des-chaufours",
-      "listing": "https://app.woto.be/listings/audi/a3/41a1aa40-79b0-40fe-95d2-1223ea0a48b8",
-      "channel": "meta_sticker"
-    },
-    {
-      "slot": "2026-11-06T07:30",
-      "garage": "cardoen-mons",
-      "listing": "https://app.woto.be/listings/citroen/berlingo/ec16c17f-ee65-4a1a-b9c9-577eead49621",
-      "channel": "meta_sticker"
-    },
-    {
-      "slot": "2026-11-06T16:00",
-      "garage": "luxury-cars-center-by-alfonso",
-      "listing": "https://app.woto.be/listings/maserati/ghibli/00ffcef3-dede-41b7-8dd1-b9a13b662463",
-      "channel": "meta_sticker"
-    },
-    {
-      "slot": "2026-11-06T20:00",
-      "garage": "mons-automobiles",
-      "listing": "https://app.woto.be/listings/honda/hr-v/7bd788af-0d75-4e2a-9888-49e82a9435ab",
-      "channel": "meta_sticker"
-    },
-    {
-      "slot": "2026-11-07T07:30",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://app.woto.be/listings/kia/xceed/87c1e79b-9993-4bd6-b94d-7118fdf90bb4",
-      "channel": "meta_sticker"
-    },
-    {
-      "slot": "2026-11-07T16:00",
-      "garage": "cardoen-mons",
-      "listing": "https://app.woto.be/listings/kia/sportage/f954aa9c-234e-4ca1-96a2-c5c9039f8ac5",
-      "channel": "meta_sticker"
-    },
-    {
-      "slot": "2026-11-07T20:00",
-      "garage": "luxury-cars-center-by-alfonso",
-      "listing": "https://app.woto.be/listings/fiat/500/467dabdb-a7c7-4412-9c93-8f7ee92a233f",
-      "channel": "meta_sticker"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "bcs-franzese",
-      "listing": "https://app.woto.be/listings/mercedes-benz/a-45-amg/c2cd5ab4-a5e3-41cb-828c-3c216c319e82",
-      "slot": "2026-11-08T07:30"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "grs-auto-srl",
-      "listing": "https://app.woto.be/listings/bmw/318/788f0878-d2e7-4cb3-aef8-c56f7237fbea",
-      "slot": "2026-11-08T16:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "auto-vedette-fils-srl",
-      "listing": "https://app.woto.be/listings/volkswagen/golf-sportsvan/fdb3f9d3-8f7d-4d4d-b405-d01e721f2f07",
-      "slot": "2026-11-08T20:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://app.woto.be/listings/volkswagen/t-roc/d0d33dff-7e17-45bc-a0f3-fa6cffcbc101",
-      "slot": "2026-11-09T07:30"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://app.woto.be/listings/fiat/500c-abarth/efe26404-148a-4725-9af8-0dd2f8f3b766",
-      "slot": "2026-11-09T16:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-des-chaufours",
-      "listing": "https://app.woto.be/listings/volkswagen/tiguan/0e6d5348-ecd0-4356-8c5e-e269d8cf2e24",
-      "slot": "2026-11-09T20:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://app.woto.be/listings/kia/picanto/5d879e32-9510-40d1-9b61-e687c2689ca4",
-      "slot": "2026-11-10T07:30"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "mons-automobiles",
-      "listing": "https://app.woto.be/listings/bmw/740/c69f132e-0fe5-4d71-938e-9d277d94219f",
-      "slot": "2026-11-10T16:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "luxury-cars-center-by-alfonso",
-      "listing": "https://app.woto.be/listings/fiat/panda/695a67ca-88cd-42a5-b669-efbc70783ca8",
-      "slot": "2026-11-10T20:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://app.woto.be/listings/kia/stonic/2e235ba9-8e22-452a-b15e-187e8c62760b",
-      "slot": "2026-11-11T10:20",
-      "note": "rattrapage du créneau 7h30 manqué, publié tout de suite à la demande de Vincent"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "mons-automobiles",
-      "listing": "https://app.woto.be/listings/audi/a3/05f04e84-9298-48e6-96a0-ebf39198b713",
-      "slot": "2026-11-11T16:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "grs-auto-srl",
-      "listing": "https://app.woto.be/listings/citroen/c5-aircross/09c935ac-bde6-4c43-9541-c4941f51b194",
-      "slot": "2026-11-11T20:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cardoen-mons",
-      "listing": "https://app.woto.be/listings/volkswagen/t-cross/56b68bee-bdbe-4b9e-b558-c7c8bf31bc7d",
-      "slot": "2026-11-12T07:30"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "bcs-franzese",
-      "listing": "https://app.woto.be/listings/bmw/m4/3381a3db-6fe8-4d74-bdca-c7f81c107641",
-      "slot": "2026-11-12T16:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "luxury-cars-center-by-alfonso",
-      "listing": "https://app.woto.be/listings/mercedes-benz/cla/bb3390cf-6096-46de-b434-5356953d394a",
-      "slot": "2026-11-12T20:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://app.woto.be/listings/volkswagen/taigo/6ac3f821-b5f8-45b0-bcdc-89cbd36b3747",
-      "slot": "2026-11-13T07:30"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "auto-vedette-fils-srl",
-      "listing": "https://app.woto.be/listings/kia/sorento/d71000d7-5c17-4859-ae1b-8ad49f3f900f",
-      "slot": "2026-11-13T16:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://app.woto.be/listings/opel/astra/45df75ab-d0b8-462e-99a7-4ba212600178",
-      "slot": "2026-11-13T20:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://app.woto.be/listings/mercedes-benz/glc-200/9a05ba95-3412-4e3c-b691-12515ae97788",
-      "slot": "2026-11-14T07:30"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-des-chaufours",
-      "listing": "https://app.woto.be/listings/seat/arosa/2ef9cd6e-7a08-4ada-a05b-8b6651665f64",
-      "slot": "2026-11-14T16:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "mons-automobiles",
-      "listing": "https://app.woto.be/listings/bmw/520/94306ed4-8100-434d-946b-8aa6acb1fa6c",
-      "slot": "2026-11-14T20:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "dsh-cars",
-      "listing": "https://app.woto.be/listings/mercedes-benz/cla-180/2c63e27d-2229-44c8-81c8-bacccfbdf34b",
-      "slot": "2026-11-15T07:30"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://app.woto.be/listings/kia/sportage/883ca24b-5de0-48db-81a2-fbbfda9eba83",
-      "slot": "2026-11-15T16:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "auto-vedette-fils-srl",
-      "listing": "https://app.woto.be/listings/audi/a8/f95f44b3-4431-4198-8bc6-4ebbe06f0c4d",
-      "slot": "2026-11-15T20:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "ppauto",
-      "listing": "https://app.woto.be/listings/bmw/116/898876da-04e4-4f75-8f08-3c8e25b9ce4d",
-      "slot": "2026-11-16T07:30",
-      "note": "doublon : la même BMW 116d a été prise en parallèle par le projet posts (publication fil du 17/11 7h30, commit 1fe9ef6 à 10h59). Story non supprimée, décision laissée à Vincent."
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "luxury-cars-center-by-alfonso",
-      "listing": "https://app.woto.be/listings/audi/a3/84fa674e-d5f0-4ab7-9d75-9f77bfd98fcb",
-      "slot": "2026-11-16T16:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://app.woto.be/listings/kia/sportage/5068c296-f4cf-4750-bbd7-f57ff2fe43d1",
-      "slot": "2026-11-16T20:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "sabanauto-quaregnon",
-      "listing": "https://app.woto.be/utilitaires/volkswagen/t5-transporter/0102d5d2-bc34-44fe-a016-f5914a9b310d",
-      "slot": "2026-11-17T07:30"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "mons-automobiles",
-      "listing": "https://app.woto.be/listings/volkswagen/golf/e5cf1313-cd3d-457c-88f9-93215d0c884f",
-      "slot": "2026-11-17T16:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://app.woto.be/listings/audi/q3/1c8bc33b-5e03-49f8-beb3-0cb757fcd03c",
-      "slot": "2026-11-17T20:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "bcs-franzese",
-      "listing": "https://app.woto.be/listings/audi/rs4/e873c4ef-133b-438d-a458-25e6fc72002e",
-      "slot": "2026-11-18T07:30"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://app.woto.be/listings/ford/kuga/194364ec-4c75-40d8-8a41-6113a42a995b",
-      "slot": "2026-11-18T16:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "grs-auto-srl",
-      "listing": "https://app.woto.be/listings/mercedes-benz/c-200/1b2674ae-6889-47af-8ce5-fa317f7e60d2",
-      "slot": "2026-11-18T20:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://app.woto.be/listings/audi/a5/b001eafd-0834-414d-9191-5106ceae5dda",
-      "slot": "2026-11-19T07:30",
-      "note": "programmation confirmée dans l'agenda Meta le 19/11 (Actif sur Facebook et Instagram)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "dsh-cars",
-      "listing": "https://app.woto.be/listings/ford/focus/c2d23834-7506-4d2a-87c9-b3a850c80ad9",
-      "slot": "2026-11-19T16:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "ppauto",
-      "listing": "https://app.woto.be/listings/renault/twingo/6a12acf9-3302-4c55-86c3-3e729691a230",
-      "slot": "2026-11-19T20:00",
-      "note": "début d'un nouveau tour de garages (tirage aléatoire : PP Auto, Mons Automobiles, Wattiez, BCS Franzese, Grs Auto, Kia, Garage Privé Wavre, SabanAuto, Salaz, Luxury Cars) ; Garage des Chaufours sauté : toutes ses fiches affichent un 2e prix « Pour Professionnels » ; Cardoen Mons et Auto Vedette sans voiture disponible"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "mons-automobiles",
-      "listing": "https://app.woto.be/listings/toyota/c-hr/b43b2de3-d84d-4dc0-85af-2d95e62a7ff7",
-      "slot": "2026-11-20T07:30",
-      "note": "publiée, confirmée dans l'agenda Meta le 20/11 (Actif sur Facebook et Instagram)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://app.woto.be/listings/volkswagen/golf-sportsvan/138b4eb8-3a81-40c4-aa48-432075858361",
-      "slot": "2026-11-20T16:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "bcs-franzese",
-      "listing": "https://app.woto.be/listings/mercedes-benz/a-45-amg/1cae4cd5-3f94-49a1-9c97-79e0054979ca",
-      "slot": "2026-11-20T20:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "grs-auto-srl",
-      "listing": "https://app.woto.be/listings/hyundai/kona/52fb103e-0b0b-41e7-84c4-5d5a3008a2f3",
-      "slot": "2026-11-21T07:30",
-      "note": "photo de face (6e de la galerie) : sur les autres la voiture touchait les bords ; sticker placé au glisser JS, les glisser souris s'arrêtaient au milieu de la photo"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://app.woto.be/listings/kia/xceed/46cfcf20-10fa-4d26-934c-8cc5940774b5",
-      "slot": "2026-11-21T16:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://app.woto.be/listings/volvo/s90/7f035672-d3ae-4931-a35b-563bb0b1560f",
-      "slot": "2026-11-21T20:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "sabanauto-quaregnon",
-      "listing": "https://app.woto.be/listings/volkswagen/tiguan/7b6083a4-82f7-4443-9b21-7c0e7737b667",
-      "slot": "2026-11-22T07:30",
-      "note": "2e photo de la galerie (3/4 arrière) : sur les autres la voiture touchait les bords ; T-Roc écarté (voiture coupée), Taigo écarté (10 000 km en description, 11 000 km sur la fiche), Audi A4 et Volvo XC90 écartés (prix pro/export), Seat Leon et Kia Ceed écartés (marchand/export)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://app.woto.be/listings/volkswagen/golf-variant/941aafec-10ee-417a-9b57-be1544cca183",
-      "slot": "2026-11-22T16:00"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://app.woto.be/listings/kia/sportage/64cf9be8-3167-4544-a11d-d9197c8981bb",
-      "slot": "2026-11-22T20:00",
-      "note": "début d'un nouveau tour (tirage aléatoire : Kia, Wattiez, Mons Automobiles, BCS Franzese, DSH Cars, PP Auto, Grs Auto, Garage Privé Wavre, puis SabanAuto, Salaz) ; Luxury Cars sauté (seule fiche dispo : Alfa Giulia 1978 pour pièces, 1 km) ; Garage des Chaufours sauté (2e prix « Pour Professionnels ») ; Cardoen Mons et Auto Vedette sans voiture disponible"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://app.woto.be/listings/fiat/punto/faf46c35-291b-4820-9568-270e6664773b",
-      "slot": "2026-11-23T07:30",
-      "note": "3e photo de la galerie (3/4 avant)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "mons-automobiles",
-      "listing": "https://app.woto.be/utilitaires/volkswagen/t7-transporter/f56ec39c-63a2-4d88-b5e2-56e7ab002f26",
-      "slot": "2026-11-23T16:00",
-      "note": "6e photo (3/4 arrière), --photo-h 810 : sur les autres le van touchait les bords ; description 34000 km arrondi, fiche 33 989 km affichée"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "dsh-cars",
-      "listing": "https://app.woto.be/listings/audi/a5/b6d29d0c-7e67-4966-a948-b33b384e29e0",
-      "slot": "2026-11-23T20:00",
-      "note": "BCS Franzese sauté : seule voiture dispo (Audi TTS) écartée, 30.386 km en description contre 30 586 km sur la fiche"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/bmw/216/434ce201-0f4a-4b79-8644-4a0453dad1ca",
-      "slot": "2026-11-23T22:00",
-      "status": "publie_rattrapage",
-      "note": "rattrapage du créneau 21h00 du 23/11, publiée à 22h00 avec « Partager maintenant » (FB+IG, Actif) ; 2e photo (3/4 arrière) ; SabanAuto sauté (SEAT Ateca et tout le stock : photos serrées, voiture coupée)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "ppauto",
-      "listing": "https://www.woto.be/listings/renault/espace/9dfe015d-25c0-4077-b7c8-ff6c181996ce",
-      "slot": "2026-11-24T07:30",
-      "note": "1re photo, --focus 0 : centrée, le pare-chocs touchait le bord ; supprimée dans Meta le 23/11 à 22h (FB et IG) : doublon avec la publication du 25/11 7h30 (priorité aux publications)",
-      "status": "supprime_doublon"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "mons-automobiles",
-      "listing": "https://www.woto.be/listings/dacia/duster/3b40201d-83ca-4786-9d09-4d40b71a041e",
-      "slot": "2026-11-24T07:30",
-      "status": "programme_fb_ig",
-      "note": "remplace la Renault Espace (doublon publication 25/11) ; 4e photo (3/4 arrière)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "grs-auto-srl",
-      "listing": "https://www.woto.be/listings/peugeot/5008/612734b7-b428-4d51-915d-853fadef1f69",
-      "slot": "2026-11-24T09:00",
-      "status": "programme_fb_ig",
-      "note": "3e photo (3/4 avant) ; km description = fiche"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/bmw/i4/adeaf723-def3-402c-a66e-2f45290cbdf2",
-      "slot": "2026-11-24T10:30",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "dsh-cars",
-      "listing": "https://www.woto.be/listings/audi/q3/70ac308a-f4aa-44bc-a59b-c6c795f253fe",
-      "slot": "2026-11-24T12:00",
-      "status": "programme_fb_ig",
-      "note": "1re photo ; km description = fiche"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/stonic/83ca8816-5811-48ba-87fe-57b1c347ac62",
-      "slot": "2026-11-24T13:30",
-      "status": "programme_fb_ig",
-      "note": "1re photo"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "ppauto",
-      "listing": "https://www.woto.be/listings/renault/clio/43af3eb7-bc8a-40e8-8ddb-a3fac85c0eef",
-      "slot": "2026-11-24T15:00",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re à l'envers)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "grs-auto-srl",
-      "listing": "https://www.woto.be/listings/hyundai/tucson/0d784239-79b7-4896-8c2e-ac9570c27a30",
-      "slot": "2026-11-24T16:00",
-      "note": "2e photo, --photo-h 810 : sur la 1re la roue touchait le bas, pas de place pour le sticker ; km certifié Car-Pass identique à la fiche"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/peugeot/308/3a60a091-b70c-4495-910e-1b3186381e5f",
-      "slot": "2026-11-24T18:00",
-      "status": "programme_fb_ig",
-      "note": "3e photo ; Opel Astra écartée (voiture coupée sur toutes les photos)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/seat/ibiza/b6d5c555-7138-4429-ab05-cee6c2238e0d",
-      "slot": "2026-11-24T19:30",
-      "status": "programme_fb_ig",
-      "note": "2e photo (3/4 arrière) ; début d'un nouveau tour"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/volvo/v60/bb61b7db-1b52-49d8-9f3d-ca4372b096cf",
-      "slot": "2026-11-24T20:00",
-      "note": "2e photo (1re avec cadre jaune Garage Privé). Prochains du tour : SabanAuto, Salaz"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/opel/astra/6452ecb3-7a12-4c9f-bc42-9fbc302bfc51",
-      "slot": "2026-11-25T07:30",
-      "status": "programme_fb_ig"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "grs-auto-srl",
-      "listing": "https://www.woto.be/listings/ds-automobiles/ds-3-crossback/0be33b0c-df32-4ae6-bd27-9c72016a3ff9",
-      "slot": "2026-11-25T09:00",
-      "status": "programme_fb_ig"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "mons-automobiles",
-      "listing": "https://www.woto.be/listings/skoda/scala/f2eda74e-03cb-49e7-b768-9018943c0977",
-      "slot": "2026-11-25T10:30",
-      "status": "programme_fb_ig"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/ceed/fd7180b9-a309-426f-9bb2-8537eb4d395c",
-      "slot": "2026-11-25T12:00",
-      "status": "programme_fb_ig"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/mini/john-cooper-works-clubman/61d52064-f89b-4a14-a79f-d9b61d9ed0f3",
-      "slot": "2026-11-25T13:30",
-      "status": "programme_fb_ig"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/skoda/superb/19a6e642-e675-4f3b-b517-9c09e012ef69",
-      "slot": "2026-11-25T15:00",
-      "status": "programme_fb_ig"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/ford/grand-c-max/5f9bb480-d8b0-4b51-bbea-654d2ac187c4",
-      "slot": "2026-11-25T16:30",
-      "status": "programme_fb_ig"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "mons-automobiles",
-      "listing": "https://www.woto.be/listings/toyota/proace-city/14e96a70-c53c-492b-838f-305765668062",
-      "slot": "2026-11-25T18:00",
-      "status": "programme_fb_ig"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/dodge/ram/0b6cf25a-0990-4f01-9e02-92c22e02a44d",
-      "slot": "2026-11-25T19:30",
-      "status": "programme_fb_ig"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/sportage/38e77a4a-362d-4522-8005-ba46544842f3",
-      "slot": "2026-11-25T21:00",
-      "status": "programme_fb_ig"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "mc-cars",
-      "listing": "https://www.woto.be/listings/seat/ibiza/07348c76-3b8c-48de-959d-294ac36485bb",
-      "slot": "2026-11-26T07:30",
-      "status": "programme_fb_ig",
-      "note": "6e photo, --photo-h 810 ; nouveau garage MC Cars ; Suzuki Alto et Renault Twingo écartées (voiture coupée)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/xceed/cd44a1bb-4ac8-419a-a16f-e02303bc2184",
-      "slot": "2026-11-26T09:00",
-      "status": "programme_fb_ig",
-      "note": "1re photo, nouvel arrivage"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/audi/s3/70e89528-d2c4-4165-b0e8-665fb1a7b957",
-      "slot": "2026-11-26T10:30",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé), nouvel arrivage"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "dsh-cars",
-      "listing": "https://www.woto.be/listings/hyundai/i20/97e797ea-1997-48fc-be31-6dd8d3b1b8cc",
-      "slot": "2026-11-26T12:00",
-      "status": "programme_fb_ig",
-      "note": "1re photo, --photo-h 810 ; nouvel arrivage ; Nissan X-Trail DSH écartée (26 990 € dans la description, 25 990 € sur la fiche)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/peugeot/3008/5e3bdef7-2a0f-4f1d-ba3b-70aaa1e307cc",
-      "slot": "2026-11-26T13:30",
-      "status": "programme_fb_ig",
-      "note": "1re photo, --photo-h 810 ; Peugeot 5008 écartée (voiture coupée)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "grs-auto-srl",
-      "listing": "https://www.woto.be/listings/toyota/aygo/321fa3a7-4c18-4482-8260-1a3feea1e5d2",
-      "slot": "2026-11-26T15:00",
-      "status": "programme_fb_ig",
-      "note": "1re photo ; km certifié Car-Pass = fiche"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/kia/ceed/98ec547e-041a-4177-9a30-4494dfa0b1ed",
-      "slot": "2026-11-26T16:30",
-      "status": "programme_fb_ig",
-      "note": "1re photo, --photo-h 810 ; Škoda Scala écartée (pas de place pour le sticker)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "mons-automobiles",
-      "listing": "https://www.woto.be/listings/mercedes-benz/cla-180/5edd6359-7162-4d07-8484-a8244903fb2b",
-      "slot": "2026-11-26T18:00",
-      "status": "programme_fb_ig",
-      "note": "4e photo, --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "mc-cars",
-      "listing": "https://www.woto.be/listings/citroen/c3/60fff0f3-129b-4362-93ca-2243dd536d8a",
-      "slot": "2026-11-26T19:30",
-      "status": "programme_fb_ig",
-      "note": "2e photo ; MC Cars"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/toyota/proace/e6bba364-911b-4b91-a5a8-c350ac1b089f",
-      "slot": "2026-11-26T21:00",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "mons-automobiles",
-      "listing": "https://www.woto.be/listings/mercedes-benz/a-180/9d1ab705-768e-492a-b9a9-571864ee4905",
-      "slot": "2026-11-27T07:30",
-      "status": "programme_fb_ig",
-      "note": "1re photo, --photo-h 810 ; Seat Ibiza et C5 Aircross Mons écartés (photos trop serrées), Picanto/X1/Trafic Mons écartés (galeries mélangées), BMW X5 Mons écarté (réservé aux marchands)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/volkswagen/taigo/abb64c3a-09a4-4350-a4c9-3faa9e4705ad",
-      "slot": "2026-11-27T09:00",
-      "status": "programme_fb_ig",
-      "note": "1re photo (bandeau Salaz en haut, recouvert par la courbe)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/sportage/b78eb599-e30f-4679-8935-c582a257d2fe",
-      "slot": "2026-11-27T10:30",
-      "status": "programme_fb_ig",
-      "note": "1re photo, nouvelle voiture Kia"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/audi/a4/ae5d9edf-aa41-4e88-b558-b55449f4dff2",
-      "slot": "2026-11-27T12:00",
-      "status": "programme_fb_ig",
-      "note": "3e photo, --photo-h 810, focus 0.42 (1re photo : voiture coupée)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "grs-auto-srl",
-      "listing": "https://www.woto.be/listings/volkswagen/up/6a8c7f4b-a134-42b9-9aaf-adafc8b5fbe3",
-      "slot": "2026-11-27T13:30",
-      "status": "programme_fb_ig",
-      "note": "1re photo ; km certifié Car-Pass = fiche ; seule voiture neuve de Grs Auto"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/volkswagen/tiguan/e9668ed9-0fc3-4064-8f01-c7555be23b85",
-      "slot": "2026-11-27T15:00",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/renault/modus/c84d3f00-c194-43c3-a1bf-8abd59a4a2d9",
-      "slot": "2026-11-27T16:30",
-      "status": "programme_fb_ig",
-      "note": "3e photo, --photo-h 810 ; remplace la Suzuki Alto MC Cars (voiture coupée sur toutes les photos)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/stonic/f7252f72-c205-4830-ad6c-1198151ada41",
-      "slot": "2026-11-27T18:00",
-      "status": "programme_fb_ig",
-      "note": "1re photo"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/volkswagen/golf/0d16d260-6777-4b2c-90e7-572779dcb0e7",
-      "slot": "2026-11-27T19:30",
-      "status": "programme_fb_ig",
-      "note": "1re photo, --photo-h 810 (bandeau Salaz recouvert par la courbe)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/hyundai/ioniq-5/28e01163-b50b-4bbc-a61b-0a398667986f",
-      "slot": "2026-11-27T21:00",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "ryan-khemir",
-      "listing": "https://www.woto.be/listings/mercedes-benz/gla-180/934c6833-38ff-4dec-8724-aac1181dc85f",
-      "slot": "2026-11-28T07:30",
-      "status": "programme_fb_ig",
-      "note": "4e photo (profil) ; nouveau garage Ryan Khemir, prioritaire ; A 200 et E 200 écartées (2e prix « net » TVA déductible dans la description)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/stonic/92dc278d-fdcf-4ccc-aa33-80dfa650f06a",
-      "slot": "2026-11-28T09:00",
-      "status": "programme_fb_ig",
-      "note": "1re photo (vitrine Kia) ; XCeed Kia déjà pris par les publications du 29/11"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/opel/astra/7c9d16a4-865d-407b-a4eb-8ca21d62242e",
-      "slot": "2026-11-28T10:30",
-      "status": "programme_fb_ig",
-      "note": "6e photo (3/4 arrière) ; photos avant : voiture coupée"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/bmw/218/284312ab-73ec-492f-9e29-503e311d693d",
-      "slot": "2026-11-28T12:00",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/utilitaires/mercedes-benz/vito/a1c5e3c3-7548-4203-b9a7-cb04697e42b7",
-      "slot": "2026-11-28T13:30",
-      "status": "programme_fb_ig",
-      "note": "3e photo ; Salaz BMW 118 écartée (bandeau Salaz visible sur toutes les photos)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "mons-automobiles",
-      "listing": "https://www.woto.be/listings/toyota/proace-city/5274fa86-0116-4aee-9624-da8d2f6d32bd",
-      "slot": "2026-11-28T15:00",
-      "status": "programme_fb_ig",
-      "note": "4e photo ; km de la fiche (51 000 arrondi dans la description) ; Ford EcoSport écartée (53 700 km dans la description contre 52 766 sur la fiche)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/audi/a3/fcbf4985-cf66-4198-b223-847073c76899",
-      "slot": "2026-11-28T16:30",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé) ; SabanAuto sauté (BMW X3, Captur : voiture coupée sur toutes les photos ; Sportage : écart km)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/ceed/b358c30a-5ae4-471b-a499-0242c1f08076",
-      "slot": "2026-11-28T18:00",
-      "status": "programme_fb_ig",
-      "note": "3e photo, --photo-h 850 (photo trop étroite à 810)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/peugeot/e-208/55964c71-5d64-4c3a-99c7-eb4f449c25e5",
-      "slot": "2026-11-28T19:30",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "ryan-khemir",
-      "listing": "https://www.woto.be/listings/mercedes-benz/cls-220/86711799-547f-4441-abb8-e1e2ab635d6b",
-      "slot": "2026-11-28T21:00",
-      "status": "programme_fb_ig",
-      "note": "3e photo (profil) ; Ryan Khemir, début d'un nouveau tour"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "ryan-khemir",
-      "listing": "https://www.woto.be/listings/mercedes-benz/a-200/859016fc-63ab-4867-8856-b1fa94a81d63",
-      "slot": "2026-11-29T07:30",
-      "status": "programme_fb_ig",
-      "note": "5e photo (profil) ; Salaz sauté (bandeau Salaz visible, voiture coupée)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/peugeot/5008/27620a6c-4d5f-4556-9c55-7cf1264b7d17",
-      "slot": "2026-11-29T09:00",
-      "status": "programme_fb_ig",
-      "note": "3e photo, --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "mons-automobiles",
-      "listing": "https://www.woto.be/listings/seat/ibiza/8a0560f7-f572-4a82-84f2-dac42615f481",
-      "slot": "2026-11-29T10:30",
-      "status": "programme_fb_ig",
-      "note": "4e photo, --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/sportage/64396620-5e54-4c9b-9e37-26d54245b987",
-      "slot": "2026-11-29T12:00",
-      "status": "programme_fb_ig",
-      "note": "1re photo (vitrine Kia)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/tesla/model-3/68dc36a9-75a6-4b9e-8014-5252771452d2",
-      "slot": "2026-11-29T13:30",
-      "status": "programme_fb_ig",
-      "note": "3e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "ryan-khemir",
-      "listing": "https://www.woto.be/listings/mercedes-benz/gls-350/f7bf3d1f-6dc9-4a99-8d3b-95c3780ac711",
-      "slot": "2026-11-29T15:00",
-      "status": "programme_fb_ig",
-      "note": "9e photo (3/4 arrière), --photo-h 810 ; photos avant : voiture coupée"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/opel/zafira-tourer/8139558d-f902-4726-917b-cb5c3dc14eed",
-      "slot": "2026-11-29T16:30",
-      "status": "programme_fb_ig",
-      "note": "3e photo ; Kia Ceed SW Salaz écartée (bandeau Salaz)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "mons-automobiles",
-      "listing": "https://www.woto.be/listings/citroen/c5-aircross/bfe2f90f-f89e-409b-bacd-033a441b7ced",
-      "slot": "2026-11-29T18:00",
-      "status": "programme_fb_ig",
-      "note": "9e photo (profil) ; photos avant : voiture coupée"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/niro/84c24af1-3afd-4c99-a370-017065f1ba2f",
-      "slot": "2026-11-29T19:30",
-      "status": "programme_fb_ig",
-      "note": "3e photo"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/honda/cr-v/b0609bc2-7b9d-46f8-847a-444959761a88",
-      "slot": "2026-11-29T21:00",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/volkswagen/golf/2e3830c1-e4ee-4abd-85fb-3d4741326298",
-      "slot": "2026-11-30T07:30",
-      "status": "programme_fb_ig",
-      "note": "2e photo, --photo-h 810 (1re avec cadre jaune Garage Privé) ; tour : SabanAuto et Salaz sautés (voiture coupée / bandeau sur toutes les photos), Mons (X1 : photos d'autres garages), Ryan Khemir (A 200 D et C 220 D : prix net TVA déductible), Chaufours (2e prix pro), MC Cars (photos inexploitables), Luxury (Giulia à restaurer)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/stonic/f3ee189e-e7c0-4bd3-ad57-927cd7560ece",
-      "slot": "2026-11-30T09:00",
-      "status": "programme_fb_ig",
-      "note": "1re photo (vitrine Kia)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/ford/kuga/0f1b8316-7301-4df6-a658-bb1626c4d78e",
-      "slot": "2026-11-30T10:30",
-      "status": "programme_fb_ig",
-      "note": "6e photo (3/4 arrière) ; photos avant : toit sous la courbe"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/mini/1300/55d3fc6e-aa2f-4fd9-97c4-968369a1b28d",
-      "slot": "2026-11-30T12:00",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/ceed/cbb6ee53-91e7-40f9-8045-679bcdfe3c2a",
-      "slot": "2026-11-30T13:30",
-      "status": "programme_fb_ig",
-      "note": "1re photo (vitrine Kia)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/utilitaires/citroen/berlingo/cba102cc-2881-4f86-b1de-86d6c410e197",
-      "slot": "2026-11-30T15:00",
-      "status": "programme_fb_ig",
-      "note": "7e photo (3/4 arrière) ; photos avant : enseigne de toit sous la courbe"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/bmw/318/65e1867a-921b-4c9a-a845-d688b4ff9e43",
-      "slot": "2026-11-30T16:30",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/picanto/9a122fea-8897-42f1-afcc-9e444934a6f8",
-      "slot": "2026-11-30T18:00",
-      "status": "programme_fb_ig",
-      "note": "4e photo"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/fiat/punto-evo/1cf3d0d3-7f01-4e2c-8155-1daa35ea7f0b",
-      "slot": "2026-11-30T19:30",
-      "status": "programme_fb_ig",
-      "note": "3e photo"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/nissan/qashqai/a12d017d-b418-49e6-8cca-a3571ade8069",
-      "slot": "2026-11-30T21:00",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "124ae3d7-dc48-4b11-ad60-4ff75f865af8",
-      "listing": "https://www.woto.be/listings/renault/clio/b99ccebc-1ea7-452b-96b2-51fc70ea5568",
-      "slot": "2026-12-01T07:30",
-      "status": "programme_fb_ig",
-      "note": "5e photo (vue avant), photos portrait recadrées en paysage ; DBDS Automotive, nouveau garage du 29/11"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/sportage/65fc48e0-1ebd-4220-a52f-6f042f08bf64",
-      "slot": "2026-12-01T09:00",
-      "status": "programme_fb_ig",
-      "note": "1re photo (vitrine Kia)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/mercedes-benz/a-200/3940535e-a9d9-47dc-8c99-43674490c2b7",
-      "slot": "2026-12-01T10:30",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/rio/8307b61f-3b3d-4a49-a758-a999e7654147",
-      "slot": "2026-12-01T12:00",
-      "status": "programme_fb_ig",
-      "note": "1re photo (vitrine Kia) ; Wattiez écarté ce tour : XC60 « export ou marchand », 218 (galerie avec photo Chaufours), Grand C4 Picasso (photos trop étroites), Berlingo (sticker masquerait la voiture), Punto Evo (bruit moteur)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/mini/cooper-s-clubman/ea4aec9d-96c8-4195-a003-833e2505140e",
-      "slot": "2026-12-01T13:30",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/ceed/6715dff9-210a-48a8-9e8b-869cd95bdafd",
-      "slot": "2026-12-01T15:00",
-      "status": "programme_fb_ig",
-      "note": "1re photo (vitrine Kia), sticker abaissé sous la voiture"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/skoda/karoq/7405d69b-9be1-4bf6-aeb4-94f6afa5cf8c",
-      "slot": "2026-12-01T16:30",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/citroen/c4-cactus/7d5ce515-7fdf-4523-879b-1aed0d467683",
-      "slot": "2026-12-01T18:00",
-      "status": "programme_fb_ig",
-      "note": "1re photo (vitrine Kia)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/volkswagen/touran/8264f1b6-6a00-411d-b7ba-ec9e433d8971",
-      "slot": "2026-12-01T19:30",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)",
-      "note_passage_30_11_14h": "IG en double : story IG supplémentaire programmée par erreur le 30/11 vers 14h45 (l'agenda Meta n'affichait pas la story IG du matin ; la liste Contenu > Stories > Planifié la montre). À supprimer à la main : une des deux stories IG de ce créneau."
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/picanto/1f72f42e-f65c-496f-9c29-cd6f181521e0",
-      "slot": "2026-12-01T21:00",
-      "status": "programme_fb_ig",
-      "note": "1re photo (vitrine Kia)",
-      "note_passage_30_11_14h": "IG en double : story IG supplémentaire programmée par erreur le 30/11 vers 14h45 (l'agenda Meta n'affichait pas la story IG du matin ; la liste Contenu > Stories > Planifié la montre). À supprimer à la main : une des deux stories IG de ce créneau."
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "officina-m-basta",
-      "listing": "https://www.woto.be/listings/ford/tourneo-connect/43caa40f-47b9-4893-81f9-0515437abf73",
-      "slot": "2026-12-02T07:30",
-      "status": "programme_fb_ig",
-      "note": "1re photo (3/4 avant), --photo-h 810 ; nouveau garage Officina M Basta (scan du 01/12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/stonic/779758d7-fe6b-4cef-bb29-4d29b5d74824",
-      "slot": "2026-12-02T09:00",
-      "status": "programme_fb_ig",
-      "note": "1re photo (vitrine Kia) ; Wattiez sauté : Clio Break (voiture coupée sur toutes les photos), autres déjà écartées"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/mini/cooper/57476c4d-b6a5-4a91-9b7a-661027f6410d",
-      "slot": "2026-12-02T10:30",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "luxury-cars-center-by-alfonso",
-      "listing": "https://www.woto.be/listings/ferrari/f355/1786eed7-ea5b-4910-8390-52ac927be35e",
-      "slot": "2026-12-02T12:00",
-      "status": "programme_fb_ig",
-      "note": "8e photo (3/4 avant), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "bcs-franzese",
-      "listing": "https://www.woto.be/listings/bmw/m3/996f8af3-f61f-4ba0-9e05-496f37ccad07",
-      "slot": "2026-12-02T13:30",
-      "status": "programme_fb_ig",
-      "note": "1re photo ; Mons sauté : Picanto GT Line (galerie = photos d'autres voitures), Trafic (2e prix HTVA dans le titre), X1 (déjà écarté)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/sportage/10c1c4ae-2a64-49b3-98f8-f06c87ddcb98",
-      "slot": "2026-12-02T15:00",
-      "status": "programme_fb_ig",
-      "note": "1re photo (vitrine Kia)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/mercedes-benz/c-180/18c8a3ba-ad61-43de-ab38-52effc49018e",
-      "slot": "2026-12-02T16:30",
-      "status": "programme_fb_ig",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "luxury-cars-center-by-alfonso",
-      "listing": "https://www.woto.be/listings/ferrari/mondial/70c37a48-d67f-4caa-89d4-3f41ba7740c2",
-      "slot": "2026-12-02T18:00",
-      "status": "programme_fb_ig",
-      "note": "1re photo ; boîte « semi automatic » sur la fiche (Valeo) : affichée « Semi-auto »"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/stonic/b095cb86-73e3-4e18-a448-d38d496adfd4",
-      "slot": "2026-12-02T19:30",
-      "status": "programme_fb_ig",
-      "note": "1re photo (vitrine Kia)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/dacia/sandero/308d663f-8c5e-4253-8e1f-3eb952293254",
-      "slot": "2026-12-02T21:00",
-      "status": "programme_fb_ig",
-      "note": "3e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/volkswagen/golf-gti/fbf57686-8def-499e-953e-b87b036a6c39",
-      "slot": "2026-12-03T07:30",
-      "status": "programme_fb_ig",
-      "prix": 25990,
-      "modele": "Volkswagen Golf GTI",
-      "note": "7e photo (3/4 avant), --photo-h 810 ; nouveau garage Siyam Cars (scan du 02/12, 75 voitures) ; description : mensualité 568 €/mois (financement), pas de 2e prix de vente"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "grs-auto-srl",
-      "listing": "https://www.woto.be/listings/kia/ceed/0fda3de2-1afc-4a41-aaa6-1e323527b84c",
-      "slot": "2026-12-03T09:00",
-      "status": "programme_fb_ig",
-      "prix": 13490,
-      "modele": "Kia Ceed",
-      "note": "3e photo (3/4 avant), --photo-h 810 ; km certifié Car-Pass identique à la fiche ; Chaufours (2e prix « Pour Professionnels »), SabanAuto (voiture coupée), Salaz (bandeau), Ryan Khemir (GLE : 37 107 € netto), Officina (Partner : photo Chaufours dans la galerie), Mons, Wattiez, MC Cars, Luxury (déjà écartées) sautés"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/bmw/x2/85d1f8b1-04bf-4cac-880a-6dbd8d2b014e",
-      "slot": "2026-12-03T10:30",
-      "status": "programme_fb_ig",
-      "prix": 17500,
-      "modele": "BMW X2",
-      "note": "2e photo (1re avec cadre jaune Garage Privé) ; km description = fiche"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/stonic/7f599f14-f22b-4cb8-9b6f-3192eb17b8e8",
-      "slot": "2026-12-03T12:00",
-      "status": "programme_fb_ig",
-      "prix": 24890,
-      "modele": "Kia Stonic",
-      "note": "1re photo (vitrine Kia)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/bmw/x1/4311bf37-4ac5-4ad3-9b37-d0909d09116a",
-      "slot": "2026-12-03T13:30",
-      "status": "programme_fb_ig",
-      "prix": 28990,
-      "modele": "BMW X1",
-      "note": "7e photo (3/4 avant), --photo-h 810 ; sticker à cheval sur le bas de la photo (voiture basse dans le cadre)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "grs-auto-srl",
-      "listing": "https://www.woto.be/listings/audi/a4/c4bc0b99-7b0b-422a-8724-4b8daadd147b",
-      "slot": "2026-12-03T15:00",
-      "status": "programme_fb_ig",
-      "prix": 12500,
-      "modele": "Audi A4",
-      "note": "3e photo (3/4 avant), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/ford/focus/e201c861-b267-45a8-8fcb-b1e5ce0a7e30",
-      "slot": "2026-12-03T16:30",
-      "status": "programme_fb_ig",
-      "prix": 7999,
-      "modele": "Ford Focus",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/sportage/7630ce29-d020-472b-93e7-a3dfe2218236",
-      "slot": "2026-12-03T18:00",
-      "status": "programme_fb_ig",
-      "prix": 19890,
-      "modele": "Kia Sportage",
-      "note": "1re photo (vitrine Kia)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/skoda/kodiaq/3cefe436-14cc-4043-a0a8-646006bf2607",
-      "slot": "2026-12-03T19:30",
-      "status": "programme_fb_ig",
-      "prix": 19990,
-      "modele": "Škoda Kodiaq",
-      "note": "7e photo (3/4 avant), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "grs-auto-srl",
-      "listing": "https://www.woto.be/listings/nissan/qashqai/ff8ab8ab-cc1a-4716-9d2f-11c7de7c0198",
-      "slot": "2026-12-03T21:00",
-      "status": "programme_fb_ig",
-      "prix": 3900,
-      "modele": "Nissan Qashqai",
-      "note": "3e photo (3/4 avant), --photo-h 810 ; description vide sur la fiche"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
-      "listing": "https://www.woto.be/listings/volkswagen/golf/062d5532-d874-49bc-844f-3d27490e1073",
-      "slot": "2026-12-04T07:30",
-      "status": "programme_fb_ig",
-      "prix": 14799,
-      "modele": "Volkswagen Golf",
-      "note": "2e photo (profil), --photo-h 810 ; nouveau garage Niya Cars (scan du 03/12, 13 voitures)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "safety-motors",
-      "listing": "https://www.woto.be/listings/volvo/v60/d131b766-5547-43fa-a374-8b0f475b5c42",
-      "slot": "2026-12-04T09:00",
-      "status": "programme_fb_ig",
-      "prix": 18000,
-      "modele": "Volvo V60",
-      "note": "8e photo (3/4 arrière), --photo-h 810 ; GTI et CLA Safety écartés (voiture coupée sur toutes les photos)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/peugeot/3008/0cba352f-87d6-4ac8-862d-0af69729a63d",
-      "slot": "2026-12-04T10:30",
-      "status": "programme_fb_ig",
-      "prix": 15990,
-      "modele": "Peugeot 3008",
-      "note": "7e photo (3/4 avant)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/audi/a4/fa926323-883c-4916-8d5d-723afeb4c0d6",
-      "slot": "2026-12-04T12:00",
-      "status": "programme_fb_ig",
-      "prix": 10499,
-      "modele": "Audi A4",
-      "note": "3e photo (3/4 avant), --photo-h 810 ; km = champ fiche (pas de km dans la description)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "grs-auto-srl",
-      "listing": "https://www.woto.be/listings/ford/kuga/3a072118-693a-4198-9396-d57cd8934a0a",
-      "slot": "2026-12-04T13:30",
-      "status": "programme_fb_ig",
-      "prix": 13790,
-      "modele": "Ford Kuga",
-      "note": "2e photo (3/4 avant) ; km certifié Car-Pass identique à la fiche"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/stonic/20836dd4-5574-4733-96ad-ff48a29800e8",
-      "slot": "2026-12-04T15:00",
-      "status": "programme_fb_ig",
-      "prix": 14490,
-      "modele": "Kia Stonic",
-      "note": "1re photo (vitrine Kia)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/renault/grand-scenic/bcf9fd77-78e5-41f0-a519-7cb386fed308",
-      "slot": "2026-12-04T16:30",
-      "status": "programme_fb_ig",
-      "prix": 5000,
-      "modele": "Renault Grand Scénic",
-      "note": "2e photo (1re avec cadre jaune Garage Privé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
-      "listing": "https://www.woto.be/listings/bmw/x2/297040ef-e8c2-4854-881c-a6d3d0f56fb4",
-      "slot": "2026-12-04T18:00",
-      "status": "programme_fb_ig",
-      "prix": 18599,
-      "modele": "BMW X2",
-      "note": "6e photo (profil), --photo-h 810 ; Octavia Niya écartée (voiture coupée)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "kia-la-louvire-motors",
-      "listing": "https://www.woto.be/listings/kia/picanto/2a8ea53e-cb24-4c08-97b6-c42c5766b333",
-      "slot": "2026-12-04T19:30",
-      "status": "programme_fb_ig",
-      "prix": 11890,
-      "modele": "Kia Picanto",
-      "note": "1re photo (vitrine Kia)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/audi/a3/16c6a3ce-a1f7-488c-85df-68bafb9cd573",
-      "slot": "2026-12-04T21:00",
-      "status": "programme_fb_ig",
-      "prix": 16490,
-      "modele": "Audi A3",
-      "note": "1re photo (3/4 avant) ; tour : Mons sauté (418 Gran Coupé « offre réservée aux professionnels »), Chaufours (2e prix « Pour Professionnels »), SabanAuto (voiture coupée), Salaz (bandeau), Ryan Khemir, MC Cars, Luxury (déjà écartées)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/opel/astra/33280cff-c8c5-4939-ade5-f5f4da2a508d",
-      "slot": "2026-12-05T07:30",
-      "status": "programme_fb_ig",
-      "prix": 7599,
-      "modele": "Opel Astra",
-      "note": "3e photo (3/4 avant), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "grs-auto-srl",
-      "listing": "https://www.woto.be/listings/fiat/500/9a09c14d-04c6-444b-9ed5-41ef79e64dc3",
-      "slot": "2026-12-05T09:00",
-      "status": "programme_fb_ig",
-      "prix": 9490,
-      "modele": "Fiat 500",
-      "note": "3e photo (3/4 avant), --photo-h 810 ; km = champ fiche (identique à la description)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "safety-motors",
-      "listing": "https://www.woto.be/listings/mercedes-benz/glc-300/434ad042-0ce9-4d6c-b004-e791f47c6499",
-      "slot": "2026-12-05T10:30",
-      "status": "programme_fb_ig",
-      "prix": 26900,
-      "modele": "Mercedes GLC 300",
-      "note": "7e photo (3/4 arrière), --photo-h 810 ; sticker à cheval sur le bas de la photo"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/bmw/118/034d1f92-f0b1-44a8-a85d-6581747916b4",
-      "slot": "2026-12-05T12:00",
-      "status": "programme_fb_ig",
-      "prix": 20790,
-      "modele": "BMW 118d",
-      "note": "7e photo (3/4 avant), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
-      "listing": "https://www.woto.be/listings/volkswagen/passat-variant/7b9b8d1e-fbf2-49ae-91a3-5674d3cabbbf",
-      "slot": "2026-12-05T13:30",
-      "status": "programme_fb_ig",
-      "prix": 10099,
-      "modele": "Volkswagen Passat",
-      "note": "2e photo (profil), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/renault/modus/384ffb2d-f162-4aa2-9ae8-c41e5da441f2",
-      "slot": "2026-12-05T15:00",
-      "status": "programme_fb_ig",
-      "prix": 3499,
-      "modele": "Renault Modus",
-      "note": "3e photo (3/4 avant), --photo-h 810 ; remplace Duster SabanAuto (voiture coupée)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/mercedes-benz/b-180/0a5637bd-9507-4092-8718-30c0d3c2f1ce",
-      "slot": "2026-12-05T16:30",
-      "status": "programme_fb_ig",
-      "prix": 9490,
-      "modele": "Mercedes B 180",
-      "note": "7e photo (3/4 avant), --photo-h 810 ; remplace Seat Mii Safety (voiture coupée)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
-      "listing": "https://www.woto.be/listings/citroen/c3-aircross/6551ef84-daf9-4c5c-bb49-64348eefab22",
-      "slot": "2026-12-05T18:00",
-      "status": "programme_fb_ig",
-      "prix": 6999,
-      "modele": "Citroën C3 Aircross",
-      "note": "2e photo (profil), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/utilitaires/citroen/berlingo/1f53e7e3-49b0-44b9-8da5-8f92a734055d",
-      "slot": "2026-12-05T19:30",
-      "status": "programme_fb_ig",
-      "prix": 5999,
-      "modele": "Citroën Berlingo",
-      "note": "3e photo (3/4 avant), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/volkswagen/polo/10826ce7-8421-415d-8048-f000de67139e",
-      "slot": "2026-12-05T21:00",
-      "status": "programme_fb_ig",
-      "prix": 12990,
-      "modele": "Volkswagen Polo",
-      "note": "7e photo (3/4 avant), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/audi/a1/1fae4aec-a6cc-4168-adc9-bd1f42c63934",
-      "slot": "2026-12-06T07:30",
-      "status": "programme_fb_ig",
-      "prix": 17990,
-      "modele": "Audi A1",
-      "note": "1re photo (3/4 avant), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/jaguar/f-type/fde6defa-1757-432e-af1b-fd7d2e6eebaa",
-      "slot": "2026-12-06T09:00",
-      "status": "programme_fb_ig",
-      "prix": 34680,
-      "modele": "Jaguar F-Type",
-      "note": "2e photo (1re avec cadre jaune Garage Privé), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
-      "listing": "https://www.woto.be/listings/peugeot/308/cac90f97-f700-4557-add8-38e7b5486c31",
-      "slot": "2026-12-06T10:30",
-      "status": "programme_fb_ig",
-      "prix": 12499,
-      "modele": "Peugeot 308 SW",
-      "note": "2e photo (profil), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "safety-motors",
-      "listing": "https://www.woto.be/listings/tesla/model-s/a7079478-a26b-47b9-9003-3b9edb29bf04",
-      "slot": "2026-12-06T12:00",
-      "status": "programme_fb_ig",
-      "prix": 18750,
-      "modele": "Tesla Model S",
-      "note": "10e photo (profil), --photo-h 810 ; Kia Sportage Safety écartée (« Offre à saisir : 14.500 € » dans la description, 14 490 € sur la fiche)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "bcs-franzese",
-      "listing": "https://www.woto.be/listings/bmw/m2/b1a7b2f2-5680-45f5-ad62-1e118951d3b0",
-      "slot": "2026-12-06T13:30",
-      "status": "programme_fb_ig",
-      "prix": 51990,
-      "modele": "BMW M2 Competition",
-      "note": "1re photo (3/4 avant), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/ford/grand-c-max/9ea13cfe-9286-48cb-91c7-9faed0fabe89",
-      "slot": "2026-12-06T15:00",
-      "status": "programme_fb_ig",
-      "prix": 5999,
-      "modele": "Ford Grand C-Max",
-      "note": "3e photo (3/4 avant), --photo-h 810 ; Mercedes 180 Wattiez écartée (galerie avec photos Chaufours)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
-      "listing": "https://www.woto.be/listings/hyundai/i20/c58aece3-917e-4c77-930f-05c4021c5d87",
-      "slot": "2026-12-06T16:30",
-      "status": "programme_fb_ig",
-      "prix": 7499,
-      "modele": "Hyundai i20",
-      "note": "2e photo (profil), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/mercedes-benz/a-200/3e6f7550-0d80-4f33-8484-822ec753563f",
-      "slot": "2026-12-06T18:00",
-      "status": "programme_fb_ig",
-      "prix": 25500,
-      "modele": "Mercedes A 200",
-      "note": "2e photo (3/4 avant), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/opel/zafira-tourer/9c1e7240-f93e-4070-9fa0-66b5dbc38046",
-      "slot": "2026-12-06T19:30",
-      "status": "programme_fb_ig",
-      "prix": 5699,
-      "modele": "Opel Zafira Tourer",
-      "note": "2e photo (face), --photo-h 810 ; Volvo V60 Safety écartée (voiture coupée), Fiat 500X Safety écartée (118 000 km en description, 113 000 km sur la fiche)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/mercedes-benz/cla-180/1ce7e165-d69e-41a4-be32-d1ca22edb8b0",
-      "slot": "2026-12-06T21:00",
-      "status": "programme_fb_ig",
-      "prix": 13990,
-      "modele": "Mercedes CLA 180",
-      "note": "1re photo (3/4 avant), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/ford/kuga/b38ac30b-c0fd-473b-9d73-2ddd89452371",
-      "slot": "2026-12-07T07:30",
-      "status": "programme_fb_ig",
-      "prix": 7499,
-      "modele": "Ford Kuga",
-      "note": "1re photo (3/4 avant), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
-      "listing": "https://www.woto.be/listings/skoda/octavia/9bbd6984-fe5b-4503-b919-a5f6cb234a8f",
-      "slot": "2026-12-07T09:00",
-      "status": "programme_fb_ig",
-      "prix": 12499,
-      "modele": "Škoda Octavia",
-      "note": "5e photo (profil), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/bmw/x1/86caf04e-0b41-4000-9902-85fae81f23c9",
-      "slot": "2026-12-07T10:30",
-      "status": "programme_fb_ig",
-      "prix": 18490,
-      "modele": "BMW X1",
-      "note": "1re photo (3/4 avant)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/renault/clio/9ac1d9a0-da9c-4d7c-81d8-ac3595329c3e",
-      "slot": "2026-12-07T12:00",
-      "status": "programme_fb_ig",
-      "prix": 6299,
-      "modele": "Renault Clio",
-      "note": "3e photo (3/4 avant), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
-      "listing": "https://www.woto.be/listings/mercedes-benz/a-180/b2f22402-73fe-4a89-9515-344ca6580162",
-      "slot": "2026-12-07T13:30",
-      "status": "programme_fb_ig",
-      "prix": 8999,
-      "modele": "Mercedes A 180",
-      "note": "2e photo (profil), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/audi/q2/cca1d0e5-0d29-40bd-b48c-ffbd69d06970",
-      "slot": "2026-12-07T15:00",
-      "status": "programme_fb_ig",
-      "prix": 16490,
-      "modele": "Audi Q2",
-      "note": "1re photo (3/4 avant)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/fiat/punto/f1eda05b-1df0-4dba-a9a7-5ba49820d703",
-      "slot": "2026-12-07T16:30",
-      "status": "programme_fb_ig",
-      "prix": 4999,
-      "modele": "Fiat Punto",
-      "note": "3e photo (3/4 avant), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
-      "listing": "https://www.woto.be/listings/bmw/525/a2d43444-c7dd-4f94-81c7-5edd220907f6",
-      "slot": "2026-12-07T18:00",
-      "status": "programme_fb_ig",
-      "prix": 9260,
-      "modele": "BMW 525",
-      "note": "2e photo (profil), --photo-h 810"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/nissan/qashqai/55bbc74b-5cff-45d8-94a5-f41a09f72a74",
-      "slot": "2026-12-07T19:30",
-      "status": "programme_fb_ig",
-      "prix": 14990,
-      "modele": "Nissan Qashqai",
-      "note": "1re photo (3/4 avant)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
-      "listing": "https://www.woto.be/listings/opel/astra/66538731-641a-47b3-b37b-c21978ae2cb7",
-      "slot": "2026-12-07T21:00",
-      "status": "programme_fb_ig",
-      "prix": 3699,
-      "modele": "Opel Astra",
-      "note": "6e photo (profil), --photo-h 810 ; écartées ce passage : Golf GTI, CLA 180 et Seat Mii Safety (voiture coupée ou toit sous la courbe sur toutes les photos), Peugeot 3008 Wattiez (toit coupé), Polo Safety (« Offre à saisir : 6.700 € » contre 6 290 €), Corsa 2500 Safety (accidentée, export), BMW 520 Niya (marchand/export)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/nissan/x-trail/740b6894-698a-46b6-8711-8bc914536a90",
-      "slot": "2026-12-08T07:30",
-      "status": "programme_fb_ig",
-      "prix": 15990,
-      "modele": "Nissan X-Trail",
-      "note": "1re photo (3/4 avant), --photo-h 812"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/citroen/berlingo/c376b8d9-8f3a-4882-9bfa-eb6cc025d5e6",
-      "slot": "2026-12-08T09:00",
-      "status": "programme_fb_ig",
-      "prix": 5699,
-      "modele": "Citroën Berlingo",
-      "note": "3e photo (3/4 avant), --photo-h 812"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/fiat/500-abarth/f096c57f-2d46-42d8-a76a-894a0bb7aca0",
-      "slot": "2026-12-08T10:30",
-      "status": "programme_fb_ig",
-      "prix": 13790,
-      "modele": "Fiat 500 Abarth",
-      "note": "1re photo (3/4 avant), --photo-h 812"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/ford/kuga/117f6876-b84c-46bf-bae1-b2bb6bedcd26",
-      "slot": "2026-12-08T12:00",
-      "status": "programme_fb_ig",
-      "prix": 7499,
-      "modele": "Ford Kuga",
-      "note": "1re photo (3/4 avant), --photo-h 812"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/peugeot/rifter/787cbf00-a461-440d-a6a0-9628020cba76",
-      "slot": "2026-12-08T13:30",
-      "status": "programme_fb_ig",
-      "prix": 15490,
-      "modele": "Peugeot Rifter",
-      "note": "1re photo (3/4 avant), --photo-h 812"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/fiat/punto-evo/9ebdb09b-2484-49bb-9020-ed610eab40d2",
-      "slot": "2026-12-08T15:00",
-      "status": "programme_fb_ig",
-      "prix": 4599,
-      "modele": "Fiat Punto Evo",
-      "note": "3e photo (3/4 avant), --photo-h 812"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/audi/a3/f8231f22-c5d5-4be9-a243-350cfb3e08e8",
-      "slot": "2026-12-08T16:30",
-      "status": "programme_fb_ig",
-      "prix": 18990,
-      "modele": "Audi A3",
-      "note": "1re photo (3/4 avant), --photo-h 812"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/utilitaires/mercedes-benz/vito/a271dc61-e977-4779-afa2-51651d03bdd3",
-      "slot": "2026-12-08T18:00",
-      "status": "programme_fb_ig",
-      "prix": 12499,
-      "modele": "Mercedes Vito",
-      "note": "3e photo (3/4 avant), --photo-h 812, prix TVA comprise"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/peugeot/508/4485f4d1-03d9-49fe-8e44-df55081ced92",
-      "slot": "2026-12-08T19:30",
-      "status": "programme_fb_ig",
-      "prix": 12990,
-      "modele": "Peugeot 508",
-      "note": "1re photo (3/4 avant), --photo-h 812"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/renault/twingo/b2cc7804-08c0-449c-b0c5-79b92323b6f9",
-      "slot": "2026-12-08T21:00",
-      "status": "programme_fb_ig",
-      "prix": 9490,
-      "modele": "Renault Twingo",
-      "note": "1re photo (3/4 avant), --photo-h 812 ; écartées ce passage : BMW 218 Gran Tourer Wattiez (arrière coupé sur la seule photo extérieure), Mercedes 180 Wattiez (une seule photo serrée), Citan Safety et Caddy Niya (voiture coupée sur toutes les photos), Punto Evo dc69 Wattiez (galerie avec photos d'autres garages), Sportage Safety (14.500 € en description contre 14 490 €)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/bmw/520/1dd6cc1c-e8d6-42c5-9a83-4918eec103d3",
-      "slot": "2026-12-09T07:30",
-      "status": "programme_fb_ig",
-      "prix": 16490,
-      "modele": "BMW 520 Touring",
-      "note": "1re photo (3/4 avant), --photo-h 812"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/seat/leon/d158122c-bc56-43b7-b18a-36077973dd0f",
-      "slot": "2026-12-09T09:00",
-      "status": "programme_fb_ig",
-      "prix": 13990,
-      "modele": "SEAT Leon ST",
-      "note": "6e photo (3/4 arrière), --photo-h 812 ; 1re photo écartée (arrière coupé) ; bandeau Salaz recouvert par la courbe"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "auto-vedette-fils-srl",
-      "listing": "https://www.woto.be/listings/opel/zafira-tourer/5e64d79c-e790-4ccc-a520-6248b83a6754",
-      "slot": "2026-12-09T10:30",
-      "status": "programme_fb_ig",
-      "prix": 5750,
-      "modele": "Opel Zafira Tourer",
-      "note": "4e photo (profil), --photo-h 812 ; 3e photo écartée (arrière coupé)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/volkswagen/tiguan/a5168c46-ddc7-4808-b037-256b0eeaee05",
-      "slot": "2026-12-09T12:00",
-      "status": "programme_fb_ig",
-      "prix": 12990,
-      "modele": "Volkswagen Tiguan",
-      "note": "1re photo (3/4 avant), --photo-h 812"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/utilitaires/citroen/berlingo/9c1f5c36-9899-4ec1-87a4-ef9040c99a17",
-      "slot": "2026-12-09T13:30",
-      "status": "programme_fb_ig",
-      "prix": 9999,
-      "modele": "Citroën Berlingo",
-      "note": "4e photo (3/4 avant), --photo-h 812"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/seat/arona/fa7004ba-10e4-482d-bceb-e3d8cdca5140",
-      "slot": "2026-12-09T15:00",
-      "status": "programme_fb_ig",
-      "prix": 10990,
-      "modele": "SEAT Arona",
-      "note": "1re photo (3/4 avant), --photo-h 812"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/citroen/c4-spacetourer/92ab1311-9aa5-46f0-8ad8-76a6cd1a2660",
-      "slot": "2026-12-09T16:30",
-      "status": "programme_fb_ig",
-      "prix": 14490,
-      "modele": "Citroën C4 SpaceTourer",
-      "note": "1re photo (3/4 avant), --photo-h 812"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/bmw/318/e4cb31ce-7ffa-43a7-89cc-cb3da0813a98",
-      "slot": "2026-12-09T18:00",
-      "status": "programme_fb_ig",
-      "prix": 14990,
-      "modele": "BMW 318d",
-      "note": "3e photo (face), --photo-h 812 ; 1re et 6e photos écartées (voiture coupée)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/kia/sportage/153c0632-c869-4735-b8f6-e2b398133f05",
-      "slot": "2026-12-09T19:30",
-      "status": "programme_fb_ig",
-      "prix": 16990,
-      "modele": "Kia Sportage",
-      "note": "1re photo (3/4 avant), --photo-h 812"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/renault/twingo/a5a1861c-cea3-4e95-9614-085e8e161053",
-      "slot": "2026-12-09T21:00",
-      "status": "programme_fb_ig",
-      "prix": 6790,
-      "modele": "Renault Twingo",
-      "note": "1re photo (3/4 avant), --photo-h 812 ; écartées ce passage : Chaufours (2e prix « Pour Professionnels » toujours présent), Mons Picanto, X1 et Trafic (photos d'autres garages), Cardoen Yeti (marchand/export), Garage Privé Tiguan neuf (0 km, à configurer), Safety et Niya (déjà écartées)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/audi/a4/37f34230-de56-4b2d-b80c-e550356aaece",
-      "slot": "2026-12-10T07:30",
-      "status": "publie_fb_ig",
-      "prix": 13990,
-      "modele": "Audi A4 Avant",
-      "visuel": "stories/2026-12-10/woto-a4-7h30.jpg",
-      "note": "1re photo, --photo-h 812 ; visuel prêt et déposé dans le dossier Mac Woto Stories le 09/12 15h40, pas encore programmé (extension Chrome non connectée aux passages 8h12 et 14h12) ; rattrapage « Partager maintenant » le 10/12 à 8h16 (créneau 7h30 manqué)",
-      "publie_a": "2026-12-10T08:16",
-      "rattrapage": true
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/mercedes-benz/c-300/4064f685-6813-47cd-86da-953596d32afd",
-      "slot": "2026-12-10T09:00",
-      "status": "programme_fb_ig",
-      "prix": 28490,
-      "modele": "Mercedes C 300 e",
-      "visuel": "stories/2026-12-10/woto-c300e-9h00.jpg",
-      "note": "1re photo, --photo-h 812 ; visuel prêt et déposé dans le dossier Mac Woto Stories le 09/12 15h40, pas encore programmé (extension Chrome non connectée aux passages 8h12 et 14h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/volkswagen/golf/845dc83a-02e4-44a3-8dc1-2046e987f078",
-      "slot": "2026-12-10T10:30",
-      "status": "programme_fb_ig",
-      "prix": 13790,
-      "modele": "Volkswagen Golf",
-      "visuel": "stories/2026-12-10/woto-golf-10h30.jpg",
-      "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/audi/a3/5f85c956-a2f2-42a5-a3d8-23cf962f8ff3",
-      "slot": "2026-12-10T12:00",
-      "status": "programme_fb_ig",
-      "prix": 7990,
-      "modele": "Audi A3 Cabriolet",
-      "visuel": "stories/2026-12-10/woto-a3-cabriolet-12h00.jpg",
-      "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/mercedes-benz/b-180/abbcaa47-59c7-4d6f-9dc1-a9bdffbfa183",
-      "slot": "2026-12-10T13:30",
-      "status": "programme_fb_ig",
-      "prix": 15790,
-      "modele": "Mercedes B 180",
-      "visuel": "stories/2026-12-10/woto-b180-13h30.jpg",
-      "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://www.woto.be/utilitaires/volkswagen/t6-transporter/baf461e9-d3d5-4d80-8798-b87051f4dc8c",
-      "slot": "2026-12-10T15:00",
-      "status": "programme_fb_ig",
-      "prix": 19450,
-      "modele": "Volkswagen T6 Caravelle",
-      "visuel": "stories/2026-12-10/woto-t6-caravelle-15h00.jpg",
-      "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/peugeot/2008/56421b68-5797-4456-901a-6a44da905924",
-      "slot": "2026-12-10T16:30",
-      "status": "programme_fb_ig",
-      "prix": 9790,
-      "modele": "Peugeot 2008",
-      "visuel": "stories/2026-12-10/woto-p2008-16h30.jpg",
-      "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/mercedes-benz/190/d6137dbb-0115-40d8-9c3d-5a584d89f32e",
-      "slot": "2026-12-10T18:00",
-      "status": "programme_fb_ig",
-      "prix": 7990,
-      "modele": "Mercedes 190",
-      "visuel": "stories/2026-12-10/woto-mercedes190-18h00.jpg",
-      "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/skoda/superb/f6b3f6f4-d29f-4053-b521-67c882d82899",
-      "slot": "2026-12-10T19:30",
-      "status": "programme_fb_ig",
-      "prix": 12990,
-      "modele": "Škoda Superb",
-      "visuel": "stories/2026-12-10/woto-superb-19h30.jpg",
-      "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/volkswagen/polo/f03d5e06-de54-40bf-aa8c-a4566b299fbf",
-      "slot": "2026-12-10T21:00",
-      "status": "programme_fb_ig",
-      "prix": 13490,
-      "modele": "Volkswagen Polo",
-      "visuel": "stories/2026-12-10/woto-polo-21h00.jpg",
-      "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "luxury-cars-center-by-alfonso",
-      "listing": "https://www.woto.be/listings/alfa-romeo/spider/3b8216e1-2bb1-4778-b1fa-9cf0454456e9",
-      "slot": "2026-12-11T07:30",
-      "status": "programme_fb_ig",
-      "prix": 20999,
-      "modele": "Alfa Romeo Spider",
-      "visuel": "stories/2026-12-11/woto-alfa-spider-7h30.jpg",
-      "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/fiat/500x/2bb9a5a4-6ca0-4b98-97ef-2ca2e45d16ea",
-      "slot": "2026-12-11T09:00",
-      "status": "programme_fb_ig",
-      "prix": 9990,
-      "modele": "Fiat 500X",
-      "visuel": "stories/2026-12-11/woto-fiat500x-9h00.jpg",
-      "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "luxury-cars-center-by-alfonso",
-      "listing": "https://www.woto.be/listings/fiat/1100/b3d76f26-f774-4d01-9b0e-87e9bf87e890",
-      "slot": "2026-12-11T10:30",
-      "status": "programme_fb_ig",
-      "prix": 13999,
-      "modele": "Fiat 1100",
-      "visuel": "stories/2026-12-11/woto-fiat1100-10h30.jpg",
-      "note": "2e photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/dacia/duster/45f8315d-b665-4d98-a51c-460b3c79faff",
-      "slot": "2026-12-11T12:00",
-      "status": "programme_fb_ig",
-      "prix": 10990,
-      "modele": "Dacia Duster",
-      "visuel": "stories/2026-12-11/woto-duster-12h00.jpg",
-      "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "luxury-cars-center-by-alfonso",
-      "listing": "https://www.woto.be/listings/alfa-romeo/alfetta/fa0b0111-635b-4d51-87b3-4ed2d8239d31",
-      "slot": "2026-12-11T13:30",
-      "status": "programme_fb_ig",
-      "prix": 20999,
-      "modele": "Alfa Romeo Alfetta",
-      "visuel": "stories/2026-12-11/woto-alfetta-13h30.jpg",
-      "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/mercedes-benz/a-180/2235c247-c3c6-4b89-a488-99510ed69864",
-      "slot": "2026-12-11T15:00",
-      "status": "programme_fb_ig",
-      "prix": 13990,
-      "modele": "Mercedes A 180",
-      "visuel": "stories/2026-12-11/woto-a180-15h00.jpg",
-      "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "luxury-cars-center-by-alfonso",
-      "listing": "https://www.woto.be/listings/alfa-romeo/alfasud/6f349720-36d4-44f3-99a6-3527b35d3645",
-      "slot": "2026-12-11T16:30",
-      "status": "programme_fb_ig",
-      "prix": 9999,
-      "modele": "Alfa Romeo Alfasud",
-      "visuel": "stories/2026-12-11/woto-alfasud-16h30.jpg",
-      "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/opel/mokka-x/2c181a41-494e-4761-9a07-601e9317fed8",
-      "slot": "2026-12-11T18:00",
-      "status": "programme_fb_ig",
-      "prix": 9290,
-      "modele": "Opel Mokka X",
-      "visuel": "stories/2026-12-11/woto-mokka-18h00.jpg",
-      "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "luxury-cars-center-by-alfonso",
-      "listing": "https://www.woto.be/listings/suzuki/sj-410/1cd6496f-b09f-44ed-8eb0-78d85f34ffd2",
-      "slot": "2026-12-11T19:30",
-      "status": "programme_fb_ig",
-      "prix": 13499,
-      "modele": "Suzuki SJ 410",
-      "visuel": "stories/2026-12-11/woto-sj410-19h30.jpg",
-      "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    },
-    {
-      "channel": "meta_sticker",
-      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-      "listing": "https://www.woto.be/listings/volkswagen/polo/39c5efc5-b6d6-4eb3-9db2-9b012bce3ff2",
-      "slot": "2026-12-11T21:00",
-      "status": "programme_fb_ig",
-      "prix": 9990,
-      "modele": "Volkswagen Polo",
-      "visuel": "stories/2026-12-11/woto-polo-21h00-1112.jpg",
-      "note": "2e photo (profil ; 1re de face), --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
-    }
-  ]
+ "posts": [
+  {
+   "slot": "2026-11-04T11:55",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://app.woto.be/listings/opel/zafira-tourer/a26ca806-3acf-47f7-9cb5-e9b608692489",
+   "channel": "ghl_bouton_dessine"
+  },
+  {
+   "slot": "2026-11-04T16:00",
+   "garage": "luxury-cars-center-by-alfonso",
+   "listing": "https://app.woto.be/utilitaires/renault/trafic-vip-tva-deductible/570b2d97-a660-4709-9988-cdc81eb4b605",
+   "channel": "ghl_bouton_dessine"
+  },
+  {
+   "slot": "2026-11-04T17:58",
+   "garage": "mons-automobiles",
+   "listing": "https://app.woto.be/listings/abarth/595c/23fb3f9b-a906-46f7-9d3c-0a41a6a1f8dc",
+   "note": "test via Meta Business Suite : lien à balayer sur Facebook à 17h57, sticker lien « Voir l'annonce → » sur Instagram à 18h16, à la demande de Vincent"
+  },
+  {
+   "slot": "2026-11-04T20:00",
+   "garage": "garage-des-chaufours",
+   "listing": "https://app.woto.be/listings/bmw/x4/342970fb-119f-436b-b7f2-80f4a702c44f",
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-11-05T07:30",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://app.woto.be/listings/kia/picanto/04b1272b-6c8e-40db-95bb-69301d05675a",
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-11-05T16:00",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://app.woto.be/utilitaires/citroen/berlingo/ed2c6075-edb3-4a5c-b126-ca5d85568ca1",
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-11-05T20:00",
+   "garage": "garage-des-chaufours",
+   "listing": "https://app.woto.be/listings/audi/a3/41a1aa40-79b0-40fe-95d2-1223ea0a48b8",
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-11-06T07:30",
+   "garage": "cardoen-mons",
+   "listing": "https://app.woto.be/listings/citroen/berlingo/ec16c17f-ee65-4a1a-b9c9-577eead49621",
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-11-06T16:00",
+   "garage": "luxury-cars-center-by-alfonso",
+   "listing": "https://app.woto.be/listings/maserati/ghibli/00ffcef3-dede-41b7-8dd1-b9a13b662463",
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-11-06T20:00",
+   "garage": "mons-automobiles",
+   "listing": "https://app.woto.be/listings/honda/hr-v/7bd788af-0d75-4e2a-9888-49e82a9435ab",
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-11-07T07:30",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://app.woto.be/listings/kia/xceed/87c1e79b-9993-4bd6-b94d-7118fdf90bb4",
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-11-07T16:00",
+   "garage": "cardoen-mons",
+   "listing": "https://app.woto.be/listings/kia/sportage/f954aa9c-234e-4ca1-96a2-c5c9039f8ac5",
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-11-07T20:00",
+   "garage": "luxury-cars-center-by-alfonso",
+   "listing": "https://app.woto.be/listings/fiat/500/467dabdb-a7c7-4412-9c93-8f7ee92a233f",
+   "channel": "meta_sticker"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "bcs-franzese",
+   "listing": "https://app.woto.be/listings/mercedes-benz/a-45-amg/c2cd5ab4-a5e3-41cb-828c-3c216c319e82",
+   "slot": "2026-11-08T07:30"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "grs-auto-srl",
+   "listing": "https://app.woto.be/listings/bmw/318/788f0878-d2e7-4cb3-aef8-c56f7237fbea",
+   "slot": "2026-11-08T16:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "auto-vedette-fils-srl",
+   "listing": "https://app.woto.be/listings/volkswagen/golf-sportsvan/fdb3f9d3-8f7d-4d4d-b405-d01e721f2f07",
+   "slot": "2026-11-08T20:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://app.woto.be/listings/volkswagen/t-roc/d0d33dff-7e17-45bc-a0f3-fa6cffcbc101",
+   "slot": "2026-11-09T07:30"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://app.woto.be/listings/fiat/500c-abarth/efe26404-148a-4725-9af8-0dd2f8f3b766",
+   "slot": "2026-11-09T16:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-des-chaufours",
+   "listing": "https://app.woto.be/listings/volkswagen/tiguan/0e6d5348-ecd0-4356-8c5e-e269d8cf2e24",
+   "slot": "2026-11-09T20:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://app.woto.be/listings/kia/picanto/5d879e32-9510-40d1-9b61-e687c2689ca4",
+   "slot": "2026-11-10T07:30"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mons-automobiles",
+   "listing": "https://app.woto.be/listings/bmw/740/c69f132e-0fe5-4d71-938e-9d277d94219f",
+   "slot": "2026-11-10T16:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "luxury-cars-center-by-alfonso",
+   "listing": "https://app.woto.be/listings/fiat/panda/695a67ca-88cd-42a5-b669-efbc70783ca8",
+   "slot": "2026-11-10T20:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://app.woto.be/listings/kia/stonic/2e235ba9-8e22-452a-b15e-187e8c62760b",
+   "slot": "2026-11-11T10:20",
+   "note": "rattrapage du créneau 7h30 manqué, publié tout de suite à la demande de Vincent"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mons-automobiles",
+   "listing": "https://app.woto.be/listings/audi/a3/05f04e84-9298-48e6-96a0-ebf39198b713",
+   "slot": "2026-11-11T16:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "grs-auto-srl",
+   "listing": "https://app.woto.be/listings/citroen/c5-aircross/09c935ac-bde6-4c43-9541-c4941f51b194",
+   "slot": "2026-11-11T20:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cardoen-mons",
+   "listing": "https://app.woto.be/listings/volkswagen/t-cross/56b68bee-bdbe-4b9e-b558-c7c8bf31bc7d",
+   "slot": "2026-11-12T07:30"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "bcs-franzese",
+   "listing": "https://app.woto.be/listings/bmw/m4/3381a3db-6fe8-4d74-bdca-c7f81c107641",
+   "slot": "2026-11-12T16:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "luxury-cars-center-by-alfonso",
+   "listing": "https://app.woto.be/listings/mercedes-benz/cla/bb3390cf-6096-46de-b434-5356953d394a",
+   "slot": "2026-11-12T20:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://app.woto.be/listings/volkswagen/taigo/6ac3f821-b5f8-45b0-bcdc-89cbd36b3747",
+   "slot": "2026-11-13T07:30"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "auto-vedette-fils-srl",
+   "listing": "https://app.woto.be/listings/kia/sorento/d71000d7-5c17-4859-ae1b-8ad49f3f900f",
+   "slot": "2026-11-13T16:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://app.woto.be/listings/opel/astra/45df75ab-d0b8-462e-99a7-4ba212600178",
+   "slot": "2026-11-13T20:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://app.woto.be/listings/mercedes-benz/glc-200/9a05ba95-3412-4e3c-b691-12515ae97788",
+   "slot": "2026-11-14T07:30"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-des-chaufours",
+   "listing": "https://app.woto.be/listings/seat/arosa/2ef9cd6e-7a08-4ada-a05b-8b6651665f64",
+   "slot": "2026-11-14T16:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mons-automobiles",
+   "listing": "https://app.woto.be/listings/bmw/520/94306ed4-8100-434d-946b-8aa6acb1fa6c",
+   "slot": "2026-11-14T20:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "dsh-cars",
+   "listing": "https://app.woto.be/listings/mercedes-benz/cla-180/2c63e27d-2229-44c8-81c8-bacccfbdf34b",
+   "slot": "2026-11-15T07:30"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://app.woto.be/listings/kia/sportage/883ca24b-5de0-48db-81a2-fbbfda9eba83",
+   "slot": "2026-11-15T16:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "auto-vedette-fils-srl",
+   "listing": "https://app.woto.be/listings/audi/a8/f95f44b3-4431-4198-8bc6-4ebbe06f0c4d",
+   "slot": "2026-11-15T20:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "ppauto",
+   "listing": "https://app.woto.be/listings/bmw/116/898876da-04e4-4f75-8f08-3c8e25b9ce4d",
+   "slot": "2026-11-16T07:30",
+   "note": "doublon : la même BMW 116d a été prise en parallèle par le projet posts (publication fil du 17/11 7h30, commit 1fe9ef6 à 10h59). Story non supprimée, décision laissée à Vincent."
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "luxury-cars-center-by-alfonso",
+   "listing": "https://app.woto.be/listings/audi/a3/84fa674e-d5f0-4ab7-9d75-9f77bfd98fcb",
+   "slot": "2026-11-16T16:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://app.woto.be/listings/kia/sportage/5068c296-f4cf-4750-bbd7-f57ff2fe43d1",
+   "slot": "2026-11-16T20:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "sabanauto-quaregnon",
+   "listing": "https://app.woto.be/utilitaires/volkswagen/t5-transporter/0102d5d2-bc34-44fe-a016-f5914a9b310d",
+   "slot": "2026-11-17T07:30"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mons-automobiles",
+   "listing": "https://app.woto.be/listings/volkswagen/golf/e5cf1313-cd3d-457c-88f9-93215d0c884f",
+   "slot": "2026-11-17T16:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://app.woto.be/listings/audi/q3/1c8bc33b-5e03-49f8-beb3-0cb757fcd03c",
+   "slot": "2026-11-17T20:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "bcs-franzese",
+   "listing": "https://app.woto.be/listings/audi/rs4/e873c4ef-133b-438d-a458-25e6fc72002e",
+   "slot": "2026-11-18T07:30"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://app.woto.be/listings/ford/kuga/194364ec-4c75-40d8-8a41-6113a42a995b",
+   "slot": "2026-11-18T16:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "grs-auto-srl",
+   "listing": "https://app.woto.be/listings/mercedes-benz/c-200/1b2674ae-6889-47af-8ce5-fa317f7e60d2",
+   "slot": "2026-11-18T20:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://app.woto.be/listings/audi/a5/b001eafd-0834-414d-9191-5106ceae5dda",
+   "slot": "2026-11-19T07:30",
+   "note": "programmation confirmée dans l'agenda Meta le 19/11 (Actif sur Facebook et Instagram)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "dsh-cars",
+   "listing": "https://app.woto.be/listings/ford/focus/c2d23834-7506-4d2a-87c9-b3a850c80ad9",
+   "slot": "2026-11-19T16:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "ppauto",
+   "listing": "https://app.woto.be/listings/renault/twingo/6a12acf9-3302-4c55-86c3-3e729691a230",
+   "slot": "2026-11-19T20:00",
+   "note": "début d'un nouveau tour de garages (tirage aléatoire : PP Auto, Mons Automobiles, Wattiez, BCS Franzese, Grs Auto, Kia, Garage Privé Wavre, SabanAuto, Salaz, Luxury Cars) ; Garage des Chaufours sauté : toutes ses fiches affichent un 2e prix « Pour Professionnels » ; Cardoen Mons et Auto Vedette sans voiture disponible"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mons-automobiles",
+   "listing": "https://app.woto.be/listings/toyota/c-hr/b43b2de3-d84d-4dc0-85af-2d95e62a7ff7",
+   "slot": "2026-11-20T07:30",
+   "note": "publiée, confirmée dans l'agenda Meta le 20/11 (Actif sur Facebook et Instagram)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://app.woto.be/listings/volkswagen/golf-sportsvan/138b4eb8-3a81-40c4-aa48-432075858361",
+   "slot": "2026-11-20T16:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "bcs-franzese",
+   "listing": "https://app.woto.be/listings/mercedes-benz/a-45-amg/1cae4cd5-3f94-49a1-9c97-79e0054979ca",
+   "slot": "2026-11-20T20:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "grs-auto-srl",
+   "listing": "https://app.woto.be/listings/hyundai/kona/52fb103e-0b0b-41e7-84c4-5d5a3008a2f3",
+   "slot": "2026-11-21T07:30",
+   "note": "photo de face (6e de la galerie) : sur les autres la voiture touchait les bords ; sticker placé au glisser JS, les glisser souris s'arrêtaient au milieu de la photo"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://app.woto.be/listings/kia/xceed/46cfcf20-10fa-4d26-934c-8cc5940774b5",
+   "slot": "2026-11-21T16:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://app.woto.be/listings/volvo/s90/7f035672-d3ae-4931-a35b-563bb0b1560f",
+   "slot": "2026-11-21T20:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "sabanauto-quaregnon",
+   "listing": "https://app.woto.be/listings/volkswagen/tiguan/7b6083a4-82f7-4443-9b21-7c0e7737b667",
+   "slot": "2026-11-22T07:30",
+   "note": "2e photo de la galerie (3/4 arrière) : sur les autres la voiture touchait les bords ; T-Roc écarté (voiture coupée), Taigo écarté (10 000 km en description, 11 000 km sur la fiche), Audi A4 et Volvo XC90 écartés (prix pro/export), Seat Leon et Kia Ceed écartés (marchand/export)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://app.woto.be/listings/volkswagen/golf-variant/941aafec-10ee-417a-9b57-be1544cca183",
+   "slot": "2026-11-22T16:00"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://app.woto.be/listings/kia/sportage/64cf9be8-3167-4544-a11d-d9197c8981bb",
+   "slot": "2026-11-22T20:00",
+   "note": "début d'un nouveau tour (tirage aléatoire : Kia, Wattiez, Mons Automobiles, BCS Franzese, DSH Cars, PP Auto, Grs Auto, Garage Privé Wavre, puis SabanAuto, Salaz) ; Luxury Cars sauté (seule fiche dispo : Alfa Giulia 1978 pour pièces, 1 km) ; Garage des Chaufours sauté (2e prix « Pour Professionnels ») ; Cardoen Mons et Auto Vedette sans voiture disponible"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://app.woto.be/listings/fiat/punto/faf46c35-291b-4820-9568-270e6664773b",
+   "slot": "2026-11-23T07:30",
+   "note": "3e photo de la galerie (3/4 avant)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mons-automobiles",
+   "listing": "https://app.woto.be/utilitaires/volkswagen/t7-transporter/f56ec39c-63a2-4d88-b5e2-56e7ab002f26",
+   "slot": "2026-11-23T16:00",
+   "note": "6e photo (3/4 arrière), --photo-h 810 : sur les autres le van touchait les bords ; description 34000 km arrondi, fiche 33 989 km affichée"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "dsh-cars",
+   "listing": "https://app.woto.be/listings/audi/a5/b6d29d0c-7e67-4966-a948-b33b384e29e0",
+   "slot": "2026-11-23T20:00",
+   "note": "BCS Franzese sauté : seule voiture dispo (Audi TTS) écartée, 30.386 km en description contre 30 586 km sur la fiche"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/bmw/216/434ce201-0f4a-4b79-8644-4a0453dad1ca",
+   "slot": "2026-11-23T22:00",
+   "status": "publie_rattrapage",
+   "note": "rattrapage du créneau 21h00 du 23/11, publiée à 22h00 avec « Partager maintenant » (FB+IG, Actif) ; 2e photo (3/4 arrière) ; SabanAuto sauté (SEAT Ateca et tout le stock : photos serrées, voiture coupée)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "ppauto",
+   "listing": "https://www.woto.be/listings/renault/espace/9dfe015d-25c0-4077-b7c8-ff6c181996ce",
+   "slot": "2026-11-24T07:30",
+   "note": "1re photo, --focus 0 : centrée, le pare-chocs touchait le bord ; supprimée dans Meta le 23/11 à 22h (FB et IG) : doublon avec la publication du 25/11 7h30 (priorité aux publications)",
+   "status": "supprime_doublon"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mons-automobiles",
+   "listing": "https://www.woto.be/listings/dacia/duster/3b40201d-83ca-4786-9d09-4d40b71a041e",
+   "slot": "2026-11-24T07:30",
+   "status": "programme_fb_ig",
+   "note": "remplace la Renault Espace (doublon publication 25/11) ; 4e photo (3/4 arrière)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "grs-auto-srl",
+   "listing": "https://www.woto.be/listings/peugeot/5008/612734b7-b428-4d51-915d-853fadef1f69",
+   "slot": "2026-11-24T09:00",
+   "status": "programme_fb_ig",
+   "note": "3e photo (3/4 avant) ; km description = fiche"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/bmw/i4/adeaf723-def3-402c-a66e-2f45290cbdf2",
+   "slot": "2026-11-24T10:30",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "dsh-cars",
+   "listing": "https://www.woto.be/listings/audi/q3/70ac308a-f4aa-44bc-a59b-c6c795f253fe",
+   "slot": "2026-11-24T12:00",
+   "status": "programme_fb_ig",
+   "note": "1re photo ; km description = fiche"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/stonic/83ca8816-5811-48ba-87fe-57b1c347ac62",
+   "slot": "2026-11-24T13:30",
+   "status": "programme_fb_ig",
+   "note": "1re photo"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "ppauto",
+   "listing": "https://www.woto.be/listings/renault/clio/43af3eb7-bc8a-40e8-8ddb-a3fac85c0eef",
+   "slot": "2026-11-24T15:00",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re à l'envers)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "grs-auto-srl",
+   "listing": "https://www.woto.be/listings/hyundai/tucson/0d784239-79b7-4896-8c2e-ac9570c27a30",
+   "slot": "2026-11-24T16:00",
+   "note": "2e photo, --photo-h 810 : sur la 1re la roue touchait le bas, pas de place pour le sticker ; km certifié Car-Pass identique à la fiche"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/peugeot/308/3a60a091-b70c-4495-910e-1b3186381e5f",
+   "slot": "2026-11-24T18:00",
+   "status": "programme_fb_ig",
+   "note": "3e photo ; Opel Astra écartée (voiture coupée sur toutes les photos)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/seat/ibiza/b6d5c555-7138-4429-ab05-cee6c2238e0d",
+   "slot": "2026-11-24T19:30",
+   "status": "programme_fb_ig",
+   "note": "2e photo (3/4 arrière) ; début d'un nouveau tour"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/volvo/v60/bb61b7db-1b52-49d8-9f3d-ca4372b096cf",
+   "slot": "2026-11-24T20:00",
+   "note": "2e photo (1re avec cadre jaune Garage Privé). Prochains du tour : SabanAuto, Salaz"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/opel/astra/6452ecb3-7a12-4c9f-bc42-9fbc302bfc51",
+   "slot": "2026-11-25T07:30",
+   "status": "programme_fb_ig"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "grs-auto-srl",
+   "listing": "https://www.woto.be/listings/ds-automobiles/ds-3-crossback/0be33b0c-df32-4ae6-bd27-9c72016a3ff9",
+   "slot": "2026-11-25T09:00",
+   "status": "programme_fb_ig"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mons-automobiles",
+   "listing": "https://www.woto.be/listings/skoda/scala/f2eda74e-03cb-49e7-b768-9018943c0977",
+   "slot": "2026-11-25T10:30",
+   "status": "programme_fb_ig"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/ceed/fd7180b9-a309-426f-9bb2-8537eb4d395c",
+   "slot": "2026-11-25T12:00",
+   "status": "programme_fb_ig"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/mini/john-cooper-works-clubman/61d52064-f89b-4a14-a79f-d9b61d9ed0f3",
+   "slot": "2026-11-25T13:30",
+   "status": "programme_fb_ig"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/skoda/superb/19a6e642-e675-4f3b-b517-9c09e012ef69",
+   "slot": "2026-11-25T15:00",
+   "status": "programme_fb_ig"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/ford/grand-c-max/5f9bb480-d8b0-4b51-bbea-654d2ac187c4",
+   "slot": "2026-11-25T16:30",
+   "status": "programme_fb_ig"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mons-automobiles",
+   "listing": "https://www.woto.be/listings/toyota/proace-city/14e96a70-c53c-492b-838f-305765668062",
+   "slot": "2026-11-25T18:00",
+   "status": "programme_fb_ig"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/dodge/ram/0b6cf25a-0990-4f01-9e02-92c22e02a44d",
+   "slot": "2026-11-25T19:30",
+   "status": "programme_fb_ig"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/sportage/38e77a4a-362d-4522-8005-ba46544842f3",
+   "slot": "2026-11-25T21:00",
+   "status": "programme_fb_ig"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mc-cars",
+   "listing": "https://www.woto.be/listings/seat/ibiza/07348c76-3b8c-48de-959d-294ac36485bb",
+   "slot": "2026-11-26T07:30",
+   "status": "programme_fb_ig",
+   "note": "6e photo, --photo-h 810 ; nouveau garage MC Cars ; Suzuki Alto et Renault Twingo écartées (voiture coupée)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/xceed/cd44a1bb-4ac8-419a-a16f-e02303bc2184",
+   "slot": "2026-11-26T09:00",
+   "status": "programme_fb_ig",
+   "note": "1re photo, nouvel arrivage"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/audi/s3/70e89528-d2c4-4165-b0e8-665fb1a7b957",
+   "slot": "2026-11-26T10:30",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé), nouvel arrivage"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "dsh-cars",
+   "listing": "https://www.woto.be/listings/hyundai/i20/97e797ea-1997-48fc-be31-6dd8d3b1b8cc",
+   "slot": "2026-11-26T12:00",
+   "status": "programme_fb_ig",
+   "note": "1re photo, --photo-h 810 ; nouvel arrivage ; Nissan X-Trail DSH écartée (26 990 € dans la description, 25 990 € sur la fiche)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/peugeot/3008/5e3bdef7-2a0f-4f1d-ba3b-70aaa1e307cc",
+   "slot": "2026-11-26T13:30",
+   "status": "programme_fb_ig",
+   "note": "1re photo, --photo-h 810 ; Peugeot 5008 écartée (voiture coupée)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "grs-auto-srl",
+   "listing": "https://www.woto.be/listings/toyota/aygo/321fa3a7-4c18-4482-8260-1a3feea1e5d2",
+   "slot": "2026-11-26T15:00",
+   "status": "programme_fb_ig",
+   "note": "1re photo ; km certifié Car-Pass = fiche"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/kia/ceed/98ec547e-041a-4177-9a30-4494dfa0b1ed",
+   "slot": "2026-11-26T16:30",
+   "status": "programme_fb_ig",
+   "note": "1re photo, --photo-h 810 ; Škoda Scala écartée (pas de place pour le sticker)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mons-automobiles",
+   "listing": "https://www.woto.be/listings/mercedes-benz/cla-180/5edd6359-7162-4d07-8484-a8244903fb2b",
+   "slot": "2026-11-26T18:00",
+   "status": "programme_fb_ig",
+   "note": "4e photo, --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mc-cars",
+   "listing": "https://www.woto.be/listings/citroen/c3/60fff0f3-129b-4362-93ca-2243dd536d8a",
+   "slot": "2026-11-26T19:30",
+   "status": "programme_fb_ig",
+   "note": "2e photo ; MC Cars"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/toyota/proace/e6bba364-911b-4b91-a5a8-c350ac1b089f",
+   "slot": "2026-11-26T21:00",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mons-automobiles",
+   "listing": "https://www.woto.be/listings/mercedes-benz/a-180/9d1ab705-768e-492a-b9a9-571864ee4905",
+   "slot": "2026-11-27T07:30",
+   "status": "programme_fb_ig",
+   "note": "1re photo, --photo-h 810 ; Seat Ibiza et C5 Aircross Mons écartés (photos trop serrées), Picanto/X1/Trafic Mons écartés (galeries mélangées), BMW X5 Mons écarté (réservé aux marchands)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/volkswagen/taigo/abb64c3a-09a4-4350-a4c9-3faa9e4705ad",
+   "slot": "2026-11-27T09:00",
+   "status": "programme_fb_ig",
+   "note": "1re photo (bandeau Salaz en haut, recouvert par la courbe)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/sportage/b78eb599-e30f-4679-8935-c582a257d2fe",
+   "slot": "2026-11-27T10:30",
+   "status": "programme_fb_ig",
+   "note": "1re photo, nouvelle voiture Kia"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/audi/a4/ae5d9edf-aa41-4e88-b558-b55449f4dff2",
+   "slot": "2026-11-27T12:00",
+   "status": "programme_fb_ig",
+   "note": "3e photo, --photo-h 810, focus 0.42 (1re photo : voiture coupée)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "grs-auto-srl",
+   "listing": "https://www.woto.be/listings/volkswagen/up/6a8c7f4b-a134-42b9-9aaf-adafc8b5fbe3",
+   "slot": "2026-11-27T13:30",
+   "status": "programme_fb_ig",
+   "note": "1re photo ; km certifié Car-Pass = fiche ; seule voiture neuve de Grs Auto"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/volkswagen/tiguan/e9668ed9-0fc3-4064-8f01-c7555be23b85",
+   "slot": "2026-11-27T15:00",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/renault/modus/c84d3f00-c194-43c3-a1bf-8abd59a4a2d9",
+   "slot": "2026-11-27T16:30",
+   "status": "programme_fb_ig",
+   "note": "3e photo, --photo-h 810 ; remplace la Suzuki Alto MC Cars (voiture coupée sur toutes les photos)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/stonic/f7252f72-c205-4830-ad6c-1198151ada41",
+   "slot": "2026-11-27T18:00",
+   "status": "programme_fb_ig",
+   "note": "1re photo"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/volkswagen/golf/0d16d260-6777-4b2c-90e7-572779dcb0e7",
+   "slot": "2026-11-27T19:30",
+   "status": "programme_fb_ig",
+   "note": "1re photo, --photo-h 810 (bandeau Salaz recouvert par la courbe)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/hyundai/ioniq-5/28e01163-b50b-4bbc-a61b-0a398667986f",
+   "slot": "2026-11-27T21:00",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "ryan-khemir",
+   "listing": "https://www.woto.be/listings/mercedes-benz/gla-180/934c6833-38ff-4dec-8724-aac1181dc85f",
+   "slot": "2026-11-28T07:30",
+   "status": "programme_fb_ig",
+   "note": "4e photo (profil) ; nouveau garage Ryan Khemir, prioritaire ; A 200 et E 200 écartées (2e prix « net » TVA déductible dans la description)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/stonic/92dc278d-fdcf-4ccc-aa33-80dfa650f06a",
+   "slot": "2026-11-28T09:00",
+   "status": "programme_fb_ig",
+   "note": "1re photo (vitrine Kia) ; XCeed Kia déjà pris par les publications du 29/11"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/opel/astra/7c9d16a4-865d-407b-a4eb-8ca21d62242e",
+   "slot": "2026-11-28T10:30",
+   "status": "programme_fb_ig",
+   "note": "6e photo (3/4 arrière) ; photos avant : voiture coupée"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/bmw/218/284312ab-73ec-492f-9e29-503e311d693d",
+   "slot": "2026-11-28T12:00",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/utilitaires/mercedes-benz/vito/a1c5e3c3-7548-4203-b9a7-cb04697e42b7",
+   "slot": "2026-11-28T13:30",
+   "status": "programme_fb_ig",
+   "note": "3e photo ; Salaz BMW 118 écartée (bandeau Salaz visible sur toutes les photos)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mons-automobiles",
+   "listing": "https://www.woto.be/listings/toyota/proace-city/5274fa86-0116-4aee-9624-da8d2f6d32bd",
+   "slot": "2026-11-28T15:00",
+   "status": "programme_fb_ig",
+   "note": "4e photo ; km de la fiche (51 000 arrondi dans la description) ; Ford EcoSport écartée (53 700 km dans la description contre 52 766 sur la fiche)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/audi/a3/fcbf4985-cf66-4198-b223-847073c76899",
+   "slot": "2026-11-28T16:30",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé) ; SabanAuto sauté (BMW X3, Captur : voiture coupée sur toutes les photos ; Sportage : écart km)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/ceed/b358c30a-5ae4-471b-a499-0242c1f08076",
+   "slot": "2026-11-28T18:00",
+   "status": "programme_fb_ig",
+   "note": "3e photo, --photo-h 850 (photo trop étroite à 810)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/peugeot/e-208/55964c71-5d64-4c3a-99c7-eb4f449c25e5",
+   "slot": "2026-11-28T19:30",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "ryan-khemir",
+   "listing": "https://www.woto.be/listings/mercedes-benz/cls-220/86711799-547f-4441-abb8-e1e2ab635d6b",
+   "slot": "2026-11-28T21:00",
+   "status": "programme_fb_ig",
+   "note": "3e photo (profil) ; Ryan Khemir, début d'un nouveau tour"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "ryan-khemir",
+   "listing": "https://www.woto.be/listings/mercedes-benz/a-200/859016fc-63ab-4867-8856-b1fa94a81d63",
+   "slot": "2026-11-29T07:30",
+   "status": "programme_fb_ig",
+   "note": "5e photo (profil) ; Salaz sauté (bandeau Salaz visible, voiture coupée)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/peugeot/5008/27620a6c-4d5f-4556-9c55-7cf1264b7d17",
+   "slot": "2026-11-29T09:00",
+   "status": "programme_fb_ig",
+   "note": "3e photo, --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mons-automobiles",
+   "listing": "https://www.woto.be/listings/seat/ibiza/8a0560f7-f572-4a82-84f2-dac42615f481",
+   "slot": "2026-11-29T10:30",
+   "status": "programme_fb_ig",
+   "note": "4e photo, --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/sportage/64396620-5e54-4c9b-9e37-26d54245b987",
+   "slot": "2026-11-29T12:00",
+   "status": "programme_fb_ig",
+   "note": "1re photo (vitrine Kia)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/tesla/model-3/68dc36a9-75a6-4b9e-8014-5252771452d2",
+   "slot": "2026-11-29T13:30",
+   "status": "programme_fb_ig",
+   "note": "3e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "ryan-khemir",
+   "listing": "https://www.woto.be/listings/mercedes-benz/gls-350/f7bf3d1f-6dc9-4a99-8d3b-95c3780ac711",
+   "slot": "2026-11-29T15:00",
+   "status": "programme_fb_ig",
+   "note": "9e photo (3/4 arrière), --photo-h 810 ; photos avant : voiture coupée"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/opel/zafira-tourer/8139558d-f902-4726-917b-cb5c3dc14eed",
+   "slot": "2026-11-29T16:30",
+   "status": "programme_fb_ig",
+   "note": "3e photo ; Kia Ceed SW Salaz écartée (bandeau Salaz)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mons-automobiles",
+   "listing": "https://www.woto.be/listings/citroen/c5-aircross/bfe2f90f-f89e-409b-bacd-033a441b7ced",
+   "slot": "2026-11-29T18:00",
+   "status": "programme_fb_ig",
+   "note": "9e photo (profil) ; photos avant : voiture coupée"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/niro/84c24af1-3afd-4c99-a370-017065f1ba2f",
+   "slot": "2026-11-29T19:30",
+   "status": "programme_fb_ig",
+   "note": "3e photo"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/honda/cr-v/b0609bc2-7b9d-46f8-847a-444959761a88",
+   "slot": "2026-11-29T21:00",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/volkswagen/golf/2e3830c1-e4ee-4abd-85fb-3d4741326298",
+   "slot": "2026-11-30T07:30",
+   "status": "programme_fb_ig",
+   "note": "2e photo, --photo-h 810 (1re avec cadre jaune Garage Privé) ; tour : SabanAuto et Salaz sautés (voiture coupée / bandeau sur toutes les photos), Mons (X1 : photos d'autres garages), Ryan Khemir (A 200 D et C 220 D : prix net TVA déductible), Chaufours (2e prix pro), MC Cars (photos inexploitables), Luxury (Giulia à restaurer)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/stonic/f3ee189e-e7c0-4bd3-ad57-927cd7560ece",
+   "slot": "2026-11-30T09:00",
+   "status": "programme_fb_ig",
+   "note": "1re photo (vitrine Kia)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/ford/kuga/0f1b8316-7301-4df6-a658-bb1626c4d78e",
+   "slot": "2026-11-30T10:30",
+   "status": "programme_fb_ig",
+   "note": "6e photo (3/4 arrière) ; photos avant : toit sous la courbe"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/mini/1300/55d3fc6e-aa2f-4fd9-97c4-968369a1b28d",
+   "slot": "2026-11-30T12:00",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/ceed/cbb6ee53-91e7-40f9-8045-679bcdfe3c2a",
+   "slot": "2026-11-30T13:30",
+   "status": "programme_fb_ig",
+   "note": "1re photo (vitrine Kia)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/utilitaires/citroen/berlingo/cba102cc-2881-4f86-b1de-86d6c410e197",
+   "slot": "2026-11-30T15:00",
+   "status": "programme_fb_ig",
+   "note": "7e photo (3/4 arrière) ; photos avant : enseigne de toit sous la courbe"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/bmw/318/65e1867a-921b-4c9a-a845-d688b4ff9e43",
+   "slot": "2026-11-30T16:30",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/picanto/9a122fea-8897-42f1-afcc-9e444934a6f8",
+   "slot": "2026-11-30T18:00",
+   "status": "programme_fb_ig",
+   "note": "4e photo"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/fiat/punto-evo/1cf3d0d3-7f01-4e2c-8155-1daa35ea7f0b",
+   "slot": "2026-11-30T19:30",
+   "status": "programme_fb_ig",
+   "note": "3e photo"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/nissan/qashqai/a12d017d-b418-49e6-8cca-a3571ade8069",
+   "slot": "2026-11-30T21:00",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "124ae3d7-dc48-4b11-ad60-4ff75f865af8",
+   "listing": "https://www.woto.be/listings/renault/clio/b99ccebc-1ea7-452b-96b2-51fc70ea5568",
+   "slot": "2026-12-01T07:30",
+   "status": "programme_fb_ig",
+   "note": "5e photo (vue avant), photos portrait recadrées en paysage ; DBDS Automotive, nouveau garage du 29/11"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/sportage/65fc48e0-1ebd-4220-a52f-6f042f08bf64",
+   "slot": "2026-12-01T09:00",
+   "status": "programme_fb_ig",
+   "note": "1re photo (vitrine Kia)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/mercedes-benz/a-200/3940535e-a9d9-47dc-8c99-43674490c2b7",
+   "slot": "2026-12-01T10:30",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/rio/8307b61f-3b3d-4a49-a758-a999e7654147",
+   "slot": "2026-12-01T12:00",
+   "status": "programme_fb_ig",
+   "note": "1re photo (vitrine Kia) ; Wattiez écarté ce tour : XC60 « export ou marchand », 218 (galerie avec photo Chaufours), Grand C4 Picasso (photos trop étroites), Berlingo (sticker masquerait la voiture), Punto Evo (bruit moteur)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/mini/cooper-s-clubman/ea4aec9d-96c8-4195-a003-833e2505140e",
+   "slot": "2026-12-01T13:30",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/ceed/6715dff9-210a-48a8-9e8b-869cd95bdafd",
+   "slot": "2026-12-01T15:00",
+   "status": "programme_fb_ig",
+   "note": "1re photo (vitrine Kia), sticker abaissé sous la voiture"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/skoda/karoq/7405d69b-9be1-4bf6-aeb4-94f6afa5cf8c",
+   "slot": "2026-12-01T16:30",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/citroen/c4-cactus/7d5ce515-7fdf-4523-879b-1aed0d467683",
+   "slot": "2026-12-01T18:00",
+   "status": "programme_fb_ig",
+   "note": "1re photo (vitrine Kia)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/volkswagen/touran/8264f1b6-6a00-411d-b7ba-ec9e433d8971",
+   "slot": "2026-12-01T19:30",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)",
+   "note_passage_30_11_14h": "IG en double : story IG supplémentaire programmée par erreur le 30/11 vers 14h45 (l'agenda Meta n'affichait pas la story IG du matin ; la liste Contenu > Stories > Planifié la montre). À supprimer à la main : une des deux stories IG de ce créneau."
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/picanto/1f72f42e-f65c-496f-9c29-cd6f181521e0",
+   "slot": "2026-12-01T21:00",
+   "status": "programme_fb_ig",
+   "note": "1re photo (vitrine Kia)",
+   "note_passage_30_11_14h": "IG en double : story IG supplémentaire programmée par erreur le 30/11 vers 14h45 (l'agenda Meta n'affichait pas la story IG du matin ; la liste Contenu > Stories > Planifié la montre). À supprimer à la main : une des deux stories IG de ce créneau."
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "officina-m-basta",
+   "listing": "https://www.woto.be/listings/ford/tourneo-connect/43caa40f-47b9-4893-81f9-0515437abf73",
+   "slot": "2026-12-02T07:30",
+   "status": "programme_fb_ig",
+   "note": "1re photo (3/4 avant), --photo-h 810 ; nouveau garage Officina M Basta (scan du 01/12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/stonic/779758d7-fe6b-4cef-bb29-4d29b5d74824",
+   "slot": "2026-12-02T09:00",
+   "status": "programme_fb_ig",
+   "note": "1re photo (vitrine Kia) ; Wattiez sauté : Clio Break (voiture coupée sur toutes les photos), autres déjà écartées"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/mini/cooper/57476c4d-b6a5-4a91-9b7a-661027f6410d",
+   "slot": "2026-12-02T10:30",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "luxury-cars-center-by-alfonso",
+   "listing": "https://www.woto.be/listings/ferrari/f355/1786eed7-ea5b-4910-8390-52ac927be35e",
+   "slot": "2026-12-02T12:00",
+   "status": "programme_fb_ig",
+   "note": "8e photo (3/4 avant), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "bcs-franzese",
+   "listing": "https://www.woto.be/listings/bmw/m3/996f8af3-f61f-4ba0-9e05-496f37ccad07",
+   "slot": "2026-12-02T13:30",
+   "status": "programme_fb_ig",
+   "note": "1re photo ; Mons sauté : Picanto GT Line (galerie = photos d'autres voitures), Trafic (2e prix HTVA dans le titre), X1 (déjà écarté)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/sportage/10c1c4ae-2a64-49b3-98f8-f06c87ddcb98",
+   "slot": "2026-12-02T15:00",
+   "status": "programme_fb_ig",
+   "note": "1re photo (vitrine Kia)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/mercedes-benz/c-180/18c8a3ba-ad61-43de-ab38-52effc49018e",
+   "slot": "2026-12-02T16:30",
+   "status": "programme_fb_ig",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "luxury-cars-center-by-alfonso",
+   "listing": "https://www.woto.be/listings/ferrari/mondial/70c37a48-d67f-4caa-89d4-3f41ba7740c2",
+   "slot": "2026-12-02T18:00",
+   "status": "programme_fb_ig",
+   "note": "1re photo ; boîte « semi automatic » sur la fiche (Valeo) : affichée « Semi-auto »"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/stonic/b095cb86-73e3-4e18-a448-d38d496adfd4",
+   "slot": "2026-12-02T19:30",
+   "status": "programme_fb_ig",
+   "note": "1re photo (vitrine Kia)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/dacia/sandero/308d663f-8c5e-4253-8e1f-3eb952293254",
+   "slot": "2026-12-02T21:00",
+   "status": "programme_fb_ig",
+   "note": "3e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/volkswagen/golf-gti/fbf57686-8def-499e-953e-b87b036a6c39",
+   "slot": "2026-12-03T07:30",
+   "status": "programme_fb_ig",
+   "prix": 25990,
+   "modele": "Volkswagen Golf GTI",
+   "note": "7e photo (3/4 avant), --photo-h 810 ; nouveau garage Siyam Cars (scan du 02/12, 75 voitures) ; description : mensualité 568 €/mois (financement), pas de 2e prix de vente"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "grs-auto-srl",
+   "listing": "https://www.woto.be/listings/kia/ceed/0fda3de2-1afc-4a41-aaa6-1e323527b84c",
+   "slot": "2026-12-03T09:00",
+   "status": "programme_fb_ig",
+   "prix": 13490,
+   "modele": "Kia Ceed",
+   "note": "3e photo (3/4 avant), --photo-h 810 ; km certifié Car-Pass identique à la fiche ; Chaufours (2e prix « Pour Professionnels »), SabanAuto (voiture coupée), Salaz (bandeau), Ryan Khemir (GLE : 37 107 € netto), Officina (Partner : photo Chaufours dans la galerie), Mons, Wattiez, MC Cars, Luxury (déjà écartées) sautés"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/bmw/x2/85d1f8b1-04bf-4cac-880a-6dbd8d2b014e",
+   "slot": "2026-12-03T10:30",
+   "status": "programme_fb_ig",
+   "prix": 17500,
+   "modele": "BMW X2",
+   "note": "2e photo (1re avec cadre jaune Garage Privé) ; km description = fiche"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/stonic/7f599f14-f22b-4cb8-9b6f-3192eb17b8e8",
+   "slot": "2026-12-03T12:00",
+   "status": "programme_fb_ig",
+   "prix": 24890,
+   "modele": "Kia Stonic",
+   "note": "1re photo (vitrine Kia)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/bmw/x1/4311bf37-4ac5-4ad3-9b37-d0909d09116a",
+   "slot": "2026-12-03T13:30",
+   "status": "programme_fb_ig",
+   "prix": 28990,
+   "modele": "BMW X1",
+   "note": "7e photo (3/4 avant), --photo-h 810 ; sticker à cheval sur le bas de la photo (voiture basse dans le cadre)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "grs-auto-srl",
+   "listing": "https://www.woto.be/listings/audi/a4/c4bc0b99-7b0b-422a-8724-4b8daadd147b",
+   "slot": "2026-12-03T15:00",
+   "status": "programme_fb_ig",
+   "prix": 12500,
+   "modele": "Audi A4",
+   "note": "3e photo (3/4 avant), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/ford/focus/e201c861-b267-45a8-8fcb-b1e5ce0a7e30",
+   "slot": "2026-12-03T16:30",
+   "status": "programme_fb_ig",
+   "prix": 7999,
+   "modele": "Ford Focus",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/sportage/7630ce29-d020-472b-93e7-a3dfe2218236",
+   "slot": "2026-12-03T18:00",
+   "status": "programme_fb_ig",
+   "prix": 19890,
+   "modele": "Kia Sportage",
+   "note": "1re photo (vitrine Kia)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/skoda/kodiaq/3cefe436-14cc-4043-a0a8-646006bf2607",
+   "slot": "2026-12-03T19:30",
+   "status": "programme_fb_ig",
+   "prix": 19990,
+   "modele": "Škoda Kodiaq",
+   "note": "7e photo (3/4 avant), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "grs-auto-srl",
+   "listing": "https://www.woto.be/listings/nissan/qashqai/ff8ab8ab-cc1a-4716-9d2f-11c7de7c0198",
+   "slot": "2026-12-03T21:00",
+   "status": "programme_fb_ig",
+   "prix": 3900,
+   "modele": "Nissan Qashqai",
+   "note": "3e photo (3/4 avant), --photo-h 810 ; description vide sur la fiche"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+   "listing": "https://www.woto.be/listings/volkswagen/golf/062d5532-d874-49bc-844f-3d27490e1073",
+   "slot": "2026-12-04T07:30",
+   "status": "programme_fb_ig",
+   "prix": 14799,
+   "modele": "Volkswagen Golf",
+   "note": "2e photo (profil), --photo-h 810 ; nouveau garage Niya Cars (scan du 03/12, 13 voitures)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "safety-motors",
+   "listing": "https://www.woto.be/listings/volvo/v60/d131b766-5547-43fa-a374-8b0f475b5c42",
+   "slot": "2026-12-04T09:00",
+   "status": "programme_fb_ig",
+   "prix": 18000,
+   "modele": "Volvo V60",
+   "note": "8e photo (3/4 arrière), --photo-h 810 ; GTI et CLA Safety écartés (voiture coupée sur toutes les photos)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/peugeot/3008/0cba352f-87d6-4ac8-862d-0af69729a63d",
+   "slot": "2026-12-04T10:30",
+   "status": "programme_fb_ig",
+   "prix": 15990,
+   "modele": "Peugeot 3008",
+   "note": "7e photo (3/4 avant)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/audi/a4/fa926323-883c-4916-8d5d-723afeb4c0d6",
+   "slot": "2026-12-04T12:00",
+   "status": "programme_fb_ig",
+   "prix": 10499,
+   "modele": "Audi A4",
+   "note": "3e photo (3/4 avant), --photo-h 810 ; km = champ fiche (pas de km dans la description)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "grs-auto-srl",
+   "listing": "https://www.woto.be/listings/ford/kuga/3a072118-693a-4198-9396-d57cd8934a0a",
+   "slot": "2026-12-04T13:30",
+   "status": "programme_fb_ig",
+   "prix": 13790,
+   "modele": "Ford Kuga",
+   "note": "2e photo (3/4 avant) ; km certifié Car-Pass identique à la fiche"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/stonic/20836dd4-5574-4733-96ad-ff48a29800e8",
+   "slot": "2026-12-04T15:00",
+   "status": "programme_fb_ig",
+   "prix": 14490,
+   "modele": "Kia Stonic",
+   "note": "1re photo (vitrine Kia)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/renault/grand-scenic/bcf9fd77-78e5-41f0-a519-7cb386fed308",
+   "slot": "2026-12-04T16:30",
+   "status": "programme_fb_ig",
+   "prix": 5000,
+   "modele": "Renault Grand Scénic",
+   "note": "2e photo (1re avec cadre jaune Garage Privé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+   "listing": "https://www.woto.be/listings/bmw/x2/297040ef-e8c2-4854-881c-a6d3d0f56fb4",
+   "slot": "2026-12-04T18:00",
+   "status": "programme_fb_ig",
+   "prix": 18599,
+   "modele": "BMW X2",
+   "note": "6e photo (profil), --photo-h 810 ; Octavia Niya écartée (voiture coupée)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/picanto/2a8ea53e-cb24-4c08-97b6-c42c5766b333",
+   "slot": "2026-12-04T19:30",
+   "status": "programme_fb_ig",
+   "prix": 11890,
+   "modele": "Kia Picanto",
+   "note": "1re photo (vitrine Kia)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/audi/a3/16c6a3ce-a1f7-488c-85df-68bafb9cd573",
+   "slot": "2026-12-04T21:00",
+   "status": "programme_fb_ig",
+   "prix": 16490,
+   "modele": "Audi A3",
+   "note": "1re photo (3/4 avant) ; tour : Mons sauté (418 Gran Coupé « offre réservée aux professionnels »), Chaufours (2e prix « Pour Professionnels »), SabanAuto (voiture coupée), Salaz (bandeau), Ryan Khemir, MC Cars, Luxury (déjà écartées)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/opel/astra/33280cff-c8c5-4939-ade5-f5f4da2a508d",
+   "slot": "2026-12-05T07:30",
+   "status": "programme_fb_ig",
+   "prix": 7599,
+   "modele": "Opel Astra",
+   "note": "3e photo (3/4 avant), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "grs-auto-srl",
+   "listing": "https://www.woto.be/listings/fiat/500/9a09c14d-04c6-444b-9ed5-41ef79e64dc3",
+   "slot": "2026-12-05T09:00",
+   "status": "programme_fb_ig",
+   "prix": 9490,
+   "modele": "Fiat 500",
+   "note": "3e photo (3/4 avant), --photo-h 810 ; km = champ fiche (identique à la description)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "safety-motors",
+   "listing": "https://www.woto.be/listings/mercedes-benz/glc-300/434ad042-0ce9-4d6c-b004-e791f47c6499",
+   "slot": "2026-12-05T10:30",
+   "status": "programme_fb_ig",
+   "prix": 26900,
+   "modele": "Mercedes GLC 300",
+   "note": "7e photo (3/4 arrière), --photo-h 810 ; sticker à cheval sur le bas de la photo"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/bmw/118/034d1f92-f0b1-44a8-a85d-6581747916b4",
+   "slot": "2026-12-05T12:00",
+   "status": "programme_fb_ig",
+   "prix": 20790,
+   "modele": "BMW 118d",
+   "note": "7e photo (3/4 avant), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+   "listing": "https://www.woto.be/listings/volkswagen/passat-variant/7b9b8d1e-fbf2-49ae-91a3-5674d3cabbbf",
+   "slot": "2026-12-05T13:30",
+   "status": "programme_fb_ig",
+   "prix": 10099,
+   "modele": "Volkswagen Passat",
+   "note": "2e photo (profil), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/renault/modus/384ffb2d-f162-4aa2-9ae8-c41e5da441f2",
+   "slot": "2026-12-05T15:00",
+   "status": "programme_fb_ig",
+   "prix": 3499,
+   "modele": "Renault Modus",
+   "note": "3e photo (3/4 avant), --photo-h 810 ; remplace Duster SabanAuto (voiture coupée)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/mercedes-benz/b-180/0a5637bd-9507-4092-8718-30c0d3c2f1ce",
+   "slot": "2026-12-05T16:30",
+   "status": "programme_fb_ig",
+   "prix": 9490,
+   "modele": "Mercedes B 180",
+   "note": "7e photo (3/4 avant), --photo-h 810 ; remplace Seat Mii Safety (voiture coupée)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+   "listing": "https://www.woto.be/listings/citroen/c3-aircross/6551ef84-daf9-4c5c-bb49-64348eefab22",
+   "slot": "2026-12-05T18:00",
+   "status": "programme_fb_ig",
+   "prix": 6999,
+   "modele": "Citroën C3 Aircross",
+   "note": "2e photo (profil), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/utilitaires/citroen/berlingo/1f53e7e3-49b0-44b9-8da5-8f92a734055d",
+   "slot": "2026-12-05T19:30",
+   "status": "programme_fb_ig",
+   "prix": 5999,
+   "modele": "Citroën Berlingo",
+   "note": "3e photo (3/4 avant), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/volkswagen/polo/10826ce7-8421-415d-8048-f000de67139e",
+   "slot": "2026-12-05T21:00",
+   "status": "programme_fb_ig",
+   "prix": 12990,
+   "modele": "Volkswagen Polo",
+   "note": "7e photo (3/4 avant), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/audi/a1/1fae4aec-a6cc-4168-adc9-bd1f42c63934",
+   "slot": "2026-12-06T07:30",
+   "status": "programme_fb_ig",
+   "prix": 17990,
+   "modele": "Audi A1",
+   "note": "1re photo (3/4 avant), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/jaguar/f-type/fde6defa-1757-432e-af1b-fd7d2e6eebaa",
+   "slot": "2026-12-06T09:00",
+   "status": "programme_fb_ig",
+   "prix": 34680,
+   "modele": "Jaguar F-Type",
+   "note": "2e photo (1re avec cadre jaune Garage Privé), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+   "listing": "https://www.woto.be/listings/peugeot/308/cac90f97-f700-4557-add8-38e7b5486c31",
+   "slot": "2026-12-06T10:30",
+   "status": "programme_fb_ig",
+   "prix": 12499,
+   "modele": "Peugeot 308 SW",
+   "note": "2e photo (profil), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "safety-motors",
+   "listing": "https://www.woto.be/listings/tesla/model-s/a7079478-a26b-47b9-9003-3b9edb29bf04",
+   "slot": "2026-12-06T12:00",
+   "status": "programme_fb_ig",
+   "prix": 18750,
+   "modele": "Tesla Model S",
+   "note": "10e photo (profil), --photo-h 810 ; Kia Sportage Safety écartée (« Offre à saisir : 14.500 € » dans la description, 14 490 € sur la fiche)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "bcs-franzese",
+   "listing": "https://www.woto.be/listings/bmw/m2/b1a7b2f2-5680-45f5-ad62-1e118951d3b0",
+   "slot": "2026-12-06T13:30",
+   "status": "programme_fb_ig",
+   "prix": 51990,
+   "modele": "BMW M2 Competition",
+   "note": "1re photo (3/4 avant), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/ford/grand-c-max/9ea13cfe-9286-48cb-91c7-9faed0fabe89",
+   "slot": "2026-12-06T15:00",
+   "status": "programme_fb_ig",
+   "prix": 5999,
+   "modele": "Ford Grand C-Max",
+   "note": "3e photo (3/4 avant), --photo-h 810 ; Mercedes 180 Wattiez écartée (galerie avec photos Chaufours)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+   "listing": "https://www.woto.be/listings/hyundai/i20/c58aece3-917e-4c77-930f-05c4021c5d87",
+   "slot": "2026-12-06T16:30",
+   "status": "programme_fb_ig",
+   "prix": 7499,
+   "modele": "Hyundai i20",
+   "note": "2e photo (profil), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/mercedes-benz/a-200/3e6f7550-0d80-4f33-8484-822ec753563f",
+   "slot": "2026-12-06T18:00",
+   "status": "programme_fb_ig",
+   "prix": 25500,
+   "modele": "Mercedes A 200",
+   "note": "2e photo (3/4 avant), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/opel/zafira-tourer/9c1e7240-f93e-4070-9fa0-66b5dbc38046",
+   "slot": "2026-12-06T19:30",
+   "status": "programme_fb_ig",
+   "prix": 5699,
+   "modele": "Opel Zafira Tourer",
+   "note": "2e photo (face), --photo-h 810 ; Volvo V60 Safety écartée (voiture coupée), Fiat 500X Safety écartée (118 000 km en description, 113 000 km sur la fiche)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/mercedes-benz/cla-180/1ce7e165-d69e-41a4-be32-d1ca22edb8b0",
+   "slot": "2026-12-06T21:00",
+   "status": "programme_fb_ig",
+   "prix": 13990,
+   "modele": "Mercedes CLA 180",
+   "note": "1re photo (3/4 avant), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/ford/kuga/b38ac30b-c0fd-473b-9d73-2ddd89452371",
+   "slot": "2026-12-07T07:30",
+   "status": "programme_fb_ig",
+   "prix": 7499,
+   "modele": "Ford Kuga",
+   "note": "1re photo (3/4 avant), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+   "listing": "https://www.woto.be/listings/skoda/octavia/9bbd6984-fe5b-4503-b919-a5f6cb234a8f",
+   "slot": "2026-12-07T09:00",
+   "status": "programme_fb_ig",
+   "prix": 12499,
+   "modele": "Škoda Octavia",
+   "note": "5e photo (profil), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/bmw/x1/86caf04e-0b41-4000-9902-85fae81f23c9",
+   "slot": "2026-12-07T10:30",
+   "status": "programme_fb_ig",
+   "prix": 18490,
+   "modele": "BMW X1",
+   "note": "1re photo (3/4 avant)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/renault/clio/9ac1d9a0-da9c-4d7c-81d8-ac3595329c3e",
+   "slot": "2026-12-07T12:00",
+   "status": "programme_fb_ig",
+   "prix": 6299,
+   "modele": "Renault Clio",
+   "note": "3e photo (3/4 avant), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+   "listing": "https://www.woto.be/listings/mercedes-benz/a-180/b2f22402-73fe-4a89-9515-344ca6580162",
+   "slot": "2026-12-07T13:30",
+   "status": "programme_fb_ig",
+   "prix": 8999,
+   "modele": "Mercedes A 180",
+   "note": "2e photo (profil), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/audi/q2/cca1d0e5-0d29-40bd-b48c-ffbd69d06970",
+   "slot": "2026-12-07T15:00",
+   "status": "programme_fb_ig",
+   "prix": 16490,
+   "modele": "Audi Q2",
+   "note": "1re photo (3/4 avant)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/fiat/punto/f1eda05b-1df0-4dba-a9a7-5ba49820d703",
+   "slot": "2026-12-07T16:30",
+   "status": "programme_fb_ig",
+   "prix": 4999,
+   "modele": "Fiat Punto",
+   "note": "3e photo (3/4 avant), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+   "listing": "https://www.woto.be/listings/bmw/525/a2d43444-c7dd-4f94-81c7-5edd220907f6",
+   "slot": "2026-12-07T18:00",
+   "status": "programme_fb_ig",
+   "prix": 9260,
+   "modele": "BMW 525",
+   "note": "2e photo (profil), --photo-h 810"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/nissan/qashqai/55bbc74b-5cff-45d8-94a5-f41a09f72a74",
+   "slot": "2026-12-07T19:30",
+   "status": "programme_fb_ig",
+   "prix": 14990,
+   "modele": "Nissan Qashqai",
+   "note": "1re photo (3/4 avant)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+   "listing": "https://www.woto.be/listings/opel/astra/66538731-641a-47b3-b37b-c21978ae2cb7",
+   "slot": "2026-12-07T21:00",
+   "status": "programme_fb_ig",
+   "prix": 3699,
+   "modele": "Opel Astra",
+   "note": "6e photo (profil), --photo-h 810 ; écartées ce passage : Golf GTI, CLA 180 et Seat Mii Safety (voiture coupée ou toit sous la courbe sur toutes les photos), Peugeot 3008 Wattiez (toit coupé), Polo Safety (« Offre à saisir : 6.700 € » contre 6 290 €), Corsa 2500 Safety (accidentée, export), BMW 520 Niya (marchand/export)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/nissan/x-trail/740b6894-698a-46b6-8711-8bc914536a90",
+   "slot": "2026-12-08T07:30",
+   "status": "programme_fb_ig",
+   "prix": 15990,
+   "modele": "Nissan X-Trail",
+   "note": "1re photo (3/4 avant), --photo-h 812"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/citroen/berlingo/c376b8d9-8f3a-4882-9bfa-eb6cc025d5e6",
+   "slot": "2026-12-08T09:00",
+   "status": "programme_fb_ig",
+   "prix": 5699,
+   "modele": "Citroën Berlingo",
+   "note": "3e photo (3/4 avant), --photo-h 812"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/fiat/500-abarth/f096c57f-2d46-42d8-a76a-894a0bb7aca0",
+   "slot": "2026-12-08T10:30",
+   "status": "programme_fb_ig",
+   "prix": 13790,
+   "modele": "Fiat 500 Abarth",
+   "note": "1re photo (3/4 avant), --photo-h 812"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/ford/kuga/117f6876-b84c-46bf-bae1-b2bb6bedcd26",
+   "slot": "2026-12-08T12:00",
+   "status": "programme_fb_ig",
+   "prix": 7499,
+   "modele": "Ford Kuga",
+   "note": "1re photo (3/4 avant), --photo-h 812"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/peugeot/rifter/787cbf00-a461-440d-a6a0-9628020cba76",
+   "slot": "2026-12-08T13:30",
+   "status": "programme_fb_ig",
+   "prix": 15490,
+   "modele": "Peugeot Rifter",
+   "note": "1re photo (3/4 avant), --photo-h 812"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/fiat/punto-evo/9ebdb09b-2484-49bb-9020-ed610eab40d2",
+   "slot": "2026-12-08T15:00",
+   "status": "programme_fb_ig",
+   "prix": 4599,
+   "modele": "Fiat Punto Evo",
+   "note": "3e photo (3/4 avant), --photo-h 812"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/audi/a3/f8231f22-c5d5-4be9-a243-350cfb3e08e8",
+   "slot": "2026-12-08T16:30",
+   "status": "programme_fb_ig",
+   "prix": 18990,
+   "modele": "Audi A3",
+   "note": "1re photo (3/4 avant), --photo-h 812"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/utilitaires/mercedes-benz/vito/a271dc61-e977-4779-afa2-51651d03bdd3",
+   "slot": "2026-12-08T18:00",
+   "status": "programme_fb_ig",
+   "prix": 12499,
+   "modele": "Mercedes Vito",
+   "note": "3e photo (3/4 avant), --photo-h 812, prix TVA comprise"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/peugeot/508/4485f4d1-03d9-49fe-8e44-df55081ced92",
+   "slot": "2026-12-08T19:30",
+   "status": "programme_fb_ig",
+   "prix": 12990,
+   "modele": "Peugeot 508",
+   "note": "1re photo (3/4 avant), --photo-h 812"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/renault/twingo/b2cc7804-08c0-449c-b0c5-79b92323b6f9",
+   "slot": "2026-12-08T21:00",
+   "status": "programme_fb_ig",
+   "prix": 9490,
+   "modele": "Renault Twingo",
+   "note": "1re photo (3/4 avant), --photo-h 812 ; écartées ce passage : BMW 218 Gran Tourer Wattiez (arrière coupé sur la seule photo extérieure), Mercedes 180 Wattiez (une seule photo serrée), Citan Safety et Caddy Niya (voiture coupée sur toutes les photos), Punto Evo dc69 Wattiez (galerie avec photos d'autres garages), Sportage Safety (14.500 € en description contre 14 490 €)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/bmw/520/1dd6cc1c-e8d6-42c5-9a83-4918eec103d3",
+   "slot": "2026-12-09T07:30",
+   "status": "programme_fb_ig",
+   "prix": 16490,
+   "modele": "BMW 520 Touring",
+   "note": "1re photo (3/4 avant), --photo-h 812"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/seat/leon/d158122c-bc56-43b7-b18a-36077973dd0f",
+   "slot": "2026-12-09T09:00",
+   "status": "programme_fb_ig",
+   "prix": 13990,
+   "modele": "SEAT Leon ST",
+   "note": "6e photo (3/4 arrière), --photo-h 812 ; 1re photo écartée (arrière coupé) ; bandeau Salaz recouvert par la courbe"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "auto-vedette-fils-srl",
+   "listing": "https://www.woto.be/listings/opel/zafira-tourer/5e64d79c-e790-4ccc-a520-6248b83a6754",
+   "slot": "2026-12-09T10:30",
+   "status": "programme_fb_ig",
+   "prix": 5750,
+   "modele": "Opel Zafira Tourer",
+   "note": "4e photo (profil), --photo-h 812 ; 3e photo écartée (arrière coupé)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/volkswagen/tiguan/a5168c46-ddc7-4808-b037-256b0eeaee05",
+   "slot": "2026-12-09T12:00",
+   "status": "programme_fb_ig",
+   "prix": 12990,
+   "modele": "Volkswagen Tiguan",
+   "note": "1re photo (3/4 avant), --photo-h 812"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/utilitaires/citroen/berlingo/9c1f5c36-9899-4ec1-87a4-ef9040c99a17",
+   "slot": "2026-12-09T13:30",
+   "status": "programme_fb_ig",
+   "prix": 9999,
+   "modele": "Citroën Berlingo",
+   "note": "4e photo (3/4 avant), --photo-h 812"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/seat/arona/fa7004ba-10e4-482d-bceb-e3d8cdca5140",
+   "slot": "2026-12-09T15:00",
+   "status": "programme_fb_ig",
+   "prix": 10990,
+   "modele": "SEAT Arona",
+   "note": "1re photo (3/4 avant), --photo-h 812"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/citroen/c4-spacetourer/92ab1311-9aa5-46f0-8ad8-76a6cd1a2660",
+   "slot": "2026-12-09T16:30",
+   "status": "programme_fb_ig",
+   "prix": 14490,
+   "modele": "Citroën C4 SpaceTourer",
+   "note": "1re photo (3/4 avant), --photo-h 812"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/bmw/318/e4cb31ce-7ffa-43a7-89cc-cb3da0813a98",
+   "slot": "2026-12-09T18:00",
+   "status": "programme_fb_ig",
+   "prix": 14990,
+   "modele": "BMW 318d",
+   "note": "3e photo (face), --photo-h 812 ; 1re et 6e photos écartées (voiture coupée)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/kia/sportage/153c0632-c869-4735-b8f6-e2b398133f05",
+   "slot": "2026-12-09T19:30",
+   "status": "programme_fb_ig",
+   "prix": 16990,
+   "modele": "Kia Sportage",
+   "note": "1re photo (3/4 avant), --photo-h 812"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/renault/twingo/a5a1861c-cea3-4e95-9614-085e8e161053",
+   "slot": "2026-12-09T21:00",
+   "status": "programme_fb_ig",
+   "prix": 6790,
+   "modele": "Renault Twingo",
+   "note": "1re photo (3/4 avant), --photo-h 812 ; écartées ce passage : Chaufours (2e prix « Pour Professionnels » toujours présent), Mons Picanto, X1 et Trafic (photos d'autres garages), Cardoen Yeti (marchand/export), Garage Privé Tiguan neuf (0 km, à configurer), Safety et Niya (déjà écartées)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/audi/a4/37f34230-de56-4b2d-b80c-e550356aaece",
+   "slot": "2026-12-10T07:30",
+   "status": "publie_fb_ig",
+   "prix": 13990,
+   "modele": "Audi A4 Avant",
+   "visuel": "stories/2026-12-10/woto-a4-7h30.jpg",
+   "note": "1re photo, --photo-h 812 ; visuel prêt et déposé dans le dossier Mac Woto Stories le 09/12 15h40, pas encore programmé (extension Chrome non connectée aux passages 8h12 et 14h12) ; rattrapage « Partager maintenant » le 10/12 à 8h16 (créneau 7h30 manqué)",
+   "publie_a": "2026-12-10T08:16",
+   "rattrapage": true
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/mercedes-benz/c-300/4064f685-6813-47cd-86da-953596d32afd",
+   "slot": "2026-12-10T09:00",
+   "status": "programme_fb_ig",
+   "prix": 28490,
+   "modele": "Mercedes C 300 e",
+   "visuel": "stories/2026-12-10/woto-c300e-9h00.jpg",
+   "note": "1re photo, --photo-h 812 ; visuel prêt et déposé dans le dossier Mac Woto Stories le 09/12 15h40, pas encore programmé (extension Chrome non connectée aux passages 8h12 et 14h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/volkswagen/golf/845dc83a-02e4-44a3-8dc1-2046e987f078",
+   "slot": "2026-12-10T10:30",
+   "status": "programme_fb_ig",
+   "prix": 13790,
+   "modele": "Volkswagen Golf",
+   "visuel": "stories/2026-12-10/woto-golf-10h30.jpg",
+   "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/audi/a3/5f85c956-a2f2-42a5-a3d8-23cf962f8ff3",
+   "slot": "2026-12-10T12:00",
+   "status": "programme_fb_ig",
+   "prix": 7990,
+   "modele": "Audi A3 Cabriolet",
+   "visuel": "stories/2026-12-10/woto-a3-cabriolet-12h00.jpg",
+   "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/mercedes-benz/b-180/abbcaa47-59c7-4d6f-9dc1-a9bdffbfa183",
+   "slot": "2026-12-10T13:30",
+   "status": "programme_fb_ig",
+   "prix": 15790,
+   "modele": "Mercedes B 180",
+   "visuel": "stories/2026-12-10/woto-b180-13h30.jpg",
+   "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/utilitaires/volkswagen/t6-transporter/baf461e9-d3d5-4d80-8798-b87051f4dc8c",
+   "slot": "2026-12-10T15:00",
+   "status": "programme_fb_ig",
+   "prix": 19450,
+   "modele": "Volkswagen T6 Caravelle",
+   "visuel": "stories/2026-12-10/woto-t6-caravelle-15h00.jpg",
+   "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/peugeot/2008/56421b68-5797-4456-901a-6a44da905924",
+   "slot": "2026-12-10T16:30",
+   "status": "programme_fb_ig",
+   "prix": 9790,
+   "modele": "Peugeot 2008",
+   "visuel": "stories/2026-12-10/woto-p2008-16h30.jpg",
+   "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/mercedes-benz/190/d6137dbb-0115-40d8-9c3d-5a584d89f32e",
+   "slot": "2026-12-10T18:00",
+   "status": "programme_fb_ig",
+   "prix": 7990,
+   "modele": "Mercedes 190",
+   "visuel": "stories/2026-12-10/woto-mercedes190-18h00.jpg",
+   "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/skoda/superb/f6b3f6f4-d29f-4053-b521-67c882d82899",
+   "slot": "2026-12-10T19:30",
+   "status": "programme_fb_ig",
+   "prix": 12990,
+   "modele": "Škoda Superb",
+   "visuel": "stories/2026-12-10/woto-superb-19h30.jpg",
+   "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/volkswagen/polo/f03d5e06-de54-40bf-aa8c-a4566b299fbf",
+   "slot": "2026-12-10T21:00",
+   "status": "programme_fb_ig",
+   "prix": 13490,
+   "modele": "Volkswagen Polo",
+   "visuel": "stories/2026-12-10/woto-polo-21h00.jpg",
+   "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "luxury-cars-center-by-alfonso",
+   "listing": "https://www.woto.be/listings/alfa-romeo/spider/3b8216e1-2bb1-4778-b1fa-9cf0454456e9",
+   "slot": "2026-12-11T07:30",
+   "status": "programme_fb_ig",
+   "prix": 20999,
+   "modele": "Alfa Romeo Spider",
+   "visuel": "stories/2026-12-11/woto-alfa-spider-7h30.jpg",
+   "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/fiat/500x/2bb9a5a4-6ca0-4b98-97ef-2ca2e45d16ea",
+   "slot": "2026-12-11T09:00",
+   "status": "programme_fb_ig",
+   "prix": 9990,
+   "modele": "Fiat 500X",
+   "visuel": "stories/2026-12-11/woto-fiat500x-9h00.jpg",
+   "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "luxury-cars-center-by-alfonso",
+   "listing": "https://www.woto.be/listings/fiat/1100/b3d76f26-f774-4d01-9b0e-87e9bf87e890",
+   "slot": "2026-12-11T10:30",
+   "status": "programme_fb_ig",
+   "prix": 13999,
+   "modele": "Fiat 1100",
+   "visuel": "stories/2026-12-11/woto-fiat1100-10h30.jpg",
+   "note": "2e photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/dacia/duster/45f8315d-b665-4d98-a51c-460b3c79faff",
+   "slot": "2026-12-11T12:00",
+   "status": "programme_fb_ig",
+   "prix": 10990,
+   "modele": "Dacia Duster",
+   "visuel": "stories/2026-12-11/woto-duster-12h00.jpg",
+   "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "luxury-cars-center-by-alfonso",
+   "listing": "https://www.woto.be/listings/alfa-romeo/alfetta/fa0b0111-635b-4d51-87b3-4ed2d8239d31",
+   "slot": "2026-12-11T13:30",
+   "status": "programme_fb_ig",
+   "prix": 20999,
+   "modele": "Alfa Romeo Alfetta",
+   "visuel": "stories/2026-12-11/woto-alfetta-13h30.jpg",
+   "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/mercedes-benz/a-180/2235c247-c3c6-4b89-a488-99510ed69864",
+   "slot": "2026-12-11T15:00",
+   "status": "programme_fb_ig",
+   "prix": 13990,
+   "modele": "Mercedes A 180",
+   "visuel": "stories/2026-12-11/woto-a180-15h00.jpg",
+   "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "luxury-cars-center-by-alfonso",
+   "listing": "https://www.woto.be/listings/alfa-romeo/alfasud/6f349720-36d4-44f3-99a6-3527b35d3645",
+   "slot": "2026-12-11T16:30",
+   "status": "programme_fb_ig",
+   "prix": 9999,
+   "modele": "Alfa Romeo Alfasud",
+   "visuel": "stories/2026-12-11/woto-alfasud-16h30.jpg",
+   "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/opel/mokka-x/2c181a41-494e-4761-9a07-601e9317fed8",
+   "slot": "2026-12-11T18:00",
+   "status": "programme_fb_ig",
+   "prix": 9290,
+   "modele": "Opel Mokka X",
+   "visuel": "stories/2026-12-11/woto-mokka-18h00.jpg",
+   "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "luxury-cars-center-by-alfonso",
+   "listing": "https://www.woto.be/listings/suzuki/sj-410/1cd6496f-b09f-44ed-8eb0-78d85f34ffd2",
+   "slot": "2026-12-11T19:30",
+   "status": "programme_fb_ig",
+   "prix": 13499,
+   "modele": "Suzuki SJ 410",
+   "visuel": "stories/2026-12-11/woto-sj410-19h30.jpg",
+   "note": "1re photo, --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/volkswagen/polo/39c5efc5-b6d6-4eb3-9db2-9b012bce3ff2",
+   "slot": "2026-12-11T21:00",
+   "status": "programme_fb_ig",
+   "prix": 9990,
+   "modele": "Volkswagen Polo",
+   "visuel": "stories/2026-12-11/woto-polo-21h00-1112.jpg",
+   "note": "2e photo (profil ; 1re de face), --photo-h 812 ; programmé FB+IG avec sticker le 10/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mons-automobiles",
+   "listing": "https://www.woto.be/listings/ford/fiesta/2d071684-2667-4df0-a2a1-783b90cfb6e4",
+   "slot": "2026-12-11T19:30",
+   "status": "reserve",
+   "prix": 21999,
+   "modele": "Ford Fiesta ST"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "ryan-khemir",
+   "listing": "https://www.woto.be/listings/mercedes-benz/cla-200/1690e640-7abd-4464-94a9-f676136c125e",
+   "slot": "2026-12-11T21:00",
+   "status": "reserve",
+   "prix": 42900,
+   "modele": "Mercedes CLA 200 d"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "safety-motors",
+   "listing": "https://www.woto.be/listings/mercedes-benz/cla-180/4582e17a-e821-4237-bcf6-d5aaf78d9ad3",
+   "slot": "2026-12-12T07:30",
+   "status": "reserve",
+   "prix": 23750,
+   "modele": "Mercedes CLA 180 d"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/skoda/karoq/560f6ec4-5dc6-4aae-966e-fd412e7086ba",
+   "slot": "2026-12-12T09:00",
+   "status": "reserve",
+   "prix": 18990,
+   "modele": "Škoda Karoq"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/bmw/218/0be5a39c-d0bb-4fa1-ac37-34c4eaaf1dab",
+   "slot": "2026-12-12T10:30",
+   "status": "reserve",
+   "prix": 11899,
+   "modele": "BMW 218 Gran Tourer"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "luxury-cars-center-by-alfonso",
+   "listing": "https://www.woto.be/listings/alfa-romeo/spider/24fae425-1a5e-4ada-8c3c-1a5fe583a18f",
+   "slot": "2026-12-12T12:00",
+   "status": "reserve",
+   "prix": 15999,
+   "modele": "Alfa Romeo Spider"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/mg/zs/8e8defe8-5f75-45ba-9b40-3198e4bb22e3",
+   "slot": "2026-12-12T13:30",
+   "status": "reserve",
+   "prix": 13790,
+   "modele": "MG ZS"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mc-cars",
+   "listing": "https://www.woto.be/listings/suzuki/alto/c220ade3-6690-447b-bebf-89f00979de3e",
+   "slot": "2026-12-12T15:00",
+   "status": "reserve",
+   "prix": 2750,
+   "modele": "Suzuki Wagon R"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "safety-motors",
+   "listing": "https://www.woto.be/listings/volkswagen/golf-gti/883f6073-86f2-4424-9de8-be2a70a0897d",
+   "slot": "2026-12-12T16:30",
+   "status": "reserve",
+   "prix": 18990,
+   "modele": "Volkswagen Golf GTI"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/peugeot/5008/ea28ae29-acbb-4ffb-9b6e-93d8d256b5fa",
+   "slot": "2026-12-12T18:00",
+   "status": "reserve",
+   "prix": 14990,
+   "modele": "Peugeot 5008"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/alfa-romeo/mito/25ccce31-2ad0-481e-91f3-711eba327c33",
+   "slot": "2026-12-12T19:30",
+   "status": "reserve",
+   "prix": 6999,
+   "modele": "Alfa Romeo MiTo"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/volkswagen/golf/782950a5-7e66-48bc-ad3a-970e12ad9f5a",
+   "slot": "2026-12-12T21:00",
+   "status": "reserve",
+   "prix": 20490,
+   "modele": "Volkswagen Golf"
+  }
+ ]
 }
