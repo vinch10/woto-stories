@@ -1376,11 +1376,12 @@
     },
     {
       "slot": "2026-12-13T12:15",
-      "garage": "safety-motors",
-      "listing": "https://www.woto.be/listings/volkswagen/golf-gti/883f6073-86f2-4424-9de8-be2a70a0897d",
-      "modele": "Volkswagen Golf GTI 2.0 TSI Performance DSG",
+      "garage": "luxury-cars-center-by-alfonso",
+      "listing": "https://www.woto.be/listings/alfa-romeo/gt/d5b8d0f8-3571-45b2-b3bb-ee937c988d9c",
+      "modele": "Alfa Romeo GT 1750 Veloce Série 2",
       "status": "reserve",
-      "prix": 18990
+      "prix": 43999,
+      "note": "Safety Motors écarté au rendu (Golf GTI, CLA, Polo : toutes les photos serrées, voiture coupée)"
     },
     {
       "slot": "2026-12-13T17:00",
