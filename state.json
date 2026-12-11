@@ -2030,18 +2030,22 @@
    "garage": "wattiez-motors-srl",
    "listing": "https://www.woto.be/listings/peugeot/3008/6acd5696-4802-4e3e-b58b-f812672db334",
    "slot": "2026-12-11T19:30",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 5399,
-   "modele": "Peugeot 3008"
+   "modele": "Peugeot 3008",
+   "visuel": "stories/2026-12-11/woto-p3008-19h30.jpg",
+   "note": "3e photo, --photo-h 812 ; créneau vide dans Meta au passage du 11/12 14h12 (story prévue absente), programmé FB+IG avec sticker le 11/12"
   },
   {
    "channel": "meta_sticker",
    "garage": "ryan-khemir",
    "listing": "https://www.woto.be/listings/mercedes-benz/cla-200/1690e640-7abd-4464-94a9-f676136c125e",
    "slot": "2026-12-11T21:00",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 42900,
-   "modele": "Mercedes CLA 200 d"
+   "modele": "Mercedes CLA 200 d",
+   "visuel": "stories/2026-12-11/woto-cla200d-21h00.jpg",
+   "note": "2e photo, --photo-h 812 ; km Car-Pass de la description (30 000, champ 31 000) ; créneau vide dans Meta au passage du 11/12 14h12 (story prévue absente), programmé FB+IG avec sticker le 11/12"
   },
   {
    "channel": "meta_sticker",
