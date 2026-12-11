@@ -1393,19 +1393,20 @@
     {
       "slot": "2026-12-13T19:30",
       "garage": "wattiez-motors-srl",
-      "listing": "https://www.woto.be/listings/bmw/218/0be5a39c-d0bb-4fa1-ac37-34c4eaaf1dab",
-      "modele": "BMW 218i Gran Tourer",
+      "listing": "https://www.woto.be/listings/fiat/punto/288513e4-b473-4b35-94f2-7689509a1ec3",
+      "modele": "Fiat Punto 1.2i 5 portes",
       "status": "reserve",
-      "prix": 11899
+      "prix": 5799,
+      "note": "BMW 218i Gran Tourer et Peugeot 3008 Wattiez écartées (une seule photo extérieure, voiture coupée)"
     },
     {
       "slot": "2026-12-13T21:30",
-      "garage": "mons-automobiles",
-      "listing": "https://www.woto.be/listings/ford/fiesta/2d071684-2667-4df0-a2a1-783b90cfb6e4",
-      "modele": "Ford Fiesta ST 1.5 EcoBoost Ultimate",
+      "garage": "492cd13f-2cff-4136-bf51-33af2631c1dd",
+      "listing": "https://www.woto.be/listings/opel/insignia/6cedba84-0fd5-4724-aecc-fbf11e8e390a",
+      "modele": "Opel Insignia 1.6 CDTI",
       "status": "reserve",
-      "prix": 21999,
-      "note": "BMW iX2 Garage Privé Wavre écartée (offre configurateur, voiture neuve à commander, images constructeur)"
+      "prix": 6500,
+      "note": "BMW iX2 Garage Privé écartée (offre configurateur, images constructeur) ; Ford Fiesta ST Mons écartée (galerie avec d'autres voitures) ; C3 et 500X CARS TO SALE accidentées"
     }
   ]
 }
