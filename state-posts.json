@@ -1400,11 +1400,12 @@
     },
     {
       "slot": "2026-12-13T21:30",
-      "garage": "garage-priv-wavre",
-      "listing": "https://www.woto.be/listings/bmw/ix2/326790d4-f721-46c1-88b0-c922da71eab9",
-      "modele": "BMW iX2 xDrive20",
+      "garage": "mons-automobiles",
+      "listing": "https://www.woto.be/listings/ford/fiesta/2d071684-2667-4df0-a2a1-783b90cfb6e4",
+      "modele": "Ford Fiesta ST 1.5 EcoBoost Ultimate",
       "status": "reserve",
-      "prix": 42222
+      "prix": 21999,
+      "note": "BMW iX2 Garage Privé Wavre écartée (offre configurateur, voiture neuve à commander, images constructeur)"
     }
   ]
 }
