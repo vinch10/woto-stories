@@ -2118,11 +2118,11 @@
    "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
    "listing": "https://www.woto.be/listings/audi/a3/d108ee56-c602-4358-8cde-8cfcae9c0f41",
    "slot": "2026-12-12T16:30",
-   "status": "programme_fb_ig",
+   "status": "supprime_rotation",
    "prix": 13990,
    "modele": "Audi A3",
    "visuel": "stories/2026-12-12/woto-a3-16h30.jpg",
-   "note": "2e photo, --photo-h 812 ; programmé FB+IG avec sticker le 11/12 (passage 14h12, lancé à 16h24)"
+   "note": "2e photo, --photo-h 812 ; programmé FB+IG avec sticker le 11/12 (passage 14h12, lancé à 16h24) ; supprimée FB+IG le 12/12 15h55 (rotation : Siyam déjà passé ce jour-là), remplacée par Kia Picanto"
   },
   {
    "channel": "meta_sticker",
@@ -2272,11 +2272,12 @@
    "garage": "kia-la-louvire-motors",
    "listing": "https://www.woto.be/listings/kia/picanto/04b1272b-6c8e-40db-95bb-69301d05675a",
    "slot": "2026-12-12T16:30",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 16890,
    "modele": "Kia Picanto",
    "boucle": true,
-   "note": "remplace la Audi A3 Siyam (violation rotation, règle du 12/12)"
+   "note": "remplace la Audi A3 Siyam (violation rotation, règle du 12/12) ; photo 1, programmé FB+IG avec sticker le 12/12 15h53",
+   "visuel": "stories/2026-12-12/woto-picanto-16h30.jpg"
   }
  ]
 }
