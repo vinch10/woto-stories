@@ -1484,9 +1484,10 @@
     {
       "slot": "2026-12-14T19:30",
       "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/mercedes-benz/cla-200/c00fb399-611b-4233-90b1-c514926f4851",
-      "modele": "Mercedes-Benz CLA 200 d",
-      "status": "reserve"
+      "listing": "https://www.woto.be/listings/mercedes-benz/a-200/98829170-625c-47a9-ad12-0bbdf8ca1386",
+      "modele": "Mercedes-Benz A 200 Business Solution AMG",
+      "status": "reserve",
+      "note": "CLA 200 d Salaz écartée (vente marchand/export, sans CT ni garantie)"
     },
     {
       "slot": "2026-12-14T21:30",
