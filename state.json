@@ -2266,6 +2266,17 @@
    "modele": "BMW 114 d",
    "visuel": "stories/2026-12-13/woto-bmw114d-21h00.jpg",
    "note": "photo 2 de la galerie (profil), --photo-h 812 ; programmé FB+IG avec sticker le 12/12 (passage 8h12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/picanto/04b1272b-6c8e-40db-95bb-69301d05675a",
+   "slot": "2026-12-12T16:30",
+   "status": "reserve",
+   "prix": 16890,
+   "modele": "Kia Picanto",
+   "boucle": true,
+   "note": "remplace la Audi A3 Siyam (violation rotation, règle du 12/12)"
   }
  ]
 }
