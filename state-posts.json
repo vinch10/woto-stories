@@ -1459,6 +1459,41 @@
       ],
       "format": "v2",
       "programme": "11/12 passage 15h47 (lancé 16h23) : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
+    },
+    {
+      "slot": "2026-12-14T07:30",
+      "garage": "garage-des-chaufours",
+      "listing": "https://www.woto.be/listings/peugeot/308/298886eb-4321-40e6-9bd0-cb5ee7d6acd9",
+      "modele": "Peugeot 308 PHEV 1.6 Allure",
+      "status": "reserve"
+    },
+    {
+      "slot": "2026-12-14T12:15",
+      "garage": "safety-motors",
+      "listing": "https://www.woto.be/listings/seat/mii/5ce8d85c-290c-4ea1-86ce-555b6053ccbe",
+      "modele": "SEAT Mii 1.0 Ecomotive",
+      "status": "reserve"
+    },
+    {
+      "slot": "2026-12-14T17:00",
+      "garage": "sabanauto-quaregnon",
+      "listing": "https://www.woto.be/listings/volvo/s90/9cf556e0-9463-4497-b422-29f7094b67b2",
+      "modele": "Volvo S90 D3",
+      "status": "reserve"
+    },
+    {
+      "slot": "2026-12-14T19:30",
+      "garage": "salaz-motors",
+      "listing": "https://www.woto.be/listings/mercedes-benz/cla-200/c00fb399-611b-4233-90b1-c514926f4851",
+      "modele": "Mercedes-Benz CLA 200 d",
+      "status": "reserve"
+    },
+    {
+      "slot": "2026-12-14T21:30",
+      "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+      "listing": "https://www.woto.be/listings/citroen/c3/e3205655-3114-43ad-b489-b7e0e33c3644",
+      "modele": "Citroën C3 1.6 BlueHDi",
+      "status": "reserve"
     }
   ]
 }
