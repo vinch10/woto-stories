@@ -5,7 +5,7 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Samedi 12 décembre
 
-7h30 sorti. Restent 12h15, 17h, 19h30 et 21h30 (programmés FB + IG, nouveau format, revérifiés dans Meta le 12/12 à 10h). ⚠️ SEAT Ibiza SC de 19h30 toujours à 2 990 € sur Woto au lieu des 3 890 € publiés (publication laissée telle quelle, à arbitrer par Vincent).
+7h30 et 12h15 sortis. Restent 17h, 19h30 et 21h30 (programmés FB + IG, nouveau format, revérifiés dans Meta le 12/12 à 15h50 : 26 publications, aucune violation de rotation). ⚠️ SEAT Ibiza SC de 19h30 toujours à 2 990 € sur Woto au lieu des 3 890 € publiés (publication laissée telle quelle, à arbitrer par Vincent). Kia - La Louvière Motors : aucun créneau libre jusqu'au 14/12, il passe au premier créneau du 15/12.
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Dimanche 13 décembre
 
-Programmés FB + IG au nouveau format (passage du 11/12 15h47), vérifiés dans l'onglet Programmé.
+Programmés FB + IG au nouveau format (passage du 11/12 15h47), revérifiés dans l'onglet Programmé le 12/12 à 15h50.
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Programmés FB + IG au nouveau format (passage du 11/12 15h47), vérifiés dans 
 
 ## Lundi 14 décembre
 
-Programmés FB + IG au nouveau format (passage du 12/12 9h47), vérifiés dans l'onglet Programmé.
+Programmés FB + IG au nouveau format (passage du 12/12 9h47), revérifiés dans l'onglet Programmé le 12/12 à 15h50.
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
