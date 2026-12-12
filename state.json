@@ -2278,6 +2278,28 @@
    "boucle": true,
    "note": "remplace la Audi A3 Siyam (violation rotation, règle du 12/12) ; photo 1, programmé FB+IG avec sticker le 12/12 15h53",
    "visuel": "stories/2026-12-12/woto-picanto-16h30.jpg"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cardoen-mons",
+   "listing": "https://www.woto.be/listings/citroen/berlingo/ec16c17f-ee65-4a1a-b9c9-577eead49621",
+   "slot": "2026-12-12T18:00",
+   "status": "reserve",
+   "prix": 16999,
+   "modele": "Citroën Berlingo",
+   "boucle": true,
+   "note": "remplace la Peugeot 5008 Siyam (violation rotation)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "garage-des-chaufours",
+   "listing": "https://www.woto.be/listings/seat/arosa/2ef9cd6e-7a08-4ada-a05b-8b6651665f64",
+   "slot": "2026-12-12T19:30",
+   "status": "reserve",
+   "prix": 3999,
+   "modele": "SEAT Arosa",
+   "boucle": true,
+   "note": "remplace la Renault Mégane Siyam (violation rotation) ; seule fiche Chaufours sans 2e prix « Pour Professionnels » (78/79 en ont un) ; km Car-Pass 122 984"
   }
  ]
 }
