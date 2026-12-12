@@ -2156,6 +2156,106 @@
    "modele": "Volkswagen Golf",
    "visuel": "stories/2026-12-12/woto-golf-21h00.jpg",
    "note": "2e photo, --photo-h 812 ; programmé FB+IG avec sticker le 11/12 (passage 14h12, lancé à 16h24)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/fiat/500/b5dfb40a-84e0-4500-abea-2f86a26c05d8",
+   "slot": "2026-12-13T07:30",
+   "status": "reserve",
+   "prix": 9490,
+   "modele": "Fiat 500",
+   "visuel": "stories/2026-12-13/woto-fiat500-7h30.jpg"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "safety-motors",
+   "listing": "https://www.woto.be/listings/seat/mii/5ce8d85c-290c-4ea1-86ce-555b6053ccbe",
+   "slot": "2026-12-13T09:00",
+   "status": "reserve",
+   "prix": 4300,
+   "modele": "SEAT Mii",
+   "visuel": "stories/2026-12-13/woto-mii-9h00.jpg"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/nissan/micra/c8ba676c-4a5c-4c90-b56a-00666bcecebe",
+   "slot": "2026-12-13T10:30",
+   "status": "reserve",
+   "prix": 8790,
+   "modele": "Nissan Micra",
+   "visuel": "stories/2026-12-13/woto-micra-10h30.jpg"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/volkswagen/passat/29575a38-3f04-46e8-84d8-bc4784559d38",
+   "slot": "2026-12-13T12:00",
+   "status": "reserve",
+   "prix": 12290,
+   "modele": "Volkswagen Passat",
+   "visuel": "stories/2026-12-13/woto-passat-12h00.jpg"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "safety-motors",
+   "listing": "https://www.woto.be/utilitaires/mercedes-benz/citan/db9811a8-1ba9-4928-b404-8a5c280450b7",
+   "slot": "2026-12-13T13:30",
+   "status": "reserve",
+   "prix": 8590,
+   "modele": "Mercedes Citan",
+   "visuel": "stories/2026-12-13/woto-citan-13h30.jpg"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/audi/a6/67a05d5f-3073-4690-b103-48f97874b332",
+   "slot": "2026-12-13T15:00",
+   "status": "reserve",
+   "prix": 13990,
+   "modele": "Audi A6",
+   "visuel": "stories/2026-12-13/woto-a6-15h00.jpg"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/mercedes-benz/c-200/27275735-d6a3-4234-ad30-88972007f55c",
+   "slot": "2026-12-13T16:30",
+   "status": "reserve",
+   "prix": 11290,
+   "modele": "Mercedes C 200",
+   "visuel": "stories/2026-12-13/woto-c200-16h30.jpg"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/volkswagen/sharan/baf4be08-f7f2-46b2-9ea4-41c2964d4082",
+   "slot": "2026-12-13T18:00",
+   "status": "reserve",
+   "prix": 12790,
+   "modele": "Volkswagen Sharan",
+   "visuel": "stories/2026-12-13/woto-sharan-18h00.jpg"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/kia/sportage/dfa4639b-c555-41b8-a5ce-f64807f73b9d",
+   "slot": "2026-12-13T19:30",
+   "status": "reserve",
+   "prix": 11490,
+   "modele": "Kia Sportage",
+   "visuel": "stories/2026-12-13/woto-sportage-19h30.jpg"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/bmw/114/11c1dd54-f4af-428c-8acd-3d3c958993ae",
+   "slot": "2026-12-13T21:00",
+   "status": "reserve",
+   "prix": 10490,
+   "modele": "BMW 114 d",
+   "visuel": "stories/2026-12-13/woto-bmw114d-21h00.jpg"
   }
  ]
 }
