@@ -2302,6 +2302,105 @@
    "boucle": true,
    "note": "remplace la Renault Mégane Siyam (violation rotation) ; seule fiche Chaufours sans 2e prix « Pour Professionnels » (78/79 en ont un) ; km Car-Pass 122 984 ; photo 7, --photo-h 812 ; programmé FB+IG avec sticker le 12/12 ~16h02",
    "visuel": "stories/2026-12-12/woto-arosa-19h30.jpg"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "ppauto",
+   "listing": "https://www.woto.be/listings/renault/clio/43af3eb7-bc8a-40e8-8ddb-a3fac85c0eef",
+   "slot": "2026-12-12T21:00",
+   "status": "reserve",
+   "prix": 4890,
+   "modele": "Renault Clio",
+   "boucle": true,
+   "note": "rotation des garages (règle du 12/12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "dsh-cars",
+   "listing": "https://www.woto.be/listings/bmw/m2/ab5dee60-35fc-47a6-a4de-f44eb4b2e32d",
+   "slot": "2026-12-13T09:00",
+   "status": "reserve",
+   "prix": 57990,
+   "modele": "BMW M2",
+   "boucle": true,
+   "note": "rotation des garages (règle du 12/12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mc-cars",
+   "listing": "https://www.woto.be/listings/citroen/c3/60fff0f3-129b-4362-93ca-2243dd536d8a",
+   "slot": "2026-12-13T10:30",
+   "status": "reserve",
+   "prix": 3750,
+   "modele": "Citroën C3",
+   "boucle": true,
+   "note": "rotation des garages (règle du 12/12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "mons-automobiles",
+   "listing": "https://www.woto.be/listings/ford/fiesta/2d071684-2667-4df0-a2a1-783b90cfb6e4",
+   "slot": "2026-12-13T12:00",
+   "status": "reserve",
+   "prix": 21999,
+   "modele": "Ford Fiesta ST",
+   "boucle": false,
+   "note": "rotation des garages (règle du 12/12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "124ae3d7-dc48-4b11-ad60-4ff75f865af8",
+   "listing": "https://www.woto.be/listings/renault/clio/b99ccebc-1ea7-452b-96b2-51fc70ea5568",
+   "slot": "2026-12-13T13:30",
+   "status": "reserve",
+   "prix": 12490,
+   "modele": "Renault Clio",
+   "boucle": true,
+   "note": "rotation des garages (règle du 12/12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "officina-m-basta",
+   "listing": "https://www.woto.be/listings/ford/tourneo-connect/43caa40f-47b9-4893-81f9-0515437abf73",
+   "slot": "2026-12-13T15:00",
+   "status": "reserve",
+   "prix": 12950,
+   "modele": "Ford Tourneo Connect",
+   "boucle": true,
+   "note": "rotation des garages (règle du 12/12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "grs-auto-srl",
+   "listing": "https://www.woto.be/listings/mercedes-benz/c-200/1b2674ae-6889-47af-8ce5-fa317f7e60d2",
+   "slot": "2026-12-13T16:30",
+   "status": "reserve",
+   "prix": 16990,
+   "modele": "Mercedes C 200 d",
+   "boucle": true,
+   "note": "rotation des garages (règle du 12/12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "safety-motors",
+   "listing": "https://www.woto.be/listings/mercedes-benz/cla-180/4582e17a-e821-4237-bcf6-d5aaf78d9ad3",
+   "slot": "2026-12-13T18:00",
+   "status": "reserve",
+   "prix": 23750,
+   "modele": "Mercedes CLA 180 d",
+   "boucle": false,
+   "note": "rotation des garages (règle du 12/12)"
+  },
+  {
+   "channel": "meta_sticker",
+   "garage": "bcs-franzese",
+   "listing": "https://www.woto.be/listings/audi/a7/db555a4c-8616-4c57-943e-780e6489ebbd",
+   "slot": "2026-12-13T19:30",
+   "status": "reserve",
+   "prix": 52990,
+   "modele": "Audi A7",
+   "boucle": true,
+   "note": "rotation des garages (règle du 12/12)"
   }
  ]
 }
