@@ -5,15 +5,27 @@ Transition : le 24 novembre 2026, les stories déjà programmées à 16h00 et 20
 
 Les 10 stories du lendemain sont préparées et programmées chaque jour (deux passages, 8h12 et 14h12 : le second finit ce que le premier n'a pas eu le temps de faire), et affichées dans `README.md` : Vincent voit toujours aujourd'hui et demain, et peut intervenir. Un visuel retiré par Vincent n'est pas reprogrammé.
 
+## Rotation des garages : règle absolue (Vincent, 12 décembre 2026)
+Cette règle passe AVANT toutes les autres règles de choix (priorité aux voitures jamais montrées, nouveaux arrivages, boucle). Le 12 et le 13/12, 15 stories d'affilée sont parties chez Siyam Cars et Kia - La Louvière Motors n'était plus passé depuis le 4/12 : c'est exactement ce qui est interdit. Un garage favorisé, c'est tous les autres défavorisés.
+- Jamais deux fois de suite le même garage. Jamais deux fois le même garage le même jour.
+- On choisit d'abord le GARAGE, ensuite la voiture. Tour complet : tous les garages qui ont au moins une voiture au stock (scan) passent une fois, dans un ordre aléatoire, avant qu'un garage ne repasse. Le garage dont la dernière apparition est la plus ancienne passe en premier.
+- Un garage n'est jamais sauté parce que toutes ses voitures ont déjà été montrées : il prend une voiture en boucle (dernière apparition la plus ancienne, pas vue depuis 7 jours). Si toutes ses voitures sont passées il y a moins de 7 jours, il prend celle dont l'apparition est la plus ancienne, plutôt que de rendre la place à un autre garage.
+- Un garage avec beaucoup de stock (ex. Siyam Cars, 75 voitures) n'a pas plus de passages qu'un autre : un passage par tour, comme tout le monde.
+- Les nouveaux garages passent en tête du tour en cours, une seule fois, puis rentrent dans la rotation normale. Les nouveaux arrivages d'un garage sont prioritaires DANS ce garage, pas sur la rotation.
+- Seule exception : un garage sans logo utilisable ou sans aucune fiche valable est sauté, et le résumé le dit.
+- Kia - La Louvière Motors (kia-la-louvire-motors) doit repasser au plus vite : premier créneau libre de chaque projet.
+- Contrôle à chaque passage : relire la suite des garages programmés à venir. Tout créneau à venir qui viole cette règle (même garage que le créneau précédent ou suivant, ou deuxième fois dans la journée) est supprimé dans Meta et reprogrammé avec le bon garage. C'est, avec le doublon de voiture, la seule suppression autorisée. Ne jamais toucher un créneau déjà sorti.
+- Le résumé de fin liste la suite des garages de la journée pour vérification.
+
 ## Choix de la voiture
 - Avant chaque choix, scanner tout le stock avec `python3 scripts/scan.py` : il lit le sitemap des annonces et des garages, donc toutes les fiches, pas seulement la page d'accueil. Si le nombre de fiches lues diffère du sitemap, le signaler. Ne jamais choisir à partir de la page d'accueil.
 - Comparer les vendeurs du scan à `garages.json` : tout vendeur absent est un nouveau garage.
-- Un garage différent à chaque passage. Un garage ne repasse pas tant que tous les autres garages connus ne sont pas passés. Ordre aléatoire à chaque tour.
+- Garage : voir « Rotation des garages » ci-dessus (règle absolue).
 - Garage nouveau repéré sur le site : l'ajouter à `garages.json`, il passe en priorité.
 - Voiture au hasard dans le stock du garage. Une voiture déjà montrée ne repasse qu'en boucle (voir Boucle sans fin). Avant de programmer, vérifier l'URL de la fiche dans `state.json`, dans `state-posts.json` (publications fil, y compris les visuels prêts mais pas encore programmés) et dans le calendrier Meta. Une voiture déjà prise par le projet posts ne passe pas en story.
-- Priorité aux publications (règle de Vincent du 23 novembre 2026, après le doublon Renault Espace) : en cas de doublon avec `state-posts.json`, c'est la story qui change. À chaque passage, comparer les stories programmées à venir (`state.json`) avec `state-posts.json` : une story en doublon est supprimée dans Meta et son créneau reprogrammé avec une autre voiture. Seule suppression autorisée dans Meta.
+- Priorité aux publications (règle de Vincent du 23 novembre 2026, après le doublon Renault Espace) : en cas de doublon avec `state-posts.json`, c'est la story qui change. À chaque passage, comparer les stories programmées à venir (`state.json`) avec `state-posts.json` : une story en doublon est supprimée dans Meta et son créneau reprogrammé avec une autre voiture. Suppressions autorisées dans Meta : ce doublon et une violation de la rotation des garages.
 - Réservation : dès qu'une voiture est choisie, `git pull`, revérifier `state.json` et `state-posts.json`, ajouter l'entrée avec `"status": "reserve"` et pousser sur main AVANT de rendre le visuel. Si le push est refusé, `git pull --rebase` et revérifier.
-- Un garage qui n'a plus que des voitures déjà publiées est sauté, jusqu'à ce qu'il en ajoute une nouvelle. Si plus aucune voiture nouvelle n'est disponible, passer à la boucle (voir Boucle sans fin) : jamais de créneau vide.
+- Un garage qui n'a plus que des voitures déjà montrées n'est PAS sauté : il passe en boucle à son tour (voir Rotation des garages). Jamais de créneau vide.
 - Écarter une fiche si : voiture vendue ou fiche indisponible, prix ou kilométrage absent, écart de kilométrage sans explication, aucune photo correcte.
 - Kilométrage : si la description donne un chiffre certifié Car-Pass, afficher ce chiffre, même s'il diffère du champ arrondi de la fiche. Sinon, afficher le champ.
 

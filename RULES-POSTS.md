@@ -4,10 +4,22 @@ Séparé du projet 1 (stories : `RULES.md`, `state.json`, `README.md`). Ne jamai
 
 Créneaux, heure de Bruxelles : 7h30, 12h15, 17h00, 19h30 et 21h30, tous les jours (5 par jour, décision de Vincent du 23 novembre 2026). Une publication Facebook et une publication Instagram par créneau. Programmation 48 h à l'avance : chaque passage remplit tous les créneaux vides d'aujourd'hui (pas encore passés), de demain et du surlendemain. Planning dans `POSTS.md` (aujourd'hui, demain, après-demain), suivi dans `state-posts.json`.
 
+## Rotation des garages : règle absolue (Vincent, 12 décembre 2026)
+Cette règle passe AVANT toutes les autres règles de choix (priorité aux voitures jamais montrées, nouveaux arrivages, boucle). Le 12 et le 13/12, 15 stories d'affilée sont parties chez Siyam Cars et Kia - La Louvière Motors n'était plus passé depuis le 4/12 : c'est exactement ce qui est interdit. Un garage favorisé, c'est tous les autres défavorisés.
+- Jamais deux fois de suite le même garage. Jamais deux fois le même garage le même jour.
+- On choisit d'abord le GARAGE, ensuite la voiture. Tour complet : tous les garages qui ont au moins une voiture au stock (scan) passent une fois, dans un ordre aléatoire, avant qu'un garage ne repasse. Le garage dont la dernière apparition est la plus ancienne passe en premier.
+- Un garage n'est jamais sauté parce que toutes ses voitures ont déjà été montrées : il prend une voiture en boucle (dernière apparition la plus ancienne, pas vue depuis 7 jours). Si toutes ses voitures sont passées il y a moins de 7 jours, il prend celle dont l'apparition est la plus ancienne, plutôt que de rendre la place à un autre garage.
+- Un garage avec beaucoup de stock (ex. Siyam Cars, 75 voitures) n'a pas plus de passages qu'un autre : un passage par tour, comme tout le monde.
+- Les nouveaux garages passent en tête du tour en cours, une seule fois, puis rentrent dans la rotation normale. Les nouveaux arrivages d'un garage sont prioritaires DANS ce garage, pas sur la rotation.
+- Seule exception : un garage sans logo utilisable ou sans aucune fiche valable est sauté, et le résumé le dit.
+- Kia - La Louvière Motors (kia-la-louvire-motors) doit repasser au plus vite : premier créneau libre de chaque projet.
+- Contrôle à chaque passage : relire la suite des garages programmés à venir. Tout créneau à venir qui viole cette règle (même garage que le créneau précédent ou suivant, ou deuxième fois dans la journée) est supprimé dans Meta et reprogrammé avec le bon garage. C'est, avec le doublon de voiture, la seule suppression autorisée. Ne jamais toucher un créneau déjà sorti.
+- Le résumé de fin liste la suite des garages de la journée pour vérification.
+
 ## Choix de la voiture
 - Scan complet : `python3 scripts/scan.py --out inventory.json`. Ne jamais choisir depuis la page d'accueil.
 - Garages : `garages.json` est partagé avec le projet 1 (lecture). Tout vendeur du scan absent de `garages.json` est un nouveau garage : l'ajouter avec son logo recadré sur le nom dans `assets/logos/`, il passe en priorité.
-- Un garage différent à chaque créneau. Un garage ne repasse pas tant que tous les autres garages ayant des voitures disponibles ne sont pas passés (sur `state-posts.json`). Ordre aléatoire à chaque tour.
+- Garage : voir « Rotation des garages » ci-dessus (règle absolue).
 - Une voiture présente dans `state-posts.json` OU dans `state.json` (stories) ne passe pas, sauf en boucle (voir Boucle sans fin).
 - Réservation (règle de Vincent du 23 novembre 2026, après le doublon Renault Espace) : dès qu'une voiture est choisie, `git pull`, revérifier `state.json` et `state-posts.json`, puis ajouter l'entrée avec `"status": "reserve"` et pousser sur main AVANT de rendre les visuels. Si le push est refusé, `git pull --rebase` et revérifier. Les publications ont la priorité sur les stories : en cas de doublon, c'est la story qui change (la tâche stories s'en charge).
 - Écarter : vendue ou indisponible, prix ou kilométrage absent, écart de kilométrage fiche/description sans explication, aucune photo correcte. Car-Pass dans la description : afficher ce chiffre.
@@ -18,7 +30,7 @@ Créneaux, heure de Bruxelles : 7h30, 12h15, 17h00, 19h30 et 21h30, tous les jou
 
 ## Boucle sans fin (règle de Vincent du 23 novembre 2026)
 - La diffusion ne s'arrête jamais. Priorité 1 : les voitures jamais montrées (ni dans `state.json`, ni dans `state-posts.json`), et parmi elles les nouveaux arrivages repérés au scan, en premier.
-- Pas de doublon tant qu'il reste au stock une voiture jamais montrée, tous garages confondus (rappel de Vincent du 3 décembre 2026, après la BMW M2 DSH reprogrammée) : un garage qui n'a plus de voiture jamais montrée est sauté dans le tour, on ne le fait pas passer en boucle.
+- Voiture jamais montrée en priorité, mais DANS le garage dont c'est le tour : la rotation des garages passe avant (règle du 12/12/2026, qui remplace celle du 3/12 qui sautait les garages sans voiture neuve).
 - Quand il n'y a plus aucune voiture jamais montrée dans tout le stock, on recommence la boucle : une voiture déjà montrée redevient possible, en prenant celle dont la dernière apparition (story ou publication) est la plus ancienne. Elle doit toujours être au stock, au même prix ou au nouveau prix affiché sur la fiche.
 - Même en boucle, une voiture ne repasse pas si elle est apparue (story ou publication) dans les 7 derniers jours, et jamais deux fois le même jour.
 - Les nouveaux arrivages restent toujours prioritaires, même au milieu d'une boucle.
