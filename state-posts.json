@@ -1465,38 +1465,89 @@
       "garage": "garage-des-chaufours",
       "listing": "https://www.woto.be/listings/peugeot/308/298886eb-4321-40e6-9bd0-cb5ee7d6acd9",
       "modele": "Peugeot 308 PHEV 1.6 Allure",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "prix": 22999,
+      "tag": "ok",
+      "tag_page": "Garage des Chaufours SRL (18 K followers, vérifié dans l'aperçu)",
+      "tag_ig": "aucun (compte Instagram non confirmé)",
+      "note": "photo 2 (profil) ; prix fiche Woto 22 999 € (la description indique 23 999 € particulier, 22 999 € professionnels)",
+      "visuels": [
+        "posts/2026-12-14/woto-peugeot-308-phev-7h30-fb.jpg",
+        "posts/2026-12-14/woto-peugeot-308-phev-7h30-ig.jpg"
+      ],
+      "format": "v2",
+      "programme": "12/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
     },
     {
       "slot": "2026-12-14T12:15",
       "garage": "luxury-cars-center-by-alfonso",
       "listing": "https://www.woto.be/listings/alfa-romeo/147/152f83e6-5af2-4df9-b0f5-5ba0948c11e2",
       "modele": "Alfa Romeo 147 GTA",
-      "status": "reserve",
-      "note": "SEAT Mii Safety Motors écartée au rendu (photos serrées, voiture coupée)"
+      "status": "programme_fb_ig",
+      "note": "SEAT Mii Safety Motors écartée au rendu (photos serrées, voiture coupée)",
+      "prix": 17499,
+      "tag": "ok",
+      "tag_page": "Luxury Cars Center SRL (876 followers)",
+      "tag_ig": "aucun (compte Instagram non confirmé)",
+      "visuels": [
+        "posts/2026-12-14/woto-alfa-147-gta-12h15-fb.jpg",
+        "posts/2026-12-14/woto-alfa-147-gta-12h15-ig.jpg"
+      ],
+      "format": "v2",
+      "programme": "12/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
     },
     {
       "slot": "2026-12-14T17:00",
       "garage": "492cd13f-2cff-4136-bf51-33af2631c1dd",
       "listing": "https://www.woto.be/listings/suzuki/sx4-s-cross/c1738e6c-aab6-41e0-a10f-598862b0a417",
       "modele": "Suzuki SX4 S-Cross 1.6",
-      "status": "reserve",
-      "note": "Volvo S90 SabanAuto écartée au rendu (photos serrées, voiture coupée) ; Wattiez sauté (MiTo : photos serrées)"
+      "status": "programme_fb_ig",
+      "note": "Volvo S90 SabanAuto écartée au rendu (photos serrées, voiture coupée) ; Wattiez sauté (MiTo : photos serrées)",
+      "prix": 5900,
+      "tag": "aucun",
+      "tag_page": "page Facebook Cars To Sale introuvable (suggestions sans rapport)",
+      "tag_ig": "aucun",
+      "visuels": [
+        "posts/2026-12-14/woto-suzuki-sx4-s-cross-17h-fb.jpg",
+        "posts/2026-12-14/woto-suzuki-sx4-s-cross-17h-ig.jpg"
+      ],
+      "format": "v2",
+      "programme": "12/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
     },
     {
       "slot": "2026-12-14T19:30",
       "garage": "salaz-motors",
       "listing": "https://www.woto.be/listings/mercedes-benz/a-200/98829170-625c-47a9-ad12-0bbdf8ca1386",
       "modele": "Mercedes-Benz A 200 Business Solution AMG",
-      "status": "reserve",
-      "note": "CLA 200 d Salaz écartée (vente marchand/export, sans CT ni garantie)"
+      "status": "programme_fb_ig",
+      "note": "CLA 200 d Salaz écartée (vente marchand/export, sans CT ni garantie)",
+      "prix": 19990,
+      "tag": "ok",
+      "tag_page": "Salaz Motors (13 K followers)",
+      "tag_ig": "aucun (compte Instagram non confirmé)",
+      "visuels": [
+        "posts/2026-12-14/woto-mercedes-a200-19h30-fb.jpg",
+        "posts/2026-12-14/woto-mercedes-a200-19h30-ig.jpg"
+      ],
+      "format": "v2",
+      "programme": "12/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
     },
     {
       "slot": "2026-12-14T21:30",
       "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
       "listing": "https://www.woto.be/listings/citroen/c3/e3205655-3114-43ad-b489-b7e0e33c3644",
       "modele": "Citroën C3 1.6 BlueHDi",
-      "status": "reserve"
+      "status": "programme_fb_ig",
+      "prix": 8990,
+      "tag": "ok",
+      "tag_page": "Siyam-Cars (7 K followers)",
+      "tag_ig": "aucun (compte Instagram non confirmé)",
+      "visuels": [
+        "posts/2026-12-14/woto-citroen-c3-21h30-fb.jpg",
+        "posts/2026-12-14/woto-citroen-c3-21h30-ig.jpg"
+      ],
+      "format": "v2",
+      "programme": "12/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
     }
   ]
 }
