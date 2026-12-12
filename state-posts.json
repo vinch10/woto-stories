@@ -1469,17 +1469,19 @@
     },
     {
       "slot": "2026-12-14T12:15",
-      "garage": "safety-motors",
-      "listing": "https://www.woto.be/listings/seat/mii/5ce8d85c-290c-4ea1-86ce-555b6053ccbe",
-      "modele": "SEAT Mii 1.0 Ecomotive",
-      "status": "reserve"
+      "garage": "luxury-cars-center-by-alfonso",
+      "listing": "https://www.woto.be/listings/alfa-romeo/147/152f83e6-5af2-4df9-b0f5-5ba0948c11e2",
+      "modele": "Alfa Romeo 147 GTA",
+      "status": "reserve",
+      "note": "SEAT Mii Safety Motors écartée au rendu (photos serrées, voiture coupée)"
     },
     {
       "slot": "2026-12-14T17:00",
-      "garage": "sabanauto-quaregnon",
-      "listing": "https://www.woto.be/listings/volvo/s90/9cf556e0-9463-4497-b422-29f7094b67b2",
-      "modele": "Volvo S90 D3",
-      "status": "reserve"
+      "garage": "492cd13f-2cff-4136-bf51-33af2631c1dd",
+      "listing": "https://www.woto.be/listings/suzuki/sx4-s-cross/c1738e6c-aab6-41e0-a10f-598862b0a417",
+      "modele": "Suzuki SX4 S-Cross 1.6",
+      "status": "reserve",
+      "note": "Volvo S90 SabanAuto écartée au rendu (photos serrées, voiture coupée) ; Wattiez sauté (MiTo : photos serrées)"
     },
     {
       "slot": "2026-12-14T19:30",
