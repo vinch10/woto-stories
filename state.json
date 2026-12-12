@@ -2129,22 +2129,22 @@
    "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
    "listing": "https://www.woto.be/listings/peugeot/5008/ea28ae29-acbb-4ffb-9b6e-93d8d256b5fa",
    "slot": "2026-12-12T18:00",
-   "status": "programme_fb_ig",
+   "status": "supprime_rotation",
    "prix": 14990,
    "modele": "Peugeot 5008",
    "visuel": "stories/2026-12-12/woto-p5008-18h00.jpg",
-   "note": "2e photo, --photo-h 812 ; programmé FB+IG avec sticker le 11/12 (passage 14h12, lancé à 16h24)"
+   "note": "2e photo, --photo-h 812 ; programmé FB+IG avec sticker le 11/12 (passage 14h12, lancé à 16h24) ; supprimée FB+IG le 12/12 ~16h05 (rotation), remplacée par Citroën Berlingo Cardoen"
   },
   {
    "channel": "meta_sticker",
    "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
    "listing": "https://www.woto.be/listings/renault/megane/ca8647de-2d94-4a44-8ac2-b29e6bfda6d1",
    "slot": "2026-12-12T19:30",
-   "status": "programme_fb_ig",
+   "status": "supprime_rotation",
    "prix": 10990,
    "modele": "Renault Mégane",
    "visuel": "stories/2026-12-12/woto-megane-19h30.jpg",
-   "note": "2e photo, --photo-h 812 ; programmé FB+IG avec sticker le 11/12 (passage 14h12, lancé à 16h24)"
+   "note": "2e photo, --photo-h 812 ; programmé FB+IG avec sticker le 11/12 (passage 14h12, lancé à 16h24) ; supprimée FB+IG le 12/12 ~16h08 (rotation), remplacée par SEAT Arosa Chaufours"
   },
   {
    "channel": "meta_sticker",
@@ -2284,22 +2284,24 @@
    "garage": "cardoen-mons",
    "listing": "https://www.woto.be/listings/citroen/berlingo/ec16c17f-ee65-4a1a-b9c9-577eead49621",
    "slot": "2026-12-12T18:00",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 16999,
    "modele": "Citroën Berlingo",
    "boucle": true,
-   "note": "remplace la Peugeot 5008 Siyam (violation rotation)"
+   "note": "remplace la Peugeot 5008 Siyam (violation rotation) ; photo 5, --photo-h 810 --focus 0.4 ; programmé FB+IG avec sticker le 12/12 ~15h58",
+   "visuel": "stories/2026-12-12/woto-berlingo-18h00.jpg"
   },
   {
    "channel": "meta_sticker",
    "garage": "garage-des-chaufours",
    "listing": "https://www.woto.be/listings/seat/arosa/2ef9cd6e-7a08-4ada-a05b-8b6651665f64",
    "slot": "2026-12-12T19:30",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 3999,
    "modele": "SEAT Arosa",
    "boucle": true,
-   "note": "remplace la Renault Mégane Siyam (violation rotation) ; seule fiche Chaufours sans 2e prix « Pour Professionnels » (78/79 en ont un) ; km Car-Pass 122 984"
+   "note": "remplace la Renault Mégane Siyam (violation rotation) ; seule fiche Chaufours sans 2e prix « Pour Professionnels » (78/79 en ont un) ; km Car-Pass 122 984 ; photo 7, --photo-h 812 ; programmé FB+IG avec sticker le 12/12 ~16h02",
+   "visuel": "stories/2026-12-12/woto-arosa-19h30.jpg"
   }
  ]
 }
