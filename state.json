@@ -2428,110 +2428,120 @@
    "garage": "kia-la-louvire-motors",
    "listing": "https://www.woto.be/listings/kia/xceed/87c1e79b-9993-4bd6-b94d-7118fdf90bb4",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 26890,
    "modele": "Kia XCeed",
    "boucle": true,
-   "visuel": "stories/2026-12-14/woto-xceed-7h30.jpg"
+   "visuel": "stories/2026-12-14/woto-xceed-7h30.jpg",
+   "note": "rotation des garages ; programmé FB+IG avec sticker « Voir l'annonce → » le 13/12 (passage 8h12), vérifié dans l'agenda"
   },
   {
    "slot": "2026-12-14T09:00",
    "garage": "492cd13f-2cff-4136-bf51-33af2631c1dd",
    "listing": "https://www.woto.be/listings/renault/megane/0793a897-8281-4130-ae7c-13204d4591bd",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 5200,
    "modele": "Renault Mégane",
    "boucle": false,
-   "visuel": "stories/2026-12-14/woto-megane-9h00.jpg"
+   "visuel": "stories/2026-12-14/woto-megane-9h00.jpg",
+   "note": "rotation des garages ; programmé FB+IG avec sticker « Voir l'annonce → » le 13/12 (passage 8h12), vérifié dans l'agenda"
   },
   {
    "slot": "2026-12-14T10:30",
    "garage": "wattiez-motors-srl",
    "listing": "https://www.woto.be/listings/fiat/punto-evo/dc69bf2f-09ed-4230-a1d0-4fdaf337c64b",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 4299,
    "modele": "Fiat Punto Evo",
    "boucle": false,
-   "visuel": "stories/2026-12-14/woto-punto-10h30.jpg"
+   "visuel": "stories/2026-12-14/woto-punto-10h30.jpg",
+   "note": "rotation des garages ; programmé FB+IG avec sticker « Voir l'annonce → » le 13/12 (passage 8h12), vérifié dans l'agenda"
   },
   {
    "slot": "2026-12-14T12:00",
    "garage": "luxury-cars-center-by-alfonso",
    "listing": "https://www.woto.be/listings/fiat/500/467dabdb-a7c7-4412-9c93-8f7ee92a233f",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 9999,
    "modele": "Fiat 500 R",
    "boucle": true,
-   "visuel": "stories/2026-12-14/woto-fiat500r-12h00.jpg"
+   "visuel": "stories/2026-12-14/woto-fiat500r-12h00.jpg",
+   "note": "rotation des garages ; programmé FB+IG avec sticker « Voir l'annonce → » le 13/12 (passage 8h12), vérifié dans l'agenda"
   },
   {
    "slot": "2026-12-14T13:30",
    "garage": "cardoen-mons",
    "listing": "https://www.woto.be/listings/kia/sportage/f954aa9c-234e-4ca1-96a2-c5c9039f8ac5",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 12999,
    "modele": "Kia Sportage",
    "boucle": true,
-   "visuel": "stories/2026-12-14/woto-sportage-13h30.jpg"
+   "visuel": "stories/2026-12-14/woto-sportage-13h30.jpg",
+   "note": "rotation des garages ; programmé FB+IG avec sticker « Voir l'annonce → » le 13/12 (passage 8h12), vérifié dans l'agenda"
   },
   {
    "slot": "2026-12-14T15:00",
    "garage": "garage-des-chaufours",
    "listing": "https://www.woto.be/listings/seat/arosa/2ef9cd6e-7a08-4ada-a05b-8b6651665f64",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 3999,
    "modele": "SEAT Arosa",
    "boucle": true,
-   "visuel": "stories/2026-12-14/woto-arosa-15h00.jpg"
+   "visuel": "stories/2026-12-14/woto-arosa-15h00.jpg",
+   "note": "rotation des garages ; programmé FB+IG avec sticker « Voir l'annonce → » le 13/12 (passage 8h12), vérifié dans l'agenda"
   },
   {
    "slot": "2026-12-14T16:30",
    "garage": "ppauto",
    "listing": "https://www.woto.be/listings/renault/espace/9dfe015d-25c0-4077-b7c8-ff6c181996ce",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 8490,
    "modele": "Renault Espace",
    "boucle": true,
-   "visuel": "stories/2026-12-14/woto-espace-16h30.jpg"
+   "visuel": "stories/2026-12-14/woto-espace-16h30.jpg",
+   "note": "rotation des garages ; programmé FB+IG avec sticker « Voir l'annonce → » le 13/12 (passage 8h12), vérifié dans l'agenda"
   },
   {
    "slot": "2026-12-14T18:00",
    "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
    "listing": "https://www.woto.be/listings/bmw/318/0ba1eefa-bc42-4495-8485-e39da29d0774",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 8990,
    "modele": "BMW 318 Gran Turismo",
    "boucle": false,
-   "visuel": "stories/2026-12-14/woto-318gt-18h00.jpg"
+   "visuel": "stories/2026-12-14/woto-318gt-18h00.jpg",
+   "note": "rotation des garages ; programmé FB+IG avec sticker « Voir l'annonce → » le 13/12 (passage 8h12), vérifié dans l'agenda"
   },
   {
    "slot": "2026-12-14T19:30",
    "garage": "dsh-cars",
    "listing": "https://www.woto.be/listings/bmw/x4/95bc1789-827a-4f70-a9e7-961b46b84910",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 32490,
    "modele": "BMW X4",
    "boucle": true,
-   "visuel": "stories/2026-12-14/woto-x4-19h30.jpg"
+   "visuel": "stories/2026-12-14/woto-x4-19h30.jpg",
+   "note": "rotation des garages ; programmé FB+IG avec sticker « Voir l'annonce → » le 13/12 (passage 8h12), vérifié dans l'agenda"
   },
   {
    "slot": "2026-12-14T21:00",
    "garage": "mc-cars",
    "listing": "https://www.woto.be/listings/suzuki/alto/b6399188-10ff-4ebb-b591-f932b146b36e",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 2850,
    "modele": "Suzuki Alto",
    "boucle": true,
-   "visuel": "stories/2026-12-14/woto-alto-21h00.jpg"
+   "visuel": "stories/2026-12-14/woto-alto-21h00.jpg",
+   "note": "rotation des garages ; programmé FB+IG avec sticker « Voir l'annonce → » le 13/12 (passage 8h12), vérifié dans l'agenda"
   }
  ]
 }
