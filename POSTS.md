@@ -3,18 +3,9 @@
 Séparé du projet 1 (stories, voir README.md). Heures de Bruxelles : 7h30, 12h15, 17h00, 19h30 et 21h30, programmées 48 h à l'avance. Règles : [RULES-POSTS.md](RULES-POSTS.md).
 Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h35 (avec @followers sur Facebook), 12h35, 17h35, 19h35 et 21h35.
 
-## Samedi 12 décembre
-
-7h30 et 12h15 sortis. Restent 17h, 19h30 et 21h30 (programmés FB + IG, nouveau format, revérifiés dans Meta le 12/12 à 15h50 : 26 publications, aucune violation de rotation). ⚠️ SEAT Ibiza SC de 19h30 toujours à 2 990 € sur Woto au lieu des 3 890 € publiés (publication laissée telle quelle, à arbitrer par Vincent). Kia - La Louvière Motors : aucun créneau libre jusqu'au 14/12, il passe au premier créneau du 15/12.
-
-| 7h30 | 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|---|
-| <img src="posts/2026-12-12/woto-ford-focus-7h30-fb.jpg" width="160"> | <img src="posts/2026-12-12/woto-audi-q2-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-12/woto-lancia-fulvia-17h-fb.jpg" width="160"> | <img src="posts/2026-12-12/woto-seat-ibiza-sc-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-12/woto-vw-golf-21h30-fb.jpg" width="160"> |
-| Ford Focus 1.0, CARS TO SALE (5 500 €, sans tag, sorti) | Audi Q2 35 TFSI S tronic, Garage des Chaufours (18 999 €, tag FB) | Lancia Fulvia 3 1.3 S, Luxury Cars Center By Alfonso (18 999 €, tag FB) | SEAT Ibiza SC 1.6 TDI 30 Years, Salaz Motors (3 890 €, désormais 2 990 €, tag FB) | Volkswagen Golf 1.6 TDI, Siyam Cars (13 490 €, tag FB) |
-
 ## Dimanche 13 décembre
 
-Programmés FB + IG au nouveau format (passage du 11/12 15h47), revérifiés dans l'onglet Programmé le 12/12 à 15h50.
+7h30 sorti. Restent 12h15, 17h, 19h30 et 21h30 (programmés FB + IG, nouveau format, revérifiés dans l'onglet Programmé le 13/12 à 9h50 ; voitures toujours au stock au même prix au scan du 13/12).
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
@@ -23,9 +14,18 @@ Programmés FB + IG au nouveau format (passage du 11/12 15h47), revérifiés dan
 
 ## Lundi 14 décembre
 
-Programmés FB + IG au nouveau format (passage du 12/12 9h47), revérifiés dans l'onglet Programmé le 12/12 à 15h50.
+Programmés FB + IG au nouveau format (passage du 12/12 9h47), revérifiés dans l'onglet Programmé le 13/12 à 9h50 ; voitures toujours au stock au même prix.
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
 | <img src="posts/2026-12-14/woto-peugeot-308-phev-7h30-fb.jpg" width="160"> | <img src="posts/2026-12-14/woto-alfa-147-gta-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-14/woto-suzuki-sx4-s-cross-17h-fb.jpg" width="160"> | <img src="posts/2026-12-14/woto-mercedes-a200-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-14/woto-citroen-c3-21h30-fb.jpg" width="160"> |
 | Peugeot 308 PHEV 1.6 Allure, Garage des Chaufours (22 999 €, tag FB) | Alfa Romeo 147 GTA, Luxury Cars Center By Alfonso (17 499 €, tag FB) | Suzuki SX4 S-Cross 1.6, CARS TO SALE (5 900 €, sans tag) | Mercedes-Benz A 200 AMG, Salaz Motors (19 990 €, tag FB) | Citroën C3 1.6 BlueHDi, Siyam Cars (8 990 €, tag FB) |
+
+## Mardi 15 décembre
+
+Programmés FB + IG au nouveau format (passage du 13/12 9h47), vérifiés dans l'onglet Programmé. Rotation : Kia - La Louvière Motors (enfin de retour), DBDS Automotive, SabanAuto Quaregnon, Cardoen Mons, BCS Franzese.
+
+| 7h30 | 12h15 | 17h | 19h30 | 21h30 |
+|---|---|---|---|---|
+| <img src="posts/2026-12-15/woto-kia-sportage-7h30-fb.jpg" width="160"> | <img src="posts/2026-12-15/woto-renault-clio-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-15/woto-volvo-s90-17h-fb.jpg" width="160"> | <img src="posts/2026-12-15/woto-dacia-sandero-stepway-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-15/woto-audi-rs4-21h30-fb.jpg" width="160"> |
+| Kia Sportage 1.6 T-GDi MHEV Pace DCT, Kia - La Louvière Motors (28 890 €, tag FB, boucle) | Renault Clio V 1.0 TCe 90 Zen, DBDS Automotive (12 490 €, sans tag, boucle) | Volvo S90 2.0 D3, SabanAuto Quaregnon (17 990 €, sans tag, jamais montrée) | Dacia Sandero Stepway 1.5 Blue dCi, Cardoen Mons (9 499 €, tag FB, boucle) | Audi RS4 2.9 V6 quattro, BCS Franzese (57 990 €, tag FB, boucle) |
