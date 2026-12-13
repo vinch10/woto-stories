@@ -1563,45 +1563,65 @@
    "garage": "kia-la-louvire-motors",
    "listing": "https://www.woto.be/listings/kia/sportage/5fe8adce-b136-4bf6-a4ef-95f3cf9bd392",
    "modele": "Kia Sportage 1.6 T-GDi MHEV Pace DCT",
-   "status": "reserve",
+   "status": "visuels_prets_non_programme",
    "prix": 28890,
-   "boucle": true
+   "boucle": true,
+   "visuels": [
+    "posts/2026-12-15/woto-kia-sportage-7h30-fb.jpg",
+    "posts/2026-12-15/woto-kia-sportage-7h30-ig.jpg"
+   ]
   },
   {
    "slot": "2026-12-15T12:15",
    "garage": "124ae3d7-dc48-4b11-ad60-4ff75f865af8",
    "listing": "https://www.woto.be/listings/renault/clio/b99ccebc-1ea7-452b-96b2-51fc70ea5568",
    "modele": "Renault Clio V 1.0 TCe 90 Zen",
-   "status": "reserve",
+   "status": "visuels_prets_non_programme",
    "prix": 12490,
-   "boucle": true
+   "boucle": true,
+   "visuels": [
+    "posts/2026-12-15/woto-renault-clio-12h15-fb.jpg",
+    "posts/2026-12-15/woto-renault-clio-12h15-ig.jpg"
+   ]
   },
   {
    "slot": "2026-12-15T17:00",
    "garage": "sabanauto-quaregnon",
-   "listing": "https://www.woto.be/listings/bmw/x3/b491e892-f686-4db9-9f85-632158038562",
-   "modele": "BMW X3 xDrive20d Pack M",
-   "status": "reserve",
-   "prix": 31990,
-   "note": "Taigo écarté (11 000 km sur la fiche, 10 000 dans la description)"
+   "listing": "https://www.woto.be/listings/volvo/s90/9cf556e0-9463-4497-b422-29f7094b67b2",
+   "modele": "Volvo S90 2.0 D3",
+   "status": "visuels_prets_non_programme",
+   "prix": 17990,
+   "note": "Taigo écarté (écart km fiche/description), X3 écarté (aucune photo avec la voiture entière)",
+   "visuels": [
+    "posts/2026-12-15/woto-volvo-s90-17h-fb.jpg",
+    "posts/2026-12-15/woto-volvo-s90-17h-ig.jpg"
+   ]
   },
   {
    "slot": "2026-12-15T19:30",
    "garage": "cardoen-mons",
    "listing": "https://www.woto.be/listings/dacia/sandero/a02be491-6f79-4e5b-8ded-3d9b73e59cc6",
    "modele": "Dacia Sandero Stepway 1.5 Blue dCi",
-   "status": "reserve",
+   "status": "visuels_prets_non_programme",
    "prix": 9499,
-   "boucle": true
+   "boucle": true,
+   "visuels": [
+    "posts/2026-12-15/woto-dacia-sandero-stepway-19h30-fb.jpg",
+    "posts/2026-12-15/woto-dacia-sandero-stepway-19h30-ig.jpg"
+   ]
   },
   {
    "slot": "2026-12-15T21:30",
    "garage": "bcs-franzese",
    "listing": "https://www.woto.be/listings/audi/rs4/e873c4ef-133b-438d-a458-25e6fc72002e",
    "modele": "Audi RS4 2.9 V6 quattro",
-   "status": "reserve",
+   "status": "visuels_prets_non_programme",
    "prix": 57990,
-   "boucle": true
+   "boucle": true,
+   "visuels": [
+    "posts/2026-12-15/woto-audi-rs4-21h30-fb.jpg",
+    "posts/2026-12-15/woto-audi-rs4-21h30-ig.jpg"
+   ]
   }
  ]
 }
