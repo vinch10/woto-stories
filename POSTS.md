@@ -5,7 +5,7 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Dimanche 13 décembre
 
-7h30 sorti. Restent 12h15, 17h, 19h30 et 21h30 (programmés FB + IG, nouveau format, revérifiés dans l'onglet Programmé le 13/12 à 9h50 ; voitures toujours au stock au même prix au scan du 13/12).
+7h30 et 12h15 sortis. Restent 17h, 19h30 et 21h30 (programmés FB + IG, nouveau format, revérifiés dans l'onglet Programmé le 13/12 à 15h55 ; voitures toujours au stock au même prix au scan du 13/12 15h50).
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Lundi 14 décembre
 
-Programmés FB + IG au nouveau format (passage du 12/12 9h47), revérifiés dans l'onglet Programmé le 13/12 à 9h50 ; voitures toujours au stock au même prix.
+Programmés FB + IG au nouveau format (passage du 12/12 9h47), revérifiés dans l'onglet Programmé le 13/12 à 15h55 ; voitures toujours au stock au même prix.
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Programmés FB + IG au nouveau format (passage du 12/12 9h47), revérifiés dans
 
 ## Mardi 15 décembre
 
-Programmés FB + IG au nouveau format (passage du 13/12 9h47), vérifiés dans l'onglet Programmé. Rotation : Kia - La Louvière Motors (enfin de retour), DBDS Automotive, SabanAuto Quaregnon, Cardoen Mons, BCS Franzese.
+Programmés FB + IG au nouveau format (passage du 13/12 9h47), revérifiés dans l'onglet Programmé le 13/12 à 15h55 ; voitures toujours au stock au même prix. Rotation : Kia - La Louvière Motors (enfin de retour), DBDS Automotive, SabanAuto Quaregnon, Cardoen Mons, BCS Franzese.
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
