@@ -56,7 +56,8 @@
     "name": "Grs Auto",
     "page": "https://app.woto.be/professional/grs-auto-srl",
     "logo": "assets/logos/grs-auto.png",
-    "logo_box": "630x225"
+    "logo_box": "630x225",
+    "fb_tag_note": "page Facebook introuvable au 14/12 (recherche « GRS Auto Hensies ») : pas de tag"
   },
   "bcs-franzese": {
     "name": "BCS Franzese",
@@ -69,7 +70,9 @@
     "name": "Auto Vedette & Fils",
     "page": "https://app.woto.be/professional/auto-vedette-fils-srl",
     "logo": "assets/logos/auto-vedette.png",
-    "logo_box": "473x46"
+    "logo_box": "473x46",
+    "fb_page": "https://www.facebook.com/profile.php?id=100054261680172 (Auto vedette & fils, Quaregnon, autovedette.be, 505 followers)",
+    "fb_like": true
   },
   "garage-priv-wavre": {
     "name": "Garage Privé Wavre",
@@ -109,7 +112,8 @@
     "name": "MC Cars",
     "page": "https://app.woto.be/professional/mc-cars",
     "logo": "assets/logos/mc-cars.png",
-    "logo_box": "480x86"
+    "logo_box": "480x86",
+    "fb_tag_note": "page Facebook introuvable au 14/12 : pas de tag"
   },
   "ryan-khemir": {
     "name": "Mercedes-Center Wasmuel",
@@ -133,7 +137,8 @@
     "page": "https://www.woto.be/professional/officina-m-basta",
     "logo": "assets/logos/officina-m-basta.png",
     "logo_box": "230x230",
-    "note": "nouveau garage repéré au scan du 01/12/2026 8h (1 voiture), prioritaire"
+    "note": "nouveau garage repéré au scan du 01/12/2026 8h (1 voiture), prioritaire",
+    "fb_tag_note": "page Facebook introuvable au 14/12 : pas de tag"
   },
   "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5": {
     "name": "Siyam Cars",

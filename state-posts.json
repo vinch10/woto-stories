@@ -1661,45 +1661,65 @@
    "garage": "auto-vedette-fils-srl",
    "listing": "https://www.woto.be/listings/fiat/500l/1a3dff6e-cb1c-47f9-8ef6-87261d97fe32",
    "modele": "Fiat 500L 1.3 Multijet Sport",
-   "status": "reserve",
-   "note": "rotation des garages, passage du 14/12 9h47",
-   "boucle": true
+   "status": "programme_fb_ig",
+   "note": "rotation des garages, passage du 14/12 9h47 ; programmé FB+IG le 14/12 (passage 9h47)",
+   "boucle": true,
+   "tag": "ok",
+   "prix": 9990,
+   "format": "v2",
+   "visuel": "posts/2026-12-16/woto-fiat-500l-7h30-fb.jpg"
   },
   {
    "slot": "2026-12-16T12:15",
    "garage": "grs-auto-srl",
    "listing": "https://www.woto.be/listings/peugeot/5008/612734b7-b428-4d51-915d-853fadef1f69",
    "modele": "Peugeot 5008",
-   "status": "reserve",
-   "note": "rotation des garages, passage du 14/12 9h47",
-   "boucle": true
+   "status": "programme_fb_ig",
+   "note": "rotation des garages, passage du 14/12 9h47 ; programmé FB+IG le 14/12 (passage 9h47)",
+   "boucle": true,
+   "tag": "aucun",
+   "prix": 11890,
+   "format": "v2",
+   "visuel": "posts/2026-12-16/woto-peugeot-5008-12h15-fb.jpg"
   },
   {
    "slot": "2026-12-16T17:00",
    "garage": "officina-m-basta",
    "listing": "https://www.woto.be/listings/ford/tourneo-connect/43caa40f-47b9-4893-81f9-0515437abf73",
    "modele": "Ford Tourneo Connect",
-   "status": "reserve",
-   "note": "rotation des garages, passage du 14/12 9h47",
-   "boucle": true
+   "status": "programme_fb_ig",
+   "note": "rotation des garages, passage du 14/12 9h47 ; programmé FB+IG le 14/12 (passage 9h47)",
+   "boucle": true,
+   "tag": "aucun",
+   "prix": 12950,
+   "format": "v2",
+   "visuel": "posts/2026-12-16/woto-ford-tourneo-connect-17h-fb.jpg"
   },
   {
    "slot": "2026-12-16T19:30",
    "garage": "mc-cars",
    "listing": "https://www.woto.be/listings/citroen/c3/60fff0f3-129b-4362-93ca-2243dd536d8a",
    "modele": "Citroën C3 1.2",
-   "status": "reserve",
-   "note": "rotation des garages ; Suzuki Wagon R (jamais montrée) écartée : aucune photo avec la voiture entière ; C3 = dernière apparition la plus ancienne de MC Cars (story 13/12)",
-   "boucle": true
+   "status": "programme_fb_ig",
+   "note": "rotation des garages ; Suzuki Wagon R (jamais montrée) écartée : aucune photo avec la voiture entière ; C3 = dernière apparition la plus ancienne de MC Cars (story 13/12) ; programmé FB+IG le 14/12 (passage 9h47)",
+   "boucle": true,
+   "tag": "aucun",
+   "prix": 3750,
+   "format": "v2",
+   "visuel": "posts/2026-12-16/woto-citroen-c3-19h30-fb.jpg"
   },
   {
    "slot": "2026-12-16T21:30",
    "garage": "dsh-cars",
    "listing": "https://www.woto.be/listings/ford/focus/c2d23834-7506-4d2a-87c9-b3a850c80ad9",
-   "modele": "Ford Focus ST-Line",
-   "status": "reserve",
-   "note": "rotation des garages, passage du 14/12 9h47",
-   "boucle": true
+   "modele": "Ford Focus 1.0 EcoBoost MHEV ST-Line Style",
+   "status": "programme_fb_ig",
+   "note": "rotation des garages, passage du 14/12 9h47 ; programmé FB+IG le 14/12 (passage 9h47)",
+   "boucle": true,
+   "tag": "ok",
+   "prix": 14990,
+   "format": "v2",
+   "visuel": "posts/2026-12-16/woto-ford-focus-21h30-fb.jpg"
   }
  ]
 }
