@@ -5,16 +5,16 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Lundi 14 décembre
 
-7h30 sorti. Restent 12h15, 17h, 19h30 et 21h30 (programmés FB + IG, nouveau format, revérifiés dans l'onglet Programmé le 14/12 à 10h15 ; voitures toujours au stock au même prix au scan du 14/12 9h55).
+7h30 et 12h15 sortis. Restent 17h, 19h30 et 21h30 (programmés FB + IG, nouveau format, revérifiés dans l'onglet Programmé le 14/12 à 16h ; voitures toujours au stock au même prix au scan du 14/12 15h50).
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
 | <img src="posts/2026-12-14/woto-peugeot-308-phev-7h30-fb.jpg" width="160"> | <img src="posts/2026-12-14/woto-alfa-147-gta-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-14/woto-suzuki-sx4-s-cross-17h-fb.jpg" width="160"> | <img src="posts/2026-12-14/woto-mercedes-a200-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-14/woto-citroen-c3-21h30-fb.jpg" width="160"> |
-| Peugeot 308 PHEV 1.6 Allure, Garage des Chaufours (22 999 €, tag FB, sorti) | Alfa Romeo 147 GTA, Luxury Cars Center By Alfonso (17 499 €, tag FB) | Suzuki SX4 S-Cross 1.6, CARS TO SALE (5 900 €, sans tag) | Mercedes-Benz A 200 AMG, Salaz Motors (19 990 €, tag FB) | Citroën C3 1.6 BlueHDi, Siyam Cars (8 990 €, tag FB) |
+| Peugeot 308 PHEV 1.6 Allure, Garage des Chaufours (22 999 €, tag FB, sorti) | Alfa Romeo 147 GTA, Luxury Cars Center By Alfonso (17 499 €, tag FB, sorti) | Suzuki SX4 S-Cross 1.6, CARS TO SALE (5 900 €, sans tag) | Mercedes-Benz A 200 AMG, Salaz Motors (19 990 €, tag FB) | Citroën C3 1.6 BlueHDi, Siyam Cars (8 990 €, tag FB) |
 
 ## Mardi 15 décembre
 
-Programmés FB + IG au nouveau format (passage du 13/12 9h47), revérifiés le 14/12 à 10h15 ; voitures toujours au stock au même prix. Rotation : Kia - La Louvière Motors, DBDS Automotive, SabanAuto Quaregnon, Cardoen Mons, BCS Franzese.
+Programmés FB + IG au nouveau format (passage du 13/12 9h47), revérifiés le 14/12 à 16h ; voitures toujours au stock au même prix. Rotation : Kia - La Louvière Motors, DBDS Automotive, SabanAuto Quaregnon, Cardoen Mons, BCS Franzese.
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Programmés FB + IG au nouveau format (passage du 13/12 9h47), revérifiés le 1
 
 ## Mercredi 16 décembre
 
-Programmés FB + IG au nouveau format (passage du 14/12 9h47). Rotation : Auto Vedette & Fils, Grs Auto, Officina M Basta, MC Cars, DSH Cars (les garages dont la dernière publication était la plus ancienne). MC Cars : Suzuki Wagon R jamais montrée écartée (aucune photo avec la voiture entière), remplacée par la C3.
+Programmés FB + IG au nouveau format (passage du 14/12 9h47), revérifiés le 14/12 à 16h. Rotation : Auto Vedette & Fils, Grs Auto, Officina M Basta, MC Cars, DSH Cars (les garages dont la dernière publication était la plus ancienne). MC Cars : Suzuki Wagon R jamais montrée écartée (aucune photo avec la voiture entière), remplacée par la C3.
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
