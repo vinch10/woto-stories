@@ -1686,10 +1686,11 @@
   {
    "slot": "2026-12-16T19:30",
    "garage": "mc-cars",
-   "listing": "https://www.woto.be/listings/suzuki/alto/c220ade3-6690-447b-bebf-89f00979de3e",
-   "modele": "Suzuki Wagon R",
+   "listing": "https://www.woto.be/listings/citroen/c3/60fff0f3-129b-4362-93ca-2243dd536d8a",
+   "modele": "Citroën C3 1.2",
    "status": "reserve",
-   "note": "rotation des garages, passage du 14/12 9h47"
+   "note": "rotation des garages ; Suzuki Wagon R (jamais montrée) écartée : aucune photo avec la voiture entière ; C3 = dernière apparition la plus ancienne de MC Cars (story 13/12)",
+   "boucle": true
   },
   {
    "slot": "2026-12-16T21:30",
