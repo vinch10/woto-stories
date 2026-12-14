@@ -2,35 +2,38 @@
 
 Mis à jour à chaque passage. Heures de Bruxelles. Sur chaque story, Facebook et Instagram : sticker « Voir l'annonce → ».
 
-## Dimanche 13 décembre
-
-Sorties : 7h30 Fiat 500 (Siyam Cars), 9h00 BMW M2 (DSH Cars), 10h30 Citroën C3 (MC Cars), 12h00 Abarth 595C (Mons Automobiles), 13h30 Ford Tourneo Connect (Officina M Basta). À venir (programmées FB+IG avec sticker, revues dans l'agenda Meta au passage de 14h12 ; toutes au stock, prix inchangés au scan du 13/12 14h12) :
-
-| 15h00 | 16h30 | 18h00 | 19h30 | 21h00 |
-|---|---|---|---|---|
-| <img src="stories/2026-12-13/woto-c200d-15h00.jpg" width="160"> | <img src="stories/2026-12-13/woto-a7-16h30.jpg" width="160"> | <img src="stories/2026-12-13/woto-glc-18h00.jpg" width="160"> | <img src="stories/2026-12-13/woto-golf-19h30.jpg" width="160"> | <img src="stories/2026-12-13/woto-gls-21h00.jpg" width="160"> |
-| Mercedes C 200 d, Grs Auto | Audi A7, BCS Franzese | Mercedes GLC 200 d Coupé, Garage Privé Wavre | Volkswagen Golf, Niya Cars | Mercedes GLS 350 d, Mercedes-Center Wasmuel |
-
-Suite des garages du 13/12 : Siyam, DSH, MC Cars, Mons, Officina, Grs, BCS, Garage Privé, Niya, Mercedes-Center Wasmuel — 10 garages différents.
-
 ## Lundi 14 décembre
 
-Programmées FB+IG avec sticker (passage du 13/12 8h12, vérifiées dans l'agenda : 2 entrées FB + IG par créneau) :
+Sortie : 7h30 Kia XCeed (Kia - La Louvière Motors). À venir (programmées FB+IG avec sticker, revues dans l'agenda Meta au passage de 8h12 ; toutes au stock, prix inchangés au scan du 14/12 8h12) :
+
+| 9h00 | 10h30 | 12h00 | 13h30 | 15h00 |
+|---|---|---|---|---|
+| <img src="stories/2026-12-14/woto-megane-9h00.jpg" width="160"> | <img src="stories/2026-12-14/woto-punto-10h30.jpg" width="160"> | <img src="stories/2026-12-14/woto-fiat500r-12h00.jpg" width="160"> | <img src="stories/2026-12-14/woto-sportage-13h30.jpg" width="160"> | <img src="stories/2026-12-14/woto-arosa-15h00.jpg" width="160"> |
+| Renault Mégane, CARS TO SALE | Fiat Punto Evo, Wattiez Motors | Fiat 500 R, Luxury Cars Center | Kia Sportage, Cardoen Mons | SEAT Arosa, Garage des Chaufours |
+
+| 16h30 | 18h00 | 19h30 | 21h00 |
+|---|---|---|---|
+| <img src="stories/2026-12-14/woto-espace-16h30.jpg" width="160"> | <img src="stories/2026-12-14/woto-318gt-18h00.jpg" width="160"> | <img src="stories/2026-12-14/woto-x4-19h30.jpg" width="160"> | <img src="stories/2026-12-14/woto-alto-21h00.jpg" width="160"> |
+| Renault Espace, PP Auto | BMW 318 Gran Turismo, Siyam Cars | BMW X4, DSH Cars | Suzuki Alto, MC Cars |
+
+Suite des garages du 14/12 : Kia, CARS TO SALE, Wattiez, Luxury, Cardoen, Chaufours, PP Auto, Siyam, DSH, MC Cars — 10 garages différents.
+
+## Mardi 15 décembre
+
+Programmées FB+IG avec sticker (passage du 14/12 8h12) :
 
 | 7h30 | 9h00 | 10h30 | 12h00 | 13h30 |
 |---|---|---|---|---|
-| <img src="stories/2026-12-14/woto-xceed-7h30.jpg" width="160"> | <img src="stories/2026-12-14/woto-megane-9h00.jpg" width="160"> | <img src="stories/2026-12-14/woto-punto-10h30.jpg" width="160"> | <img src="stories/2026-12-14/woto-fiat500r-12h00.jpg" width="160"> | <img src="stories/2026-12-14/woto-sportage-13h30.jpg" width="160"> |
-| Kia XCeed, Kia - La Louvière Motors | Renault Mégane, CARS TO SALE | Fiat Punto Evo, Wattiez Motors | Fiat 500 R, Luxury Cars Center | Kia Sportage, Cardoen Mons |
+| <img src="stories/2026-12-15/woto-picanto-7h30.jpg" width="160"> | <img src="stories/2026-12-15/woto-troc-9h00.jpg" width="160"> | <img src="stories/2026-12-15/woto-740-10h30.jpg" width="160"> | <img src="stories/2026-12-15/woto-partner-12h00.jpg" width="160"> | <img src="stories/2026-12-15/woto-kona-13h30.jpg" width="160"> |
+| Kia Picanto, Kia - La Louvière Motors | Volkswagen T-Roc, Salaz Motors | BMW 740, Mons Automobiles | Peugeot Partner, Officina M Basta | Hyundai Kona, Grs Auto |
 
 | 15h00 | 16h30 | 18h00 | 19h30 | 21h00 |
 |---|---|---|---|---|
-| <img src="stories/2026-12-14/woto-arosa-15h00.jpg" width="160"> | <img src="stories/2026-12-14/woto-espace-16h30.jpg" width="160"> | <img src="stories/2026-12-14/woto-318gt-18h00.jpg" width="160"> | <img src="stories/2026-12-14/woto-x4-19h30.jpg" width="160"> | <img src="stories/2026-12-14/woto-alto-21h00.jpg" width="160"> |
-| SEAT Arosa, Garage des Chaufours | Renault Espace, PP Auto | BMW 318 Gran Turismo, Siyam Cars | BMW X4, DSH Cars | Suzuki Alto, MC Cars |
+| <img src="stories/2026-12-15/woto-levante-15h00.jpg" width="160"> | <img src="stories/2026-12-15/woto-i8-16h30.jpg" width="160"> | <img src="stories/2026-12-15/woto-x2-18h00.jpg" width="160"> | <img src="stories/2026-12-15/woto-206-19h30.jpg" width="160"> | <img src="stories/2026-12-15/woto-kuga-21h00.jpg" width="160"> |
+| Maserati Levante, BCS Franzese | BMW i8, Garage Privé Wavre | BMW X2, Niya Cars | Peugeot 206, CARS TO SALE | Ford Kuga, Wattiez Motors |
 
-Suite des garages du 14/12 : Kia, CARS TO SALE, Wattiez, Luxury, Cardoen, Chaufours, PP Auto, Siyam, DSH, MC Cars — 10 garages différents, Kia au premier créneau. Jamais montrées : Mégane (1er passage de CARS TO SALE en story), Punto Evo, BMW 318 GT. Les 7 autres en boucle (pas vues depuis plus de 7 jours, sauf l'Arosa : seule fiche Chaufours sans prix « Pour Professionnels », déjà passée le 12/12).
+Suite des garages du 15/12 : Kia, Salaz, Mons, Officina, Grs, BCS, Garage Privé, Niya, CARS TO SALE, Wattiez — 10 garages différents, Kia au premier créneau, aucun garage deux fois de suite (14/12 21h00 MC Cars → 15/12 7h30 Kia). Jamais montrée : Peugeot 206 (CARS TO SALE). Les 9 autres en boucle, aucune vue depuis moins de 7 jours.
 
-Passage du 13/12 14h12 : scan 523 fiches (26 en erreur), 25 garages pros, aucun nouveau garage ; agenda Meta vérifié (aujourd'hui et demain complets), aucun doublon avec les publications (15/12 compris), aucune violation de rotation, rien à programmer.
-
-Passage du 13/12 8h12 : scan 523 fiches (26 en erreur), 25 garages pros, aucun nouveau garage. Aucun doublon avec les publications, aucune violation de rotation à corriger. Sautés ce tour-ci : Safety Motors (aucune photo où la voiture tient entière ; Sportage et Polo avec un 2e prix « Offre à saisir », 500X avec écart de km), SabanAuto (photos serrées), DBDS (photos en portrait), Auto Vedette (2e prix « garantie 12 mois pour … € »), Salaz (bandeau sur toutes les photos ou marchand/export), Imperial Motors, Autobedrijf D&B, DMK And Cars (logo à fournir).
+Passage du 14/12 8h12 : scan 523 fiches (26 en erreur), 25 garages pros, aucun nouveau garage, aucun nouvel arrivage retenu. Agenda Meta : 14/12 complet, 15/12 vide en stories → 10 programmées. Aucun doublon avec les publications, aucune violation de rotation. Sautés ce tour-ci : SabanAuto (photos serrées : toit et roues coupés au rendu), Safety Motors (photos serrées ; Corsa 850 € accidentée), Auto Vedette (2e prix « garantie 12 mois pour … € » sur toutes les fiches), DBDS (seule voiture prise par les publications du 15/12), Mercedes-Center Wasmuel (2e prix « net »/HTVA sur les fiches), Imperial Motors, Autobedrijf D&B, DMK And Cars (logo à fournir). Écartées : Audi Q2 Salaz (marchand/export), Audi TTS BCS (écart de km fiche/description).
 
 Règles : [RULES.md](RULES.md)

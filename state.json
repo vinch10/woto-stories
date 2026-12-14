@@ -2548,110 +2548,120 @@
    "garage": "kia-la-louvire-motors",
    "listing": "https://www.woto.be/listings/kia/picanto/5d879e32-9510-40d1-9b61-e687c2689ca4",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 18890,
    "modele": "Kia Picanto",
    "boucle": true,
-   "note": "rotation des garages ; réservé le 14/12 (passage 8h12)"
+   "note": "rotation des garages ; 1re photo (vitrine Kia) ; programmé FB+IG avec sticker « Voir l'annonce → » le 14/12 (passage 8h12)",
+   "visuel": "stories/2026-12-15/woto-picanto-7h30.jpg"
   },
   {
    "slot": "2026-12-15T09:00",
    "garage": "salaz-motors",
    "listing": "https://www.woto.be/listings/volkswagen/t-roc/d0d33dff-7e17-45bc-a0f3-fa6cffcbc101",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 18490,
    "modele": "Volkswagen T-Roc",
    "boucle": true,
-   "note": "rotation des garages ; réservé le 14/12 (passage 8h12)"
+   "note": "rotation des garages ; 1re photo (3/4 avant), mur Salaz en fond ; programmé FB+IG avec sticker « Voir l'annonce → » le 14/12 (passage 8h12)",
+   "visuel": "stories/2026-12-15/woto-troc-9h00.jpg"
   },
   {
    "slot": "2026-12-15T10:30",
    "garage": "mons-automobiles",
    "listing": "https://www.woto.be/listings/bmw/740/c69f132e-0fe5-4d71-938e-9d277d94219f",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 79999,
    "modele": "BMW 740",
    "boucle": true,
-   "note": "rotation des garages ; réservé le 14/12 (passage 8h12)"
+   "note": "rotation des garages ; 2e photo (3/4 avant) ; programmé FB+IG avec sticker « Voir l'annonce → » le 14/12 (passage 8h12)",
+   "visuel": "stories/2026-12-15/woto-740-10h30.jpg"
   },
   {
    "slot": "2026-12-15T12:00",
    "garage": "officina-m-basta",
    "listing": "https://www.woto.be/listings/peugeot/partner/8d360a06-94e2-45d2-8774-95354c8b15bb",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 2390,
    "modele": "Peugeot Partner",
    "boucle": true,
-   "note": "rotation des garages ; réservé le 14/12 (passage 8h12)"
+   "note": "rotation des garages ; 1re photo (3/4 avant) ; programmé FB+IG avec sticker « Voir l'annonce → » le 14/12 (passage 8h12)",
+   "visuel": "stories/2026-12-15/woto-partner-12h00.jpg"
   },
   {
    "slot": "2026-12-15T13:30",
    "garage": "grs-auto-srl",
    "listing": "https://www.woto.be/listings/hyundai/kona/52fb103e-0b0b-41e7-84c4-5d5a3008a2f3",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 14990,
    "modele": "Hyundai Kona",
    "boucle": true,
-   "note": "rotation des garages ; réservé le 14/12 (passage 8h12)"
+   "note": "rotation des garages ; 6e photo (face) ; programmé FB+IG avec sticker « Voir l'annonce → » le 14/12 (passage 8h12)",
+   "visuel": "stories/2026-12-15/woto-kona-13h30.jpg"
   },
   {
    "slot": "2026-12-15T15:00",
    "garage": "bcs-franzese",
    "listing": "https://www.woto.be/listings/maserati/levante/1a80f605-2909-4237-8bb0-e7d0526e21df",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 49990,
    "modele": "Maserati Levante",
    "boucle": true,
-   "note": "rotation des garages ; réservé le 14/12 (passage 8h12)"
+   "note": "rotation des garages ; 2e photo (3/4 arrière), --photo-h 812 ; programmé FB+IG avec sticker « Voir l'annonce → » le 14/12 (passage 8h12)",
+   "visuel": "stories/2026-12-15/woto-levante-15h00.jpg"
   },
   {
    "slot": "2026-12-15T16:30",
    "garage": "garage-priv-wavre",
    "listing": "https://www.woto.be/listings/bmw/i8/be979377-0dd0-439c-89a3-2428bbcf3b7e",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 105000,
    "modele": "BMW i8",
    "boucle": true,
-   "note": "rotation des garages ; réservé le 14/12 (passage 8h12)"
+   "note": "rotation des garages ; 4e photo (3/4 avant) ; programmé FB+IG avec sticker « Voir l'annonce → » le 14/12 (passage 8h12)",
+   "visuel": "stories/2026-12-15/woto-i8-16h30.jpg"
   },
   {
    "slot": "2026-12-15T18:00",
    "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
    "listing": "https://www.woto.be/listings/bmw/x2/297040ef-e8c2-4854-881c-a6d3d0f56fb4",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 18599,
    "modele": "BMW X2",
    "boucle": true,
-   "note": "rotation des garages ; réservé le 14/12 (passage 8h12)"
+   "note": "rotation des garages ; 6e photo (profil) ; programmé FB+IG avec sticker « Voir l'annonce → » le 14/12 (passage 8h12)",
+   "visuel": "stories/2026-12-15/woto-x2-18h00.jpg"
   },
   {
    "slot": "2026-12-15T19:30",
    "garage": "492cd13f-2cff-4136-bf51-33af2631c1dd",
    "listing": "https://www.woto.be/listings/peugeot/206/6efa925a-78db-4fa0-8775-0641e5b9b7db",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 2500,
    "modele": "Peugeot 206",
-   "boucle": true,
-   "note": "rotation des garages ; réservé le 14/12 (passage 8h12)"
+   "boucle": false,
+   "note": "rotation des garages ; 1re photo (3/4 avant) ; programmé FB+IG avec sticker « Voir l'annonce → » le 14/12 (passage 8h12)",
+   "visuel": "stories/2026-12-15/woto-206-19h30.jpg"
   },
   {
    "slot": "2026-12-15T21:00",
    "garage": "wattiez-motors-srl",
    "listing": "https://www.woto.be/listings/ford/kuga/194364ec-4c75-40d8-8a41-6113a42a995b",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 10599,
    "modele": "Ford Kuga",
    "boucle": true,
-   "note": "rotation des garages ; réservé le 14/12 (passage 8h12)"
+   "note": "rotation des garages ; 7e photo (3/4 arrière) ; programmé FB+IG avec sticker « Voir l'annonce → » le 14/12 (passage 8h12)",
+   "visuel": "stories/2026-12-15/woto-kuga-21h00.jpg"
   }
  ]
 }
