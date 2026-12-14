@@ -194,5 +194,19 @@
     "logo": null,
     "logo_box": "480x132",
     "note": "ajouté le 10/12/2026 19h40 (1 fiche : BMW 114d Pack M Sport, 7 199 €) ; le logo relevé sur sa fiche est celui de Garage des Chaufours : logo à fournir avant le premier visuel"
+  },
+  "garage-ajm-bosch-frameries": {
+    "name": "Garage AJM Bosch Frameries",
+    "page": "https://app.woto.be/professional/garage-ajm-bosch-frameries",
+    "logo": null,
+    "logo_box": null,
+    "note": "Nouveau garage repéré au scan du 14/12/2026 14h12 (19 fiches : Toyota C-HR, Kia XCeed, Peugeot 2008, Audi A1, GLB 180 d…). Aucun logo sur sa page pro ; le logo relevé sur ses fiches est celui de Garage des Chaufours (autre carte de la page) : prioritaire, mais logo à fournir avant le premier visuel."
+  },
+  "piscina-citroen-peugeot": {
+    "name": "Piscina Citroën & Peugeot",
+    "page": "https://app.woto.be/professional/piscina-citroen-peugeot",
+    "logo": null,
+    "logo_box": null,
+    "note": "Nouveau garage repéré au scan du 14/12/2026 14h12 (5 fiches neuves/0 km : Foton Tunland V9, Forthing S7 et V9, BAIC BJ30 et X75). Aucun logo sur sa page pro ni sur ses fiches : prioritaire, mais logo à fournir avant le premier visuel."
   }
 }
