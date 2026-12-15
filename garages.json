@@ -215,5 +215,19 @@
     "logo": "assets/logos/dolce-cars.png",
     "logo_box": "480x100",
     "note": "Nouveau garage repéré au scan du 15/12/2026 8h12 (6 fiches : Fiat 500L, 500C, 500, Panda, Hyundai i20, Dacia Duster). Logo de sa fiche (propre au garage), recadré sur le nom. Prioritaire une fois (16/12 9h00)."
+  },
+  "auto-bergen": {
+    "name": "auto bergen",
+    "page": "https://www.woto.be/professional/auto-bergen",
+    "logo": null,
+    "logo_box": null,
+    "note": "Nouveau garage repéré au scan du 15/12/2026 14h12 (14 fiches : Renault Mégane et Arkana, VW Golf Variant et Tiguan, BMW 223, 320, 518 et X4, Audi A6, Opel Grandland X…). Aucun logo sur sa page pro ; les logos relevés sur ses fiches sont ceux de Garage des Chaufours et Cardoen (autres cartes de la page) : prioritaire, mais logo à fournir avant le premier visuel."
+  },
+  "ef1884a0-1df7-475b-94ca-408b54a2deb9": {
+    "name": "Meticulous car care",
+    "page": "https://www.woto.be/professional/ef1884a0-1df7-475b-94ca-408b54a2deb9",
+    "logo": null,
+    "logo_box": null,
+    "note": "Nouveau garage repéré au scan du 15/12/2026 14h12 (1 fiche : Ford Transit Connect, 7 000 €). Aucun logo sur sa page pro ; le logo relevé sur sa fiche est celui de Garage des Chaufours : logo à fournir avant le premier visuel."
   }
 }
