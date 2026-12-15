@@ -1729,6 +1729,51 @@
    "prix": 14990,
    "format": "v2",
    "visuel": "posts/2026-12-16/woto-ford-focus-21h30-fb.jpg"
+  },
+  {
+   "slot": "2026-12-17T07:30",
+   "garage": "22296f38-cda0-4881-be12-d173fa8e4662",
+   "listing": "https://www.woto.be/listings/dacia/duster/b953efe1-543e-4d4d-93c0-02dd493b68e1",
+   "modele": "Dacia Duster 1.3 TCe Comfort",
+   "status": "reserve",
+   "prix": 9800,
+   "note": "rotation des garages, passage du 15/12 9h47 ; jamais montrée"
+  },
+  {
+   "slot": "2026-12-17T12:15",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/audi/a5/6a807cf3-cb36-40a3-81c7-489e5c87604a",
+   "modele": "Audi A5 Sportback 35 TDI S tronic",
+   "status": "reserve",
+   "prix": 29500,
+   "note": "rotation des garages, passage du 15/12 9h47 ; jamais montrée"
+  },
+  {
+   "slot": "2026-12-17T17:00",
+   "garage": "safety-motors",
+   "listing": "https://www.woto.be/listings/mercedes-benz/cla-180/4582e17a-e821-4237-bcf6-d5aaf78d9ad3",
+   "modele": "Mercedes-Benz CLA 180 d",
+   "status": "reserve",
+   "prix": 23750,
+   "note": "rotation des garages, passage du 15/12 9h47 ; jamais montrée"
+  },
+  {
+   "slot": "2026-12-17T19:30",
+   "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+   "listing": "https://www.woto.be/listings/bmw/520/20bed542-2e8a-48ed-a67f-48b259d5461b",
+   "modele": "BMW 520d",
+   "status": "reserve",
+   "prix": 5999,
+   "note": "rotation des garages, passage du 15/12 9h47 ; jamais montrée"
+  },
+  {
+   "slot": "2026-12-17T21:30",
+   "garage": "mons-automobiles",
+   "listing": "https://www.woto.be/listings/ford/fiesta/2d071684-2667-4df0-a2a1-783b90cfb6e4",
+   "modele": "Ford Fiesta ST 1.5 EcoBoost",
+   "status": "reserve",
+   "prix": 21999,
+   "note": "rotation des garages, passage du 15/12 9h47 ; jamais montrée"
   }
  ]
 }
