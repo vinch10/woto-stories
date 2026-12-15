@@ -5,7 +5,7 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Mardi 15 décembre
 
-7h30 et 12h15 sortis. Restent 17h, 19h30 et 21h30 (programmés FB + IG, nouveau format, revérifiés dans l'onglet Programmé le 15/12 à 12h20 ; Volvo, Sandero et RS4 toujours au stock au même prix au scan du 15/12 9h50). Attention : la Clio de 12h15 est passée à 11 990 € sur la fiche (publiée à 12 490 €). Rotation : Kia - La Louvière Motors, DBDS Automotive, SabanAuto Quaregnon, Cardoen Mons, BCS Franzese.
+7h30 et 12h15 sortis. Restent 17h, 19h30 et 21h30 (programmés FB + IG, nouveau format, revérifiés dans l'onglet Programmé le 15/12 à 15h55 ; Volvo, Sandero et RS4 toujours au stock au même prix au scan du 15/12 15h50). Attention : la Clio de 12h15 est passée à 11 990 € sur la fiche (publiée à 12 490 €). Rotation : Kia - La Louvière Motors, DBDS Automotive, SabanAuto Quaregnon, Cardoen Mons, BCS Franzese.
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Mercredi 16 décembre
 
-Programmés FB + IG au nouveau format (passage du 14/12 9h47), revérifiés le 14/12 à 16h. Rotation : Auto Vedette & Fils, Grs Auto, Officina M Basta, MC Cars, DSH Cars (les garages dont la dernière publication était la plus ancienne). MC Cars : Suzuki Wagon R jamais montrée écartée (aucune photo avec la voiture entière), remplacée par la C3.
+Programmés FB + IG au nouveau format (passage du 14/12 9h47), revérifiés dans l'onglet Programmé le 15/12 à 15h55, toutes au stock au même prix (scan 15/12 15h50). Rotation : Auto Vedette & Fils, Grs Auto, Officina M Basta, MC Cars, DSH Cars (les garages dont la dernière publication était la plus ancienne). MC Cars : Suzuki Wagon R jamais montrée écartée (aucune photo avec la voiture entière), remplacée par la C3.
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Programmés FB + IG au nouveau format (passage du 14/12 9h47), revérifiés le 1
 
 ## Jeudi 17 décembre
 
-Programmés FB + IG au nouveau format (passage du 15/12 9h47), vérifiés dans l'onglet Programmé. Rotation : Dolce&Cars (nouveau garage, en tête du tour), Garage Privé Wavre, Safety Motors, Niya Cars, Mons Automobiles (les garages dont la dernière publication était la plus ancienne). Écartées : Ford Fiesta ST (photos de plusieurs Fiesta différentes), Kia Picanto et BMW X1 (aucune photo propre à la fiche), BMW 520d (aucune photo avec la voiture entière).
+Programmés FB + IG au nouveau format (passage du 15/12 9h47), revérifiés dans l'onglet Programmé le 15/12 à 15h55, toutes au stock au même prix. Rotation : Dolce&Cars (nouveau garage, en tête du tour), Garage Privé Wavre, Safety Motors, Niya Cars, Mons Automobiles (les garages dont la dernière publication était la plus ancienne). Écartées : Ford Fiesta ST (photos de plusieurs Fiesta différentes), Kia Picanto et BMW X1 (aucune photo propre à la fiche), BMW 520d (aucune photo avec la voiture entière).
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
