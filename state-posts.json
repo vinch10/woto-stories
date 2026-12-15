@@ -1760,11 +1760,12 @@
   {
    "slot": "2026-12-17T19:30",
    "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
-   "listing": "https://www.woto.be/listings/bmw/520/20bed542-2e8a-48ed-a67f-48b259d5461b",
-   "modele": "BMW 520d",
+   "listing": "https://www.woto.be/listings/volkswagen/passat-variant/7b9b8d1e-fbf2-49ae-91a3-5674d3cabbbf",
+   "modele": "Volkswagen Passat Variant 1.6 TDI Comfortline",
    "status": "reserve",
-   "prix": 5999,
-   "note": "rotation des garages, passage du 15/12 9h47 ; jamais montrée"
+   "prix": 10099,
+   "note": "rotation des garages, passage du 15/12 9h47 ; en boucle (dernière apparition story 05/12) ; BMW 520d jamais montrée écartée : aucune photo avec la voiture entière dans le cadrage",
+   "boucle": true
   },
   {
    "slot": "2026-12-17T21:30",
