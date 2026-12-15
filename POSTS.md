@@ -3,18 +3,9 @@
 Séparé du projet 1 (stories, voir README.md). Heures de Bruxelles : 7h30, 12h15, 17h00, 19h30 et 21h30, programmées 48 h à l'avance. Règles : [RULES-POSTS.md](RULES-POSTS.md).
 Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h35 (avec @followers sur Facebook), 12h35, 17h35, 19h35 et 21h35.
 
-## Lundi 14 décembre
-
-7h30 et 12h15 sortis. Restent 17h, 19h30 et 21h30 (programmés FB + IG, nouveau format, revérifiés dans l'onglet Programmé le 14/12 à 16h ; voitures toujours au stock au même prix au scan du 14/12 15h50).
-
-| 7h30 | 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|---|
-| <img src="posts/2026-12-14/woto-peugeot-308-phev-7h30-fb.jpg" width="160"> | <img src="posts/2026-12-14/woto-alfa-147-gta-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-14/woto-suzuki-sx4-s-cross-17h-fb.jpg" width="160"> | <img src="posts/2026-12-14/woto-mercedes-a200-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-14/woto-citroen-c3-21h30-fb.jpg" width="160"> |
-| Peugeot 308 PHEV 1.6 Allure, Garage des Chaufours (22 999 €, tag FB, sorti) | Alfa Romeo 147 GTA, Luxury Cars Center By Alfonso (17 499 €, tag FB, sorti) | Suzuki SX4 S-Cross 1.6, CARS TO SALE (5 900 €, sans tag) | Mercedes-Benz A 200 AMG, Salaz Motors (19 990 €, tag FB) | Citroën C3 1.6 BlueHDi, Siyam Cars (8 990 €, tag FB) |
-
 ## Mardi 15 décembre
 
-Programmés FB + IG au nouveau format (passage du 13/12 9h47), revérifiés le 14/12 à 16h ; voitures toujours au stock au même prix. Rotation : Kia - La Louvière Motors, DBDS Automotive, SabanAuto Quaregnon, Cardoen Mons, BCS Franzese.
+7h30 et 12h15 sortis. Restent 17h, 19h30 et 21h30 (programmés FB + IG, nouveau format, revérifiés dans l'onglet Programmé le 15/12 à 12h20 ; Volvo, Sandero et RS4 toujours au stock au même prix au scan du 15/12 9h50). Attention : la Clio de 12h15 est passée à 11 990 € sur la fiche (publiée à 12 490 €). Rotation : Kia - La Louvière Motors, DBDS Automotive, SabanAuto Quaregnon, Cardoen Mons, BCS Franzese.
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
@@ -29,3 +20,12 @@ Programmés FB + IG au nouveau format (passage du 14/12 9h47), revérifiés le 1
 |---|---|---|---|---|
 | <img src="posts/2026-12-16/woto-fiat-500l-7h30-fb.jpg" width="160"> | <img src="posts/2026-12-16/woto-peugeot-5008-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-16/woto-ford-tourneo-connect-17h-fb.jpg" width="160"> | <img src="posts/2026-12-16/woto-citroen-c3-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-16/woto-ford-focus-21h30-fb.jpg" width="160"> |
 | Fiat 500L 1.3 Multijet Sport, Auto Vedette & Fils (9 990 €, tag FB, boucle) | Peugeot 5008, Grs Auto (11 890 €, sans tag, boucle) | Ford Tourneo Connect, Officina M Basta (12 950 €, sans tag, boucle) | Citroën C3 1.2, MC Cars (3 750 €, sans tag, boucle) | Ford Focus 1.0 EcoBoost MHEV ST-Line Style, DSH Cars (14 990 €, tag FB, boucle) |
+
+## Jeudi 17 décembre
+
+Programmés FB + IG au nouveau format (passage du 15/12 9h47), vérifiés dans l'onglet Programmé. Rotation : Dolce&Cars (nouveau garage, en tête du tour), Garage Privé Wavre, Safety Motors, Niya Cars, Mons Automobiles (les garages dont la dernière publication était la plus ancienne). Écartées : Ford Fiesta ST (photos de plusieurs Fiesta différentes), Kia Picanto et BMW X1 (aucune photo propre à la fiche), BMW 520d (aucune photo avec la voiture entière).
+
+| 7h30 | 12h15 | 17h | 19h30 | 21h30 |
+|---|---|---|---|---|
+| <img src="posts/2026-12-17/woto-dacia-duster-7h30-fb.jpg" width="160"> | <img src="posts/2026-12-17/woto-audi-a5-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-17/woto-mercedes-cla-17h-fb.jpg" width="160"> | <img src="posts/2026-12-17/woto-vw-passat-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-17/woto-bmw-214d-21h30-fb.jpg" width="160"> |
+| Dacia Duster 1.3 TCe Comfort, Dolce&Cars (9 800 €, sans tag, jamais montrée) | Audi A5 Sportback 35 TDI S tronic, Garage Privé Wavre (29 500 €, sans tag, jamais montrée) | Mercedes-Benz CLA 180 d, Safety Motors (23 750 €, tag FB, jamais montrée) | VW Passat Variant 1.6 TDI Comfortline, Niya Cars (10 099 €, tag FB, boucle) | BMW 214d Gran Tourer, Mons Automobiles (5 500 €, tag FB, jamais montrée) |
