@@ -1853,10 +1853,11 @@
   {
    "slot": "2026-12-18T17:00",
    "garage": "wattiez-motors-srl",
-   "listing": "https://www.woto.be/listings/alfa-romeo/mito/25ccce31-2ad0-481e-91f3-711eba327c33",
+   "listing": "https://www.woto.be/listings/seat/leon/7f2c0a92-2ee2-48e9-92b9-f2dcd0238344",
    "status": "reserve",
-   "modele": "Alfa Romeo MiTo 1.6 Jtd M 120CV ** Xénon - Cuir - Clim ** GA",
-   "prix": 6999
+   "modele": "SEAT Leon 1.4 TSI",
+   "prix": 5999,
+   "note": "Alfa MiTo écartée : aucune photo avec la voiture entière"
   },
   {
    "slot": "2026-12-18T19:30",
