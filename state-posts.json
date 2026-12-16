@@ -1836,45 +1836,60 @@
    "slot": "2026-12-18T07:30",
    "garage": "ryan-khemir",
    "listing": "https://www.woto.be/listings/mercedes-benz/gle-350/a830f2b0-8837-464b-8b86-afb2a4f900fd",
-   "status": "reserve",
-   "modele": "Mercedes-Benz GLE 350 De 4MATIC Plug-In-Hybride * AMG * DIST",
+   "status": "programme_fb_ig",
+   "modele": "Mercedes-Benz GLE 350 de 4MATIC",
    "prix": 44900,
-   "boucle": true
+   "boucle": true,
+   "tag": "ok",
+   "format": "v2",
+   "visuel": "posts/2026-12-18/woto-mercedes-gle-7h30-fb.jpg"
   },
   {
    "slot": "2026-12-18T12:15",
    "garage": "ppauto",
    "listing": "https://www.woto.be/listings/renault/clio/43af3eb7-bc8a-40e8-8ddb-a3fac85c0eef",
-   "status": "reserve",
-   "modele": "Renault Clio **GARANTIE 12MOIS**",
+   "status": "programme_fb_ig",
+   "modele": "Renault Clio 1.2",
    "prix": 4890,
-   "boucle": true
+   "boucle": true,
+   "tag": "aucun",
+   "format": "v2",
+   "visuel": "posts/2026-12-18/woto-renault-clio-12h15-fb.jpg"
   },
   {
    "slot": "2026-12-18T17:00",
    "garage": "wattiez-motors-srl",
    "listing": "https://www.woto.be/listings/seat/leon/7f2c0a92-2ee2-48e9-92b9-f2dcd0238344",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "modele": "SEAT Leon 1.4 TSI",
    "prix": 5999,
-   "note": "Alfa MiTo écartée : aucune photo avec la voiture entière"
+   "note": "Alfa MiTo écartée : aucune photo avec la voiture entière",
+   "tag": "ok",
+   "format": "v2",
+   "visuel": "posts/2026-12-18/woto-seat-leon-17h-fb.jpg"
   },
   {
    "slot": "2026-12-18T19:30",
    "garage": "garage-des-chaufours",
    "listing": "https://www.woto.be/listings/audi/q3/0b89068e-0e46-4171-b077-b825110b7c1e",
-   "status": "reserve",
-   "modele": "Audi Q3 Sportback 1.5 TFSI MHEV S-line S tronic 1° Propriéta",
-   "prix": 44999
+   "status": "programme_fb_ig",
+   "modele": "Audi Q3 Sportback 1.5 TFSI MHEV S line S tronic",
+   "prix": 44999,
+   "tag": "ok",
+   "format": "v2",
+   "visuel": "posts/2026-12-18/woto-audi-q3-sportback-19h30-fb.jpg"
   },
   {
    "slot": "2026-12-18T21:30",
    "garage": "luxury-cars-center-by-alfonso",
    "listing": "https://www.woto.be/listings/audi/a3/84fa674e-d5f0-4ab7-9d75-9f77bfd98fcb",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "modele": "Audi A3 1.6 TDI",
    "prix": 5999,
-   "boucle": true
+   "boucle": true,
+   "tag": "ok",
+   "format": "v2",
+   "visuel": "posts/2026-12-18/woto-audi-a3-21h30-fb.jpg"
   }
  ]
 }
