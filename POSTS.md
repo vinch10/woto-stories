@@ -5,16 +5,16 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Mercredi 16 décembre
 
-7h30 sorti. Restent 12h15, 17h, 19h30 et 21h30 (programmés FB + IG, nouveau format, revérifiés dans l'onglet Programmé le 16/12 à 10h20 ; toutes au stock au même prix au scan du 16/12 10h). Rotation : Auto Vedette & Fils, Grs Auto, Officina M Basta, MC Cars, DSH Cars.
+7h30 et 12h15 sortis (commentaires postés). Restent 17h, 19h30 et 21h30 (programmés FB + IG, nouveau format, revérifiés dans l'onglet Programmé le 16/12 à 15h55 ; toutes au stock au même prix au scan du 16/12 15h50). Rotation du jour : Auto Vedette & Fils, Grs Auto, Officina M Basta, MC Cars, DSH Cars.
 
-| 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|
-| <img src="posts/2026-12-16/woto-peugeot-5008-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-16/woto-ford-tourneo-connect-17h-fb.jpg" width="160"> | <img src="posts/2026-12-16/woto-citroen-c3-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-16/woto-ford-focus-21h30-fb.jpg" width="160"> |
-| Peugeot 5008, Grs Auto (11 890 €, sans tag, boucle) | Ford Tourneo Connect, Officina M Basta (12 950 €, sans tag, boucle) | Citroën C3 1.2, MC Cars (3 750 €, sans tag, boucle) | Ford Focus 1.0 EcoBoost MHEV ST-Line Style, DSH Cars (14 990 €, tag FB, boucle) |
+| 17h | 19h30 | 21h30 |
+|---|---|---|
+| <img src="posts/2026-12-16/woto-ford-tourneo-connect-17h-fb.jpg" width="160"> | <img src="posts/2026-12-16/woto-citroen-c3-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-16/woto-ford-focus-21h30-fb.jpg" width="160"> |
+| Ford Tourneo Connect, Officina M Basta (12 950 €, sans tag, boucle) | Citroën C3 1.2, MC Cars (3 750 €, sans tag, boucle) | Ford Focus 1.0 EcoBoost MHEV ST-Line Style, DSH Cars (14 990 €, tag FB, boucle) |
 
 ## Jeudi 17 décembre
 
-Programmés FB + IG au nouveau format (passage du 15/12 9h47), revérifiés dans l'onglet Programmé le 16/12 à 10h20, toutes au stock au même prix (scan 16/12). Rotation : Dolce&Cars, Garage Privé Wavre, Safety Motors, Niya Cars, Mons Automobiles.
+Programmés FB + IG au nouveau format (passage du 15/12 9h47), revérifiés dans l'onglet Programmé le 16/12 à 15h55, toutes au stock au même prix (scan 16/12 15h50). Rotation : Dolce&Cars, Garage Privé Wavre, Safety Motors, Niya Cars, Mons Automobiles.
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Programmés FB + IG au nouveau format (passage du 15/12 9h47), revérifiés dans
 
 ## Vendredi 18 décembre
 
-Programmés FB + IG au nouveau format (passage du 16/12 9h47), vérifiés dans l'onglet Programmé le 16/12. Nouveau tour de rotation, garages dont la dernière publication est la plus ancienne : Mercedes-Center Wasmuel, PP Auto, Wattiez Motors, Garage des Chaufours, Luxury Cars Center. Garages sans logo sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot. Wattiez : Alfa MiTo écartée (aucune photo avec la voiture entière), remplacée par la Leon.
+Programmés FB + IG au nouveau format (passage du 16/12 9h47), revérifiés dans l'onglet Programmé le 16/12 à 15h55, toutes au stock au même prix. Nouveau tour de rotation, garages dont la dernière publication est la plus ancienne : Mercedes-Center Wasmuel, PP Auto, Wattiez Motors, Garage des Chaufours, Luxury Cars Center. Garages sans logo sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Anka motors. Wattiez : Alfa MiTo écartée (aucune photo avec la voiture entière), remplacée par la Leon.
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
