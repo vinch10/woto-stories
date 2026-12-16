@@ -229,5 +229,12 @@
     "logo": null,
     "logo_box": null,
     "note": "Nouveau garage repéré au scan du 15/12/2026 14h12 (1 fiche : Ford Transit Connect, 7 000 €). Aucun logo sur sa page pro ; le logo relevé sur sa fiche est celui de Garage des Chaufours : logo à fournir avant le premier visuel."
+  },
+  "7a7e0bbf-b63b-48b0-abaa-cbfac4beda15": {
+    "name": "Anka motors",
+    "page": "https://app.woto.be/professional/7a7e0bbf-b63b-48b0-abaa-cbfac4beda15",
+    "logo": null,
+    "logo_box": null,
+    "note": "nouveau garage repéré au scan du 16/12 14h12 (Quaregnon, 1 voiture : VW Polo 6 950 €) ; aucun logo sur Woto (logoUrl null) : sauté tant qu'il n'a pas de logo"
   }
 }
