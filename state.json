@@ -2816,13 +2816,13 @@
   {
    "slot": "2026-12-17T12:00",
    "garage": "salaz-motors",
-   "listing": "https://www.woto.be/listings/audi/a5/b001eafd-0834-414d-9191-5106ceae5dda",
+   "listing": "https://www.woto.be/listings/volkswagen/taigo/abb64c3a-09a4-4350-a4c9-3faa9e4705ad",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 28990,
-   "modele": "Audi A5 Sportback",
-   "visuel": "stories/2026-12-17/woto-a5-12h00.jpg",
-   "note": "rotation des garages, passage du 16/12 8h12 ; en boucle ; photo 4",
+   "prix": 14490,
+   "modele": "Volkswagen Taigo",
+   "visuel": "stories/2026-12-17/woto-taigo-12h00.jpg",
+   "note": "rotation des garages, passage du 16/12 8h12 ; en boucle (Audi A5 écartée : photos trop serrées) ; photo 1",
    "boucle": true
   },
   {
