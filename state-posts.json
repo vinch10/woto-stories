@@ -1831,6 +1831,49 @@
    ],
    "programme": "15/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé",
    "like": "non fait : la session Facebook agit en tant que HelloLead, pas Woto"
+  },
+  {
+   "slot": "2026-12-18T07:30",
+   "garage": "ryan-khemir",
+   "listing": "https://www.woto.be/listings/mercedes-benz/gle-350/a830f2b0-8837-464b-8b86-afb2a4f900fd",
+   "status": "reserve",
+   "modele": "Mercedes-Benz GLE 350 De 4MATIC Plug-In-Hybride * AMG * DIST",
+   "prix": 44900,
+   "boucle": true
+  },
+  {
+   "slot": "2026-12-18T12:15",
+   "garage": "ppauto",
+   "listing": "https://www.woto.be/listings/renault/clio/43af3eb7-bc8a-40e8-8ddb-a3fac85c0eef",
+   "status": "reserve",
+   "modele": "Renault Clio **GARANTIE 12MOIS**",
+   "prix": 4890,
+   "boucle": true
+  },
+  {
+   "slot": "2026-12-18T17:00",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/alfa-romeo/mito/25ccce31-2ad0-481e-91f3-711eba327c33",
+   "status": "reserve",
+   "modele": "Alfa Romeo MiTo 1.6 Jtd M 120CV ** Xénon - Cuir - Clim ** GA",
+   "prix": 6999
+  },
+  {
+   "slot": "2026-12-18T19:30",
+   "garage": "garage-des-chaufours",
+   "listing": "https://www.woto.be/listings/audi/q3/0b89068e-0e46-4171-b077-b825110b7c1e",
+   "status": "reserve",
+   "modele": "Audi Q3 Sportback 1.5 TFSI MHEV S-line S tronic 1° Propriéta",
+   "prix": 44999
+  },
+  {
+   "slot": "2026-12-18T21:30",
+   "garage": "luxury-cars-center-by-alfonso",
+   "listing": "https://www.woto.be/listings/audi/a3/84fa674e-d5f0-4ab7-9d75-9f77bfd98fcb",
+   "status": "reserve",
+   "modele": "Audi A3 1.6 TDI",
+   "prix": 5999,
+   "boucle": true
   }
  ]
 }
