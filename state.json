@@ -2903,7 +2903,8 @@
    "prix": 39890,
    "modele": "Kia EV4",
    "boucle": true,
-   "note": "réservé au passage du 17/12 8h12"
+   "visuel": "stories/2026-12-18/woto-ev4-7h30.jpg",
+   "note": "rotation des garages, passage du 17/12 8h12 ; photo 1"
   },
   {
    "slot": "2026-12-18T09:00",
@@ -2914,18 +2915,20 @@
    "prix": 39000,
    "modele": "Ford Mustang GT",
    "boucle": false,
-   "note": "réservé au passage du 17/12 8h12"
+   "visuel": "stories/2026-12-18/woto-mustang-9h00.jpg",
+   "note": "rotation des garages, passage du 17/12 8h12 ; nouveau garage Iacono ; photo 1"
   },
   {
    "slot": "2026-12-18T10:30",
    "garage": "fds-motor",
-   "listing": "https://www.woto.be/listings/dacia/duster/7c097bd1-7da3-41ba-97b3-5ec68ce59f92",
+   "listing": "https://www.woto.be/listings/opel/corsa/b71ddc32-f060-44b4-9e5e-0ada63468c45",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 13490,
-   "modele": "Dacia Duster",
+   "prix": 6990,
+   "modele": "Opel Corsa",
    "boucle": false,
-   "note": "réservé au passage du 17/12 8h12"
+   "visuel": "stories/2026-12-18/woto-corsa-10h30.jpg",
+   "note": "rotation des garages, passage du 17/12 8h12 ; nouveau garage FDS ; km Car-Pass ; photo 4 (Ibiza écartée : 2e prix 14 490 € ; Duster : photos bord à bord)"
   },
   {
    "slot": "2026-12-18T12:00",
@@ -2936,21 +2939,11 @@
    "prix": 17590,
    "modele": "Suzuki Vitara",
    "boucle": false,
-   "note": "réservé au passage du 17/12 8h12"
+   "visuel": "stories/2026-12-18/woto-vitara-12h00.jpg",
+   "note": "rotation des garages, passage du 17/12 8h12 ; nouveau garage Gores ; photo 1"
   },
   {
    "slot": "2026-12-18T13:30",
-   "garage": "sabanauto-quaregnon",
-   "listing": "https://www.woto.be/listings/kia/stonic/4483c8c7-0ca1-42a0-a899-beb7a04b76c7",
-   "channel": "meta_sticker",
-   "status": "reserve",
-   "prix": 11490,
-   "modele": "Kia Stonic",
-   "boucle": false,
-   "note": "réservé au passage du 17/12 8h12"
-  },
-  {
-   "slot": "2026-12-18T15:00",
    "garage": "492cd13f-2cff-4136-bf51-33af2631c1dd",
    "listing": "https://www.woto.be/listings/volkswagen/tiguan/263d912d-1493-4b32-89ab-4d4090c5e67f",
    "channel": "meta_sticker",
@@ -2958,10 +2951,11 @@
    "prix": 9200,
    "modele": "Volkswagen Tiguan",
    "boucle": false,
-   "note": "réservé au passage du 17/12 8h12"
+   "visuel": "stories/2026-12-18/woto-tiguan-13h30.jpg",
+   "note": "rotation des garages, passage du 17/12 8h12 ; photo 2"
   },
   {
-   "slot": "2026-12-18T16:30",
+   "slot": "2026-12-18T15:00",
    "garage": "wattiez-motors-srl",
    "listing": "https://www.woto.be/listings/ford/c-max/b10e5020-9f81-47ec-ad37-98f5340095ed",
    "channel": "meta_sticker",
@@ -2969,10 +2963,11 @@
    "prix": 8999,
    "modele": "Ford C-Max",
    "boucle": false,
-   "note": "réservé au passage du 17/12 8h12"
+   "visuel": "stories/2026-12-18/woto-c-max-15h00.jpg",
+   "note": "rotation des garages, passage du 17/12 8h12 ; photo 6"
   },
   {
-   "slot": "2026-12-18T18:00",
+   "slot": "2026-12-18T16:30",
    "garage": "22296f38-cda0-4881-be12-d173fa8e4662",
    "listing": "https://www.woto.be/listings/fiat/500l/168a5f97-923a-44dc-8ef8-79c5dd62e3e1",
    "channel": "meta_sticker",
@@ -2980,21 +2975,23 @@
    "prix": 9990,
    "modele": "Fiat 500L",
    "boucle": false,
-   "note": "réservé au passage du 17/12 8h12"
+   "visuel": "stories/2026-12-18/woto-500l-16h30.jpg",
+   "note": "rotation des garages, passage du 17/12 8h12 ; photo 1"
+  },
+  {
+   "slot": "2026-12-18T18:00",
+   "garage": "safety-motors",
+   "listing": "https://www.woto.be/listings/kia/sportage/7f1647ef-7ef9-461e-bd94-355fd00f4518",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 14500,
+   "modele": "Kia Sportage",
+   "boucle": false,
+   "visuel": "stories/2026-12-18/woto-sportage-18h00.jpg",
+   "note": "rotation des garages, passage du 17/12 8h12 ; photo 6, --photo-h 830 (Volvo V60 écartée : photos trop serrées)"
   },
   {
    "slot": "2026-12-18T19:30",
-   "garage": "safety-motors",
-   "listing": "https://www.woto.be/listings/volvo/v60/8dae7376-d775-499f-90ab-21edcb1061dc",
-   "channel": "meta_sticker",
-   "status": "reserve",
-   "prix": 17500,
-   "modele": "Volvo V60",
-   "boucle": false,
-   "note": "réservé au passage du 17/12 8h12"
-  },
-  {
-   "slot": "2026-12-18T21:00",
    "garage": "auto-vedette-fils-srl",
    "listing": "https://www.woto.be/listings/dacia/sandero/c790a7aa-d705-48b7-9524-ed1c507c3cfc",
    "channel": "meta_sticker",
@@ -3002,7 +2999,20 @@
    "prix": 3490,
    "modele": "Dacia Sandero",
    "boucle": false,
-   "note": "réservé au passage du 17/12 8h12"
+   "visuel": "stories/2026-12-18/woto-sandero-19h30.jpg",
+   "note": "rotation des garages, passage du 17/12 8h12 ; km Car-Pass ; photo 4 (photo 1 avec bandeau)"
+  },
+  {
+   "slot": "2026-12-18T21:00",
+   "garage": "ryan-khemir",
+   "listing": "https://www.woto.be/listings/mercedes-benz/gls-350/f7bf3d1f-6dc9-4a99-8d3b-95c3780ac711",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 104900,
+   "modele": "Mercedes GLS 350 d",
+   "boucle": true,
+   "visuel": "stories/2026-12-18/woto-gls-21h00.jpg",
+   "note": "rotation des garages, passage du 17/12 8h12 ; rotation : seule fiche Wasmuel sans 2e prix, repasse en boucle (vue le 16/12) ; même visuel que le 16/12, prix inchangé"
   }
  ]
 }
