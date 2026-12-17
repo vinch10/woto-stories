@@ -1904,45 +1904,95 @@
    "garage": "2c8f7c17-8ee6-4a02-b43d-f35698782b78",
    "listing": "https://www.woto.be/listings/maserati/grancabrio/9b660c04-6175-4753-ae10-850f825b5d1e",
    "modele": "Maserati GranCabrio 4.7 V8",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 43000,
-   "note": "rotation des garages, passage du 17/12 9h47 ; jamais montrée ; nouveau garage (scan 17/12), tête du tour"
+   "note": "rotation des garages, passage du 17/12 9h47 ; jamais montrée ; nouveau garage (scan 17/12), tête du tour",
+   "tag": "aucun",
+   "tag_page": "page Facebook Garage Iacono Rosario introuvable dans les suggestions (Iacono, Garage Iacono, Iacono Rosario) : nom en texte simple",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel": "posts/2026-12-19/woto-maserati-grancabrio-7h30-fb.jpg",
+   "visuels": [
+    "posts/2026-12-19/woto-maserati-grancabrio-7h30-fb.jpg",
+    "posts/2026-12-19/woto-maserati-grancabrio-7h30-ig.jpg"
+   ],
+   "programme": "17/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
   },
   {
    "slot": "2026-12-19T12:15",
    "garage": "fds-motor",
    "listing": "https://www.woto.be/listings/fiat/500x/4aef6b10-4c36-435c-b396-47f6e7ff185d",
    "modele": "Fiat 500X 1.6 MultiJet Sport",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 14990,
-   "note": "rotation des garages, passage du 17/12 9h47 ; jamais montrée ; nouveau garage (scan 17/12), tête du tour"
+   "note": "rotation des garages, passage du 17/12 9h47 ; jamais montrée ; nouveau garage (scan 17/12), tête du tour",
+   "tag": "aucun",
+   "tag_page": "page Facebook FDS Motor introuvable (seulement des groupes FDS) : nom en texte simple",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel": "posts/2026-12-19/woto-fiat-500x-12h15-fb.jpg",
+   "visuels": [
+    "posts/2026-12-19/woto-fiat-500x-12h15-fb.jpg",
+    "posts/2026-12-19/woto-fiat-500x-12h15-ig.jpg"
+   ],
+   "programme": "17/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
   },
   {
    "slot": "2026-12-19T17:00",
    "garage": "gores-pneus-cars",
    "listing": "https://www.woto.be/listings/volkswagen/beetle/deffae0f-61cc-45e0-8fda-8a27a15f1096",
    "modele": "Volkswagen Beetle 1.2 TSI 105 ch",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 8990,
-   "note": "rotation des garages, passage du 17/12 9h47 ; jamais montrée ; nouveau garage (scan 17/12), tête du tour"
+   "note": "rotation des garages, passage du 17/12 9h47 ; jamais montrée ; nouveau garage (scan 17/12), tête du tour",
+   "tag": "aucun",
+   "tag_page": "page Facebook Gores Pneus Cars / M.Gores introuvable dans les suggestions : nom en texte simple",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel": "posts/2026-12-19/woto-vw-beetle-17h-fb.jpg",
+   "visuels": [
+    "posts/2026-12-19/woto-vw-beetle-17h-fb.jpg",
+    "posts/2026-12-19/woto-vw-beetle-17h-ig.jpg"
+   ],
+   "programme": "17/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
   },
   {
    "slot": "2026-12-19T19:30",
    "garage": "492cd13f-2cff-4136-bf51-33af2631c1dd",
    "listing": "https://www.woto.be/listings/toyota/land-cruiser/af7ba791-22d5-4575-9708-4aa9cc102413",
    "modele": "Toyota Land Cruiser 3.0 D-4D 4x4",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 7200,
-   "note": "rotation des garages, passage du 17/12 9h47 ; jamais montrée"
+   "note": "rotation des garages, passage du 17/12 9h47 ; jamais montrée",
+   "tag": "aucun",
+   "tag_page": "page Facebook Cars To Sale introuvable (suggestions sans rapport)",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel": "posts/2026-12-19/woto-toyota-land-cruiser-19h30-fb.jpg",
+   "visuels": [
+    "posts/2026-12-19/woto-toyota-land-cruiser-19h30-fb.jpg",
+    "posts/2026-12-19/woto-toyota-land-cruiser-19h30-ig.jpg"
+   ],
+   "programme": "17/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
   },
   {
    "slot": "2026-12-19T21:30",
    "garage": "salaz-motors",
    "listing": "https://www.woto.be/listings/mercedes-benz/cla-200/c00fb399-611b-4233-90b1-c514926f4851",
    "modele": "Mercedes-Benz CLA 200 d",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 9990,
-   "note": "rotation des garages, passage du 17/12 9h47 ; jamais montrée ; prix action déstockage affiché jusqu'au 19/12 ; Audi Q5 écartée (photos d'autres voitures, pas de la Q5)"
+   "note": "rotation des garages, passage du 17/12 9h47 ; jamais montrée ; prix action déstockage affiché jusqu'au 19/12 ; Audi Q5 écartée (photos d'autres voitures, pas de la Q5)",
+   "tag": "ok",
+   "tag_page": "Salaz Motors (Page, 13 K followers)",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel": "posts/2026-12-19/woto-mercedes-cla-21h30-fb.jpg",
+   "visuels": [
+    "posts/2026-12-19/woto-mercedes-cla-21h30-fb.jpg",
+    "posts/2026-12-19/woto-mercedes-cla-21h30-ig.jpg"
+   ],
+   "programme": "17/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
   }
  ]
 }

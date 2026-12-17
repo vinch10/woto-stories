@@ -242,20 +242,23 @@
     "page": "https://www.woto.be/professional/2c8f7c17-8ee6-4a02-b43d-f35698782b78",
     "logo": "assets/logos/iacono.png",
     "logo_box": "170x170",
-    "note": "nouveau garage repéré au scan du 17/12 8h12 (6 fiches) ; logo Woto (R sur fond rouge, sans nom)"
+    "note": "nouveau garage repéré au scan du 17/12 8h12 (6 fiches) ; logo Woto (R sur fond rouge, sans nom)",
+    "fb_tag_note": "page Facebook introuvable au 17/12 dans les suggestions de tag Meta : pas de tag"
   },
   "fds-motor": {
     "name": "FDS Motor",
     "page": "https://www.woto.be/professional/fds-motor",
     "logo": "assets/logos/fds-motor.png",
     "logo_box": "480x166",
-    "note": "nouveau garage repéré au scan du 17/12 8h12 (15 fiches) ; logo recadré sur silhouette + nom"
+    "note": "nouveau garage repéré au scan du 17/12 8h12 (15 fiches) ; logo recadré sur silhouette + nom",
+    "fb_tag_note": "page Facebook introuvable au 17/12 dans les suggestions de tag Meta : pas de tag"
   },
   "gores-pneus-cars": {
     "name": "Gores Pneus Cars",
     "page": "https://www.woto.be/professional/gores-pneus-cars",
     "logo": "assets/logos/gores-pneus-cars.png",
     "logo_box": "520x141",
-    "note": "nouveau garage repéré au scan du 17/12 8h12 (5 fiches) ; logo = affiche, recadré sur le bandeau M.GORES (sans téléphones)"
+    "note": "nouveau garage repéré au scan du 17/12 8h12 (5 fiches) ; logo = affiche, recadré sur le bandeau M.GORES (sans téléphones)",
+    "fb_tag_note": "page Facebook introuvable au 17/12 dans les suggestions de tag Meta : pas de tag"
   }
 }
