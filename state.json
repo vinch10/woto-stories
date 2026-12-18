@@ -3013,6 +3013,106 @@
    "boucle": true,
    "visuel": "stories/2026-12-18/woto-gls-21h00.jpg",
    "note": "rotation des garages, passage du 17/12 8h12 ; rotation : seule fiche Wasmuel sans 2e prix, repasse en boucle (vue le 16/12) ; même visuel que le 16/12, prix inchangé ; programmé FB+IG avec sticker « Voir l'annonce → » le 17/12 (passage 8h12), vérifié dans Contenu > Stories > Planifié"
+  },
+  {
+   "slot": "2026-12-19T07:30",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/audi/q5/8ab589cb-30e2-4fc6-9800-a973f37d9bb0",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 39890,
+   "modele": "Audi Q5",
+   "boucle": true
+  },
+  {
+   "slot": "2026-12-19T09:00",
+   "garage": "sabanauto-quaregnon",
+   "listing": "https://www.woto.be/listings/dacia/duster/157348c2-1fed-4958-bb0f-6308f3f64c22",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 12490,
+   "modele": "Dacia Duster",
+   "boucle": false
+  },
+  {
+   "slot": "2026-12-19T10:30",
+   "garage": "luxury-cars-center-by-alfonso",
+   "listing": "https://www.woto.be/utilitaires/renault/trafic-vip-tva-deductible/570b2d97-a660-4709-9988-cdc81eb4b605",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 50000,
+   "modele": "Renault Trafic",
+   "boucle": true
+  },
+  {
+   "slot": "2026-12-19T12:00",
+   "garage": "cardoen-mons",
+   "listing": "https://www.woto.be/listings/citroen/berlingo/ec16c17f-ee65-4a1a-b9c9-577eead49621",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 15000,
+   "modele": "Citroën Berlingo",
+   "boucle": true
+  },
+  {
+   "slot": "2026-12-19T13:30",
+   "garage": "garage-des-chaufours",
+   "listing": "https://www.woto.be/listings/seat/arosa/2ef9cd6e-7a08-4ada-a05b-8b6651665f64",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 3999,
+   "modele": "SEAT Arosa",
+   "boucle": true
+  },
+  {
+   "slot": "2026-12-19T15:00",
+   "garage": "ppauto",
+   "listing": "https://www.woto.be/listings/renault/clio/f85516fa-f766-4df4-8424-a2051c5919b2",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 6999,
+   "modele": "Renault Clio",
+   "boucle": true
+  },
+  {
+   "slot": "2026-12-19T16:30",
+   "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+   "listing": "https://www.woto.be/listings/audi/q3/0ad74320-c40b-44bd-bcaa-e3a32c573806",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 12990,
+   "modele": "Audi Q3",
+   "boucle": false
+  },
+  {
+   "slot": "2026-12-19T18:00",
+   "garage": "dsh-cars",
+   "listing": "https://www.woto.be/listings/audi/a5/b6d29d0c-7e67-4966-a948-b33b384e29e0",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 35490,
+   "modele": "Audi A5",
+   "boucle": true
+  },
+  {
+   "slot": "2026-12-19T19:30",
+   "garage": "mc-cars",
+   "listing": "https://www.woto.be/listings/suzuki/alto/b6399188-10ff-4ebb-b591-f932b146b36e",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 2850,
+   "modele": "Suzuki Alto",
+   "boucle": true
+  },
+  {
+   "slot": "2026-12-19T21:00",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/audi/q3/229acc74-f14a-42a2-b14a-38092153c117",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 25990,
+   "modele": "Audi Q3",
+   "boucle": false
   }
  ]
 }
