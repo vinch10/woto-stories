@@ -3026,13 +3026,13 @@
   },
   {
    "slot": "2026-12-19T09:00",
-   "garage": "sabanauto-quaregnon",
-   "listing": "https://www.woto.be/listings/dacia/duster/157348c2-1fed-4958-bb0f-6308f3f64c22",
+   "garage": "mons-automobiles",
+   "listing": "https://www.woto.be/listings/mercedes-benz/glc-250/3432b590-762f-40ad-b20a-313cf8d1766f",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 12490,
-   "modele": "Dacia Duster",
-   "boucle": false
+   "prix": 26499,
+   "modele": "Mercedes GLC 250 d",
+   "boucle": true
   },
   {
    "slot": "2026-12-19T10:30",
