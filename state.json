@@ -3107,12 +3107,12 @@
   {
    "slot": "2026-12-19T21:00",
    "garage": "salaz-motors",
-   "listing": "https://www.woto.be/listings/audi/q3/229acc74-f14a-42a2-b14a-38092153c117",
+   "listing": "https://www.woto.be/listings/audi/rs-q3/6f74472a-582e-4b6d-b286-5b0829dee00a",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 25990,
-   "modele": "Audi Q3",
-   "boucle": false
+   "prix": 21490,
+   "modele": "Audi RS Q3",
+   "boucle": true
   }
  ]
 }
