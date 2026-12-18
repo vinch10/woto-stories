@@ -2,35 +2,38 @@
 
 Mis à jour à chaque passage. Heures de Bruxelles. Sur chaque story, Facebook et Instagram : sticker « Voir l'annonce → ».
 
-## Jeudi 17 décembre
-
-Sorties : 7h30 Kia Sportage, 9h00 Toyota Yaris, 10h30 Suzuki Wagon R, 12h00 Volkswagen Taigo, 13h30 BMW 520e. À venir (programmées FB+IG avec sticker, recontrôlées au passage du 17/12 14h12 dans Contenu > Stories > Planifié ; toutes au stock, prix inchangés au scan) :
-
-| 15h00 | 16h30 | 18h00 | 19h30 | 21h00 |
-|---|---|---|---|---|
-| <img src="stories/2026-12-17/woto-partner-15h00.jpg" width="160"> | <img src="stories/2026-12-17/woto-berlingo-16h30.jpg" width="160"> | <img src="stories/2026-12-17/woto-m3-18h00.jpg" width="160"> | <img src="stories/2026-12-17/woto-x3-19h30.jpg" width="160"> | <img src="stories/2026-12-17/woto-c3-aircross-21h00.jpg" width="160"> |
-| Peugeot Partner, Officina M Basta | Citroën Berlingo, Grs Auto | BMW M3, BCS Franzese | BMW X3, Garage Privé Wavre | Citroën C3 Aircross, Niya Cars |
-
-Suite des garages du 17/12 : Kia, DSH, MC Cars, Salaz, Mons, Officina, Grs, BCS, Garage Privé, Niya — 10 garages différents.
-
 ## Vendredi 18 décembre
 
-Programmées FB+IG avec sticker (passage du 17/12 8h12, chaque créneau vérifié deux fois, Facebook et Instagram, dans Contenu > Stories > Planifié) :
+Sortie : 7h30 Kia EV4. À venir (programmées FB+IG avec sticker, recontrôlées au passage du 18/12 8h12 dans Contenu > Stories > Planifié) :
 
-| 7h30 | 9h00 | 10h30 | 12h00 | 13h30 |
-|---|---|---|---|---|
-| <img src="stories/2026-12-18/woto-ev4-7h30.jpg" width="160"> | <img src="stories/2026-12-18/woto-mustang-9h00.jpg" width="160"> | <img src="stories/2026-12-18/woto-corsa-10h30.jpg" width="160"> | <img src="stories/2026-12-18/woto-vitara-12h00.jpg" width="160"> | <img src="stories/2026-12-18/woto-tiguan-13h30.jpg" width="160"> |
-| Kia EV4, Kia - La Louvière Motors | Ford Mustang GT, Garage Iacono Rosario | Opel Corsa, FDS Motor | Suzuki Vitara, Gores Pneus Cars | Volkswagen Tiguan, Cars To Sale |
+| 9h00 | 10h30 | 12h00 | 13h30 |
+|---|---|---|---|
+| <img src="stories/2026-12-18/woto-mustang-9h00.jpg" width="160"> | <img src="stories/2026-12-18/woto-corsa-10h30.jpg" width="160"> | <img src="stories/2026-12-18/woto-vitara-12h00.jpg" width="160"> | <img src="stories/2026-12-18/woto-tiguan-13h30.jpg" width="160"> |
+| Ford Mustang GT, Garage Iacono Rosario | Opel Corsa, FDS Motor | Suzuki Vitara, Gores Pneus Cars | Volkswagen Tiguan, Cars To Sale |
 
 | 15h00 | 16h30 | 18h00 | 19h30 | 21h00 |
 |---|---|---|---|---|
 | <img src="stories/2026-12-18/woto-c-max-15h00.jpg" width="160"> | <img src="stories/2026-12-18/woto-500l-16h30.jpg" width="160"> | <img src="stories/2026-12-18/woto-sportage-18h00.jpg" width="160"> | <img src="stories/2026-12-18/woto-sandero-19h30.jpg" width="160"> | <img src="stories/2026-12-18/woto-gls-21h00.jpg" width="160"> |
-| Ford C-Max, Wattiez Motors | Fiat 500L, Dolce&Cars | Kia Sportage, Safety Motors | Dacia Sandero, Auto Vedette & Fils | Mercedes GLS 350 d, Mercedes-Center Wasmuel |
+| Ford C-Max, Wattiez Motors | Fiat 500L, Dolce&Cars | Kia Sportage, Safety Motors | Dacia Sandero, Auto Vedette & Fils — **fiche passée « vendue » au scan du 18/12** | Mercedes GLS 350 d, Mercedes-Center Wasmuel |
 
-Suite des garages du 18/12 : Kia, Iacono, FDS, Gores, Cars To Sale, Wattiez, Dolce&Cars, Safety, Auto Vedette, Wasmuel — 10 garages différents, Kia au premier créneau, aucun garage deux fois de suite (17/12 21h00 Niya → 18/12 7h30 Kia). Les trois nouveaux garages passent en tête du tour. Jamais montrées : Mustang, Corsa, Vitara, Tiguan, C-Max, 500L, Sportage, Sandero. En boucle : Kia EV4 (vue le 16/11), Mercedes GLS (16/12 : seule fiche Wasmuel sans second prix).
+Suite des garages du 18/12 : Kia, Iacono, FDS, Gores, Cars To Sale, Wattiez, Dolce&Cars, Safety, Auto Vedette, Wasmuel — 10 garages différents.
 
-Passage du 17/12 8h12 : scan 599 fiches (25 en erreur : motos sans données structurées), 34 garages pros avec stock. Nouveaux garages : Garage Iacono Rosario (6 fiches), FDS Motor (15) et Gores Pneus Cars (5), ajoutés à `garages.json` avec leur logo recadré (Gores : affiche, bandeau M.GORES gardé sans les téléphones). Contrôle Meta : 7h30 du 17/12 sorti, 9h00 à 21h00 planifiés FB+IG ; aucun doublon avec les publications des 7 prochains jours, aucune violation de rotation, rien à rattraper. Sautés ce tour-ci : SabanAuto (toutes les photos serrées, voiture coupée ; une fiche Qashqai montre des photos d'autres garages), DBDS (sa seule voiture, la Clio, n'a que des photos en portrait, inutilisables dans le gabarit), et les garages sans logo (Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Imperial Motors, Autobedrijf D&B, DMK And Cars, auto bergen, Meticulous car care, Auto 06 Quaregnon). Écartées : SEAT Ibiza FDS (prix 14 490 € dans la description, 13 990 € sur la fiche), BMW 318i SabanAuto (108 000 km dans la description, 107 000 sur la fiche), Dacia Duster FDS et Volvo V60 Safety (photos bord à bord, voiture coupée).
+## Samedi 19 décembre
 
-Passage du 17/12 14h12 : scan 599 fiches (25 en erreur), 34 garages pros, aucun nouveau garage. Meta : 7h30 à 13h30 du 17/12 sortis, 15h00 à 21h00 du 17/12 et les 10 créneaux du 18/12 planifiés FB+IG. Aucun doublon avec les publications des 7 prochains jours (dont celles du 19/12), aucune violation de rotation, rien à rattraper, rien à programmer.
+Programmées FB+IG avec sticker (passage du 18/12 8h12, les 20 entrées vérifiées dans Contenu > Stories > Planifié) :
+
+| 7h30 | 9h00 | 10h30 | 12h00 | 13h30 |
+|---|---|---|---|---|
+| <img src="stories/2026-12-19/woto-q5-7h30.jpg" width="160"> | <img src="stories/2026-12-19/woto-glc-9h00.jpg" width="160"> | <img src="stories/2026-12-19/woto-trafic-10h30.jpg" width="160"> | <img src="stories/2026-12-19/woto-berlingo-12h00.jpg" width="160"> | <img src="stories/2026-12-19/woto-arosa-13h30.jpg" width="160"> |
+| Audi Q5, Kia - La Louvière Motors | Mercedes GLC 250 d, Mons Automobiles | Renault Trafic, Luxury Cars Center | Citroën Berlingo, Cardoen Mons | SEAT Arosa, Garage des Chaufours |
+
+| 15h00 | 16h30 | 18h00 | 19h30 | 21h00 |
+|---|---|---|---|---|
+| <img src="stories/2026-12-19/woto-clio-15h00.jpg" width="160"> | <img src="stories/2026-12-19/woto-q3-16h30.jpg" width="160"> | <img src="stories/2026-12-19/woto-a5-18h00.jpg" width="160"> | <img src="stories/2026-12-19/woto-alto-19h30.jpg" width="160"> | <img src="stories/2026-12-19/woto-rs-q3-21h00.jpg" width="160"> |
+| Renault Clio, PP Auto | Audi Q3, Siyam Cars | Audi A5, DSH Cars | Suzuki Alto, MC Cars | Audi RS Q3, Salaz Motors |
+
+Suite des garages du 19/12 : Kia, Mons, Luxury, Cardoen, Chaufours, PP Auto, Siyam, DSH, MC Cars, Salaz — 10 garages différents, Kia au premier créneau, aucun garage deux fois de suite (18/12 21h00 Wasmuel → 19/12 7h30 Kia). Ordre du tour : les garages dont la dernière story est la plus ancienne. Jamais montrée : Audi Q3 Siyam. En boucle : toutes les autres (garages sans voiture jamais montrée et valable).
+
+Passage du 18/12 8h12 : scan 594 fiches (25 en erreur), 34 garages pros avec stock, aucun nouveau garage. Meta : 7h30 du 18/12 sorti, 9h00 à 21h00 planifiés FB+IG ; aucun doublon avec les publications des 7 prochains jours, aucune violation de rotation, rien à rattraper. **Dacia Sandero de 19h30 (18/12, Auto Vedette) : fiche passée « vendue » au scan, story laissée en place, à toi de voir.** Sautés ce tour-ci : SabanAuto (toutes les premières photos serrées, voiture coupée ; une fiche Qashqai montre une Note dans un autre showroom), DBDS (seule voiture, photos en portrait), et les garages sans logo (Garage AJM Bosch Frameries, Piscina, Imperial Motors, Autobedrijf D&B, DMK And Cars, auto bergen, Meticulous car care, Anka motors). Écartées : Mercedes CLA 180 et toutes les fiches jamais montrées de Chaufours (second prix « pour professionnels » dans la description), Audi Q3/Q5, Tiguan, Octavia Salaz (photos « bientôt disponible » ou d'un autre garage), Mini, Golf, Auris, Q2 Salaz (« marchand / export »), Ford Fiesta et BMW X1 Mons (photos d'autres garages), Kia Sportage SabanAuto (104 000 km dans la description, 83 000 sur la fiche), Alfa Giulia Luxury (2 499 €, 1 km : données incohérentes).
 
 Règles : [RULES.md](RULES.md)
