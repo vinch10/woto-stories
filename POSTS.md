@@ -5,7 +5,7 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Vendredi 18 décembre
 
-7h30 sorti. Restent 12h15, 17h, 19h30 et 21h30 (programmés FB + IG au nouveau format, revérifiés dans l'onglet Programmé le 18/12 à 9h50 ; toutes au stock au même prix au scan du 18/12 9h55). Nouveau tour de rotation, garages dont la dernière publication est la plus ancienne : Mercedes-Center Wasmuel, PP Auto, Wattiez Motors, Garage des Chaufours, Luxury Cars Center. Garages sans logo sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Anka motors. Wattiez : Alfa MiTo écartée (aucune photo avec la voiture entière), remplacée par la Leon.
+7h30 sorti. Restent 12h15, 17h, 19h30 et 21h30 (programmés FB + IG au nouveau format, revérifiés dans l'onglet Programmé le 18/12 à 15h55 ; toutes au stock au même prix au scan du 18/12 15h53). Nouveau tour de rotation, garages dont la dernière publication est la plus ancienne : Mercedes-Center Wasmuel, PP Auto, Wattiez Motors, Garage des Chaufours, Luxury Cars Center. Garages sans logo sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Anka motors. Wattiez : Alfa MiTo écartée (aucune photo avec la voiture entière), remplacée par la Leon.
 
 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|
