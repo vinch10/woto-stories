@@ -2008,48 +2008,100 @@
    "garage": "kia-la-louvire-motors",
    "listing": "https://www.woto.be/listings/kia/xceed/46cfcf20-10fa-4d26-934c-8cc5940774b5",
    "modele": "Kia XCeed 1.5 T-GDi Pulse DCT",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 23890,
    "note": "rotation des garages, passage du 18/12 9h47",
-   "boucle": true
+   "boucle": true,
+   "tag": "ok",
+   "tag_page": "KIA Motors La Louvière (1,3 K followers, logo identique)",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel": "posts/2026-12-20/woto-kia-xceed-7h30-fb.jpg",
+   "visuels": [
+    "posts/2026-12-20/woto-kia-xceed-7h30-fb.jpg",
+    "posts/2026-12-20/woto-kia-xceed-7h30-ig.jpg"
+   ],
+   "programme": "18/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé",
+   "like": "non fait (lien de la page non noté dans garages.json, à faire au prochain passage)"
   },
   {
    "slot": "2026-12-20T12:15",
    "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
    "listing": "https://www.woto.be/listings/toyota/c-hr/446ba24a-8702-4b6d-9b90-04b442f4da8d",
    "modele": "Toyota C-HR Hybrid 2.0 GR Sport",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 21790,
-   "note": "rotation des garages, passage du 18/12 9h47"
+   "note": "rotation des garages, passage du 18/12 9h47",
+   "tag": "ok",
+   "tag_page": "Siyam-Cars (7 K followers)",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel": "posts/2026-12-20/woto-toyota-c-hr-12h15-fb.jpg",
+   "visuels": [
+    "posts/2026-12-20/woto-toyota-c-hr-12h15-fb.jpg",
+    "posts/2026-12-20/woto-toyota-c-hr-12h15-ig.jpg"
+   ],
+   "programme": "18/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
   },
   {
    "slot": "2026-12-20T17:00",
    "garage": "124ae3d7-dc48-4b11-ad60-4ff75f865af8",
    "listing": "https://www.woto.be/listings/renault/clio/b99ccebc-1ea7-452b-96b2-51fc70ea5568",
    "modele": "Renault Clio V 1.0 TCe 90 Zen",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 11990,
    "note": "rotation des garages, passage du 18/12 9h47",
-   "boucle": true
+   "boucle": true,
+   "tag": "aucun",
+   "tag_page": "aucune page DBDS dans les suggestions de tag (18/12) : nom en texte simple",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel": "posts/2026-12-20/woto-renault-clio-17h-fb.jpg",
+   "visuels": [
+    "posts/2026-12-20/woto-renault-clio-17h-fb.jpg",
+    "posts/2026-12-20/woto-renault-clio-17h-ig.jpg"
+   ],
+   "programme": "18/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
   },
   {
    "slot": "2026-12-20T19:30",
    "garage": "sabanauto-quaregnon",
    "listing": "https://www.woto.be/listings/citroen/c3-aircross/9bc823a6-728c-4fbb-8268-03ae1307c379",
    "modele": "Citroën C3 Aircross 1.5 BlueHDi Shine",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 6950,
-   "note": "rotation des garages, passage du 18/12 9h47 ; jamais montrée ; BMW 318i écartée (108 000 km dans la description contre 107 000 sur la fiche), Audi A5 et autres écartées (aucune photo avec la voiture entière) ; la description annonce 6 950 € prix marchand/export et 7 950 € avec contrôle technique et garantie : prix de la fiche affiché"
+   "note": "rotation des garages, passage du 18/12 9h47 ; jamais montrée ; BMW 318i écartée (108 000 km dans la description contre 107 000 sur la fiche), Audi A5 et autres écartées (aucune photo avec la voiture entière) ; la description annonce 6 950 € prix marchand/export et 7 950 € avec contrôle technique et garantie : prix de la fiche affiché",
+   "tag": "aucun",
+   "tag_page": "aucune page SabanAuto dans les suggestions de tag (18/12) : nom en texte simple",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel": "posts/2026-12-20/woto-citroen-c3-aircross-19h30-fb.jpg",
+   "visuels": [
+    "posts/2026-12-20/woto-citroen-c3-aircross-19h30-fb.jpg",
+    "posts/2026-12-20/woto-citroen-c3-aircross-19h30-ig.jpg"
+   ],
+   "programme": "18/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
   },
   {
    "slot": "2026-12-20T21:30",
    "garage": "cardoen-mons",
    "listing": "https://www.woto.be/listings/kia/sportage/f954aa9c-234e-4ca1-96a2-c5c9039f8ac5",
    "modele": "Kia Sportage 1.7 CRDi 2WD",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 12999,
    "note": "rotation des garages, passage du 18/12 9h47",
-   "boucle": true
+   "boucle": true,
+   "tag": "ok",
+   "tag_page": "Cardoen Gangai Mons (1,9 K followers, logo identique)",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel": "posts/2026-12-20/woto-kia-sportage-21h30-fb.jpg",
+   "visuels": [
+    "posts/2026-12-20/woto-kia-sportage-21h30-fb.jpg",
+    "posts/2026-12-20/woto-kia-sportage-21h30-ig.jpg"
+   ],
+   "programme": "18/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé",
+   "like": "non fait (lien de la page non noté dans garages.json, à faire au prochain passage)"
   }
  ]
 }
