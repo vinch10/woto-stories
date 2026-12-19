@@ -4,17 +4,17 @@ Mis à jour à chaque passage. Heures de Bruxelles. Sur chaque story, Facebook e
 
 ## Samedi 19 décembre
 
-Sorties : 7h30 Audi Q5 (Kia - La Louvière Motors), 9h00 Mercedes GLC 250 d (Mons Automobiles). À venir (programmées FB+IG avec sticker, recontrôlées au passage du 19/12 8h12 dans Contenu > Stories > Planifié) :
+Sortie : 7h30 Audi Q5 (Kia - La Louvière Motors). À venir (programmées FB+IG avec sticker, recontrôlées au passage du 19/12 8h12 dans Contenu > Stories > Planifié) :
 
-| 10h30 | 12h00 | 13h30 | 15h00 | 16h30 |
+| 9h00 | 10h30 | 12h00 | 13h30 | 15h00 |
 |---|---|---|---|---|
-| <img src="stories/2026-12-19/woto-trafic-10h30.jpg" width="160"> | <img src="stories/2026-12-19/woto-berlingo-12h00.jpg" width="160"> | <img src="stories/2026-12-19/woto-arosa-13h30.jpg" width="160"> | <img src="stories/2026-12-19/woto-clio-15h00.jpg" width="160"> | <img src="stories/2026-12-19/woto-q3-16h30.jpg" width="160"> |
-| Renault Trafic, Luxury Cars Center | Citroën Berlingo, Cardoen Mons | SEAT Arosa, Garage des Chaufours | Renault Clio, PP Auto | Audi Q3, Siyam Cars |
+| <img src="stories/2026-12-19/woto-glc-9h00.jpg" width="160"> | <img src="stories/2026-12-19/woto-trafic-10h30.jpg" width="160"> | <img src="stories/2026-12-19/woto-berlingo-12h00.jpg" width="160"> | <img src="stories/2026-12-19/woto-arosa-13h30.jpg" width="160"> | <img src="stories/2026-12-19/woto-clio-15h00.jpg" width="160"> |
+| Mercedes GLC 250 d, Mons Automobiles | Renault Trafic, Luxury Cars Center | Citroën Berlingo, Cardoen Mons | SEAT Arosa, Garage des Chaufours | Renault Clio, PP Auto |
 
-| 18h00 | 19h30 | 21h00 |
-|---|---|---|
-| <img src="stories/2026-12-19/woto-a5-18h00.jpg" width="160"> | <img src="stories/2026-12-19/woto-alto-19h30.jpg" width="160"> | <img src="stories/2026-12-19/woto-rs-q3-21h00.jpg" width="160"> |
-| Audi A5, DSH Cars | Suzuki Alto, MC Cars | Audi RS Q3, Salaz Motors |
+| 16h30 | 18h00 | 19h30 | 21h00 |
+|---|---|---|---|
+| <img src="stories/2026-12-19/woto-q3-16h30.jpg" width="160"> | <img src="stories/2026-12-19/woto-a5-18h00.jpg" width="160"> | <img src="stories/2026-12-19/woto-alto-19h30.jpg" width="160"> | <img src="stories/2026-12-19/woto-rs-q3-21h00.jpg" width="160"> |
+| Audi Q3, Siyam Cars | Audi A5, DSH Cars | Suzuki Alto, MC Cars | Audi RS Q3, Salaz Motors |
 
 Suite des garages du 19/12 : Kia, Mons, Luxury, Cardoen, Chaufours, PP Auto, Siyam, DSH, MC Cars, Salaz — 10 garages différents.
 
