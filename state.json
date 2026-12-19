@@ -3141,12 +3141,12 @@
    "garage": "officina-m-basta",
    "listing": "https://www.woto.be/listings/peugeot/partner/8d360a06-94e2-45d2-8774-95354c8b15bb",
    "channel": "meta_sticker",
-   "status": "programme_fb_ig",
+   "status": "supprime_doublon",
    "prix": 2390,
    "modele": "Peugeot Partner",
    "boucle": true,
    "visuel": "stories/2026-12-20/woto-partner-9h00.jpg",
-   "note": "rotation des garages, passage du 19/12 8h12 ; en boucle (Officina n'a que 2 voitures, toutes vues < 7 j ; Tourneo Connect écarté : aucune photo avec la voiture entière) ; même visuel que le 17/12, prix inchangé ; programmé FB+IG avec sticker « Voir l'annonce → » le 19/12 (passage 8h12), vérifié dans Contenu > Stories > Planifié"
+   "note": "rotation des garages, passage du 19/12 8h12 ; en boucle (Officina n'a que 2 voitures, toutes vues < 7 j ; Tourneo Connect écarté : aucune photo avec la voiture entière) ; même visuel que le 17/12, prix inchangé ; programmé FB+IG avec sticker « Voir l'annonce → » le 19/12 (passage 8h12), vérifié dans Contenu > Stories > Planifié | supprimé FB+IG le 19/12 14h30 : doublon avec la publication du 21/12 19h30"
   },
   {
    "slot": "2026-12-20T10:30",
