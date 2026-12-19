@@ -3243,6 +3243,18 @@
    "boucle": false,
    "visuel": "stories/2026-12-20/woto-focus-21h00.jpg",
    "note": "rotation des garages, passage du 19/12 8h12 ; photo 1 ; programmé FB+IG avec sticker « Voir l'annonce → » le 19/12 (passage 8h12), vérifié dans Contenu > Stories > Planifié"
+  },
+  {
+   "slot": "2026-12-20T09:00",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/alfa-romeo/mito/25ccce31-2ad0-481e-91f3-711eba327c33",
+   "channel": "story_fb_ig",
+   "status": "reserve",
+   "prix": 6999,
+   "modele": "Alfa Romeo MiTo",
+   "boucle": false,
+   "visuel": "stories/2026-12-20/woto-mito-9h00.jpg",
+   "note": "remplace le Peugeot Partner (Officina), pris par les publications le 21/12 19h30"
   }
  ]
 }
