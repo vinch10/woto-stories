@@ -3139,14 +3139,14 @@
   {
    "slot": "2026-12-20T09:00",
    "garage": "officina-m-basta",
-   "listing": "https://www.woto.be/listings/ford/tourneo-connect/43caa40f-47b9-4893-81f9-0515437abf73",
+   "listing": "https://www.woto.be/listings/peugeot/partner/8d360a06-94e2-45d2-8774-95354c8b15bb",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 12950,
-   "modele": "Ford Tourneo Connect",
+   "prix": 2390,
+   "modele": "Peugeot Partner",
    "boucle": true,
-   "visuel": "stories/2026-12-20/woto-tourneo-connect-9h00.jpg",
-   "note": "rotation des garages, passage du 19/12 8h12 ; photo 1"
+   "visuel": "stories/2026-12-20/woto-partner-9h00.jpg",
+   "note": "rotation des garages, passage du 19/12 8h12 ; en boucle (Officina n'a que 2 voitures, toutes vues < 7 j ; Tourneo Connect écarté : aucune photo avec la voiture entière) ; même visuel que le 17/12, prix inchangé"
   },
   {
    "slot": "2026-12-20T10:30",
@@ -3158,7 +3158,7 @@
    "modele": "Hyundai Tucson",
    "boucle": true,
    "visuel": "stories/2026-12-20/woto-tucson-10h30.jpg",
-   "note": "rotation des garages, passage du 19/12 8h12 ; photo 3"
+   "note": "rotation des garages, passage du 19/12 8h12 ; photo 1"
   },
   {
    "slot": "2026-12-20T12:00",
@@ -3206,19 +3206,19 @@
    "modele": "Fiat Tipo Cross",
    "boucle": false,
    "visuel": "stories/2026-12-20/woto-tipo-16h30.jpg",
-   "note": "rotation des garages, passage du 19/12 8h12 ; photo 3"
+   "note": "rotation des garages, passage du 19/12 8h12 ; photo 2"
   },
   {
    "slot": "2026-12-20T18:00",
    "garage": "fds-motor",
-   "listing": "https://www.woto.be/listings/audi/a6/849e27db-b869-46c8-949c-655f18e660b0",
+   "listing": "https://www.woto.be/listings/volkswagen/polo/8f6b15ef-e15b-4c4f-b873-a497b3a75999",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 11990,
-   "modele": "Audi A6",
+   "prix": 6990,
+   "modele": "Volkswagen Polo",
    "boucle": false,
-   "visuel": "stories/2026-12-20/woto-a6-18h00.jpg",
-   "note": "rotation des garages, passage du 19/12 8h12 ; photo 1"
+   "visuel": "stories/2026-12-20/woto-polo-18h00.jpg",
+   "note": "rotation des garages, passage du 19/12 8h12 ; jamais montrée ; photo 2 (Audi A6 écartée : toit coupé ou voiture coupée sur toutes les photos)"
   },
   {
    "slot": "2026-12-20T19:30",
