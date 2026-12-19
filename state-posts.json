@@ -2117,40 +2117,60 @@
    "garage": "bcs-franzese",
    "listing": "https://www.woto.be/listings/bmw/m3/996f8af3-f61f-4ba0-9e05-496f37ccad07",
    "modele": "BMW M3 Competition xDrive",
-   "status": "reserve",
-   "boucle": true
+   "status": "visuels_prets_non_programme",
+   "boucle": true,
+   "prix": 73990,
+   "visuel_fb": "posts/2026-12-21/woto-bmw-m3-7h30-fb.jpg",
+   "visuel_ig": "posts/2026-12-21/woto-bmw-m3-7h30-ig.jpg",
+   "note": "rotation des garages, passage du 19/12 9h47 ; photo 1"
   },
   {
    "slot": "2026-12-21T12:15",
    "garage": "auto-vedette-fils-srl",
    "listing": "https://www.woto.be/listings/volkswagen/golf-sportsvan/fdb3f9d3-8f7d-4d4d-b405-d01e721f2f07",
    "modele": "Volkswagen Golf Sportsvan 1.0 TSI Highline",
-   "status": "reserve",
-   "boucle": true
+   "status": "visuels_prets_non_programme",
+   "boucle": true,
+   "prix": 11990,
+   "visuel_fb": "posts/2026-12-21/woto-vw-golf-sportsvan-12h15-fb.jpg",
+   "visuel_ig": "posts/2026-12-21/woto-vw-golf-sportsvan-12h15-ig.jpg",
+   "note": "rotation des garages, passage du 19/12 9h47 ; photo 4 (la 1re a un bandeau texte)"
   },
   {
    "slot": "2026-12-21T17:00",
    "garage": "grs-auto-srl",
    "listing": "https://www.woto.be/listings/ds-automobiles/ds-3-crossback/0be33b0c-df32-4ae6-bd27-9c72016a3ff9",
    "modele": "DS 3 Crossback Bastille",
-   "status": "reserve",
-   "boucle": true
+   "status": "visuels_prets_non_programme",
+   "boucle": true,
+   "prix": 13390,
+   "visuel_fb": "posts/2026-12-21/woto-ds-3-crossback-17h-fb.jpg",
+   "visuel_ig": "posts/2026-12-21/woto-ds-3-crossback-17h-ig.jpg",
+   "note": "rotation des garages, passage du 19/12 9h47 ; photo 1"
   },
   {
    "slot": "2026-12-21T19:30",
    "garage": "officina-m-basta",
    "listing": "https://www.woto.be/listings/peugeot/partner/8d360a06-94e2-45d2-8774-95354c8b15bb",
    "modele": "Peugeot Partner",
-   "status": "reserve",
-   "boucle": true
+   "status": "visuels_prets_non_programme",
+   "boucle": true,
+   "prix": 2390,
+   "visuel_fb": "posts/2026-12-21/woto-peugeot-partner-19h30-fb.jpg",
+   "visuel_ig": "posts/2026-12-21/woto-peugeot-partner-19h30-ig.jpg",
+   "note": "rotation des garages, passage du 19/12 9h47 ; photo 1, vfocus 0.6 ; Ford Tourneo Connect (apparition plus ancienne) écartée : aucune photo avec la voiture entière"
   },
   {
    "slot": "2026-12-21T21:30",
    "garage": "mc-cars",
    "listing": "https://www.woto.be/listings/citroen/c3/60fff0f3-129b-4362-93ca-2243dd536d8a",
    "modele": "Citroën C3 1.2",
-   "status": "reserve",
-   "boucle": true
+   "status": "visuels_prets_non_programme",
+   "boucle": true,
+   "prix": 3750,
+   "visuel_fb": "posts/2026-12-21/woto-citroen-c3-21h30-fb.jpg",
+   "visuel_ig": "posts/2026-12-21/woto-citroen-c3-21h30-ig.jpg",
+   "note": "rotation des garages, passage du 19/12 9h47 ; photo 2"
   }
  ]
 }
