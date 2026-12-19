@@ -64,7 +64,8 @@
     "page": "https://app.woto.be/professional/bcs-franzese",
     "logo": "assets/logos/bcs-franzese.png",
     "logo_box": "840x350",
-    "fb_page": "BCS Franzese Automobile (7,3 K followers, logo identique)"
+    "fb_page": "BCS Franzese Automobile (7,3 K followers, logo identique)",
+    "fb_like_note": "like non fait le 19/12 : Chrome connecté au profil personnel, pas à la page Woto"
   },
   "auto-vedette-fils-srl": {
     "name": "Auto Vedette & Fils",
