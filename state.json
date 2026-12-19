@@ -3123,6 +3123,126 @@
    "modele": "Audi RS Q3",
    "boucle": true,
    "visuel": "stories/2026-12-19/woto-rs-q3-21h00.jpg"
+  },
+  {
+   "slot": "2026-12-20T07:30",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/ceed-sw/12e624d5-22b5-4fd9-88ac-0452dad84220",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 22990,
+   "modele": "Kia Ceed SW",
+   "boucle": false,
+   "visuel": "stories/2026-12-20/woto-ceed-sw-7h30.jpg",
+   "note": "rotation des garages, passage du 19/12 8h12 ; photo 1"
+  },
+  {
+   "slot": "2026-12-20T09:00",
+   "garage": "officina-m-basta",
+   "listing": "https://www.woto.be/listings/ford/tourneo-connect/43caa40f-47b9-4893-81f9-0515437abf73",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 12950,
+   "modele": "Ford Tourneo Connect",
+   "boucle": true,
+   "visuel": "stories/2026-12-20/woto-tourneo-connect-9h00.jpg",
+   "note": "rotation des garages, passage du 19/12 8h12 ; photo 1"
+  },
+  {
+   "slot": "2026-12-20T10:30",
+   "garage": "grs-auto-srl",
+   "listing": "https://www.woto.be/listings/hyundai/tucson/0d784239-79b7-4896-8c2e-ac9570c27a30",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 16890,
+   "modele": "Hyundai Tucson",
+   "boucle": true,
+   "visuel": "stories/2026-12-20/woto-tucson-10h30.jpg",
+   "note": "rotation des garages, passage du 19/12 8h12 ; photo 3"
+  },
+  {
+   "slot": "2026-12-20T12:00",
+   "garage": "bcs-franzese",
+   "listing": "https://www.woto.be/listings/mercedes-benz/a-45-amg/c2cd5ab4-a5e3-41cb-828c-3c216c319e82",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 30990,
+   "modele": "Mercedes A 45 AMG",
+   "boucle": true,
+   "visuel": "stories/2026-12-20/woto-a45-12h00.jpg",
+   "note": "rotation des garages, passage du 19/12 8h12 ; photo 4"
+  },
+  {
+   "slot": "2026-12-20T13:30",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/mercedes-benz/c-200/f5ab3796-911b-4576-8f12-d94979281768",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 35500,
+   "modele": "Mercedes C 200 Coupé",
+   "boucle": false,
+   "visuel": "stories/2026-12-20/woto-c200-13h30.jpg",
+   "note": "rotation des garages, passage du 19/12 8h12 ; photo 2"
+  },
+  {
+   "slot": "2026-12-20T15:00",
+   "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+   "listing": "https://www.woto.be/listings/volkswagen/golf-variant/725721ae-07b3-4c63-9c75-6a7c5db11147",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 17299,
+   "modele": "Volkswagen Golf Variant",
+   "boucle": true,
+   "visuel": "stories/2026-12-20/woto-golf-15h00.jpg",
+   "note": "rotation des garages, passage du 19/12 8h12 ; photo 5"
+  },
+  {
+   "slot": "2026-12-20T16:30",
+   "garage": "2c8f7c17-8ee6-4a02-b43d-f35698782b78",
+   "listing": "https://www.woto.be/listings/fiat/tipo/3bc444ed-a8a8-4363-b4cb-68cd101eabbc",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 12500,
+   "modele": "Fiat Tipo Cross",
+   "boucle": false,
+   "visuel": "stories/2026-12-20/woto-tipo-16h30.jpg",
+   "note": "rotation des garages, passage du 19/12 8h12 ; photo 3"
+  },
+  {
+   "slot": "2026-12-20T18:00",
+   "garage": "fds-motor",
+   "listing": "https://www.woto.be/listings/audi/a6/849e27db-b869-46c8-949c-655f18e660b0",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 11990,
+   "modele": "Audi A6",
+   "boucle": false,
+   "visuel": "stories/2026-12-20/woto-a6-18h00.jpg",
+   "note": "rotation des garages, passage du 19/12 8h12 ; photo 1"
+  },
+  {
+   "slot": "2026-12-20T19:30",
+   "garage": "gores-pneus-cars",
+   "listing": "https://www.woto.be/listings/bmw/120/d8a3585e-d679-4deb-8938-fccfc705ba23",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 5990,
+   "modele": "BMW 120i Cabriolet",
+   "boucle": false,
+   "visuel": "stories/2026-12-20/woto-120i-19h30.jpg",
+   "note": "rotation des garages, passage du 19/12 8h12 ; photo 1"
+  },
+  {
+   "slot": "2026-12-20T21:00",
+   "garage": "492cd13f-2cff-4136-bf51-33af2631c1dd",
+   "listing": "https://www.woto.be/listings/ford/focus/09785a00-3021-4a23-b495-e11602aa1258",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 6400,
+   "modele": "Ford Focus",
+   "boucle": false,
+   "visuel": "stories/2026-12-20/woto-focus-21h00.jpg",
+   "note": "rotation des garages, passage du 19/12 8h12 ; photo 1"
   }
  ]
 }
