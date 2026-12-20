@@ -3283,14 +3283,14 @@
   {
    "slot": "2026-12-21T10:30",
    "garage": "safety-motors",
-   "listing": "https://www.woto.be/listings/mercedes-benz/glc-300/c97f84f1-0797-428f-b894-166a4290048e",
+   "listing": "https://www.woto.be/listings/skoda/octavia/e7401a70-beae-476c-8e06-d60efb9baf6e",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 25900,
-   "modele": "Mercedes GLC 300 de",
+   "prix": 8990,
+   "modele": "Škoda Octavia Break",
    "boucle": false,
-   "visuel": "stories/2026-12-21/woto-glc300-10h30.jpg",
-   "note": "rotation des garages, passage du 20/12 8h12 (lancé 10h40) ; photo 4"
+   "visuel": "stories/2026-12-21/woto-octavia-10h30.jpg",
+   "note": "rotation des garages, passage du 20/12 8h12 (lancé 10h40) ; photo 6, --photo-h 817 ; GLC 300 de écarté (aucune photo avec la voiture entière au format story), CLA 180 pris par les publications le 22/12"
   },
   {
    "slot": "2026-12-21T12:00",
@@ -3314,7 +3314,7 @@
    "modele": "Mercedes GLA 200 d",
    "boucle": true,
    "visuel": "stories/2026-12-21/woto-gla200-13h30.jpg",
-   "note": "rotation des garages, passage du 20/12 8h12 (lancé 10h40) ; photo 2"
+   "note": "rotation des garages, passage du 20/12 8h12 (lancé 10h40) ; photo 11, --photo-h 810"
   },
   {
    "slot": "2026-12-21T15:00",
@@ -3326,7 +3326,7 @@
    "modele": "Audi A8",
    "boucle": true,
    "visuel": "stories/2026-12-21/woto-a8-15h00.jpg",
-   "note": "rotation des garages, passage du 20/12 8h12 (lancé 10h40) ; photo 1"
+   "note": "rotation des garages, passage du 20/12 8h12 (lancé 10h40) ; photo 8, --photo-h 810"
   },
   {
    "slot": "2026-12-21T16:30",
