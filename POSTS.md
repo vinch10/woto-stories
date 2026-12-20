@@ -5,7 +5,7 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Dimanche 20 décembre
 
-7h30 sorti. Restent 12h15, 17h, 19h30 et 21h30 : programmés FB + IG au nouveau format (passage du 18/12 9h47), revérifiés dans l'onglet Programmé le 20/12 à 10h45, tous au stock au même prix au scan du 20/12. Rotation, garages dont la dernière publication est la plus ancienne : Kia - La Louvière Motors (règle du premier créneau libre), Siyam Cars, DBDS Automotive, SabanAuto Quaregnon, Cardoen Mons. Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Anka motors. SabanAuto : BMW 318i écartée (108 000 km dans la description, 107 000 sur la fiche), Audi A5 et autres écartées (aucune photo avec la voiture entière).
+7h30 et 12h15 sortis. Restent 17h, 19h30 et 21h30 : programmés FB + IG au nouveau format (passage du 18/12 9h47), revérifiés dans l'onglet Programmé le 20/12 à 16h50, tous au stock au même prix au scan du 20/12 16h50. Rotation, garages dont la dernière publication est la plus ancienne : Kia - La Louvière Motors (règle du premier créneau libre), Siyam Cars, DBDS Automotive, SabanAuto Quaregnon, Cardoen Mons. Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Anka motors. SabanAuto : BMW 318i écartée (108 000 km dans la description, 107 000 sur la fiche), Audi A5 et autres écartées (aucune photo avec la voiture entière).
 
 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|
@@ -14,7 +14,7 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Lundi 21 décembre
 
-Programmés FB + IG au nouveau format (passage du 19/12 9h47), revérifiés dans l'onglet Programmé le 20/12 à 10h45, tous au stock au même prix au scan du 20/12. Rotation, garages dont la dernière publication est la plus ancienne : BCS Franzese, Auto Vedette & Fils, Grs Auto, Officina M Basta, MC Cars (toutes leurs voitures déjà montrées : boucle). Garages sans logo toujours sautés (logo à fournir ; le scan leur attribue le logo d'un autre garage) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Anka motors. Écartées : Audi TTS (BCS, écart de kilométrage), Ford Tourneo Connect (Officina, aucune photo avec la voiture entière). Pages Kia La Louvière, Cardoen Mons, BCS Franzese et Mons Automobiles suivies par Woto (vérifié le 19/12 15h55).
+Programmés FB + IG au nouveau format (passage du 19/12 9h47), revérifiés dans l'onglet Programmé le 20/12 à 16h50, tous au stock au même prix au scan du 20/12 16h50. Rotation, garages dont la dernière publication est la plus ancienne : BCS Franzese, Auto Vedette & Fils, Grs Auto, Officina M Basta, MC Cars (toutes leurs voitures déjà montrées : boucle). Garages sans logo toujours sautés (logo à fournir ; le scan leur attribue le logo d'un autre garage) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Anka motors. Écartées : Audi TTS (BCS, écart de kilométrage), Ford Tourneo Connect (Officina, aucune photo avec la voiture entière). Pages Kia La Louvière, Cardoen Mons, BCS Franzese et Mons Automobiles suivies par Woto (vérifié le 19/12 15h55).
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Programmés FB + IG au nouveau format (passage du 19/12 9h47), revérifiés dans
 
 ## Mardi 22 décembre
 
-Programmés FB + IG au nouveau format (passage du 20/12 9h47), vérifiés dans l'onglet Programmé. Rotation, garages dont la dernière publication est la plus ancienne : DSH Cars, Dolce&Cars, Garage Privé Wavre, Safety Motors, Niya Cars. Aucun nouveau garage pro au scan du 20/12. Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Anka motors. Écartées faute de photo avec la voiture entière (ou photos d'autres voitures) : Fiat 500 Collezione (Dolce&Cars), Mercedes CLA 180 Shooting Brake (Safety Motors), BMW 520d, Peugeot 308 SW, Hyundai i20 et Škoda Octavia (Niya Cars).
+Programmés FB + IG au nouveau format (passage du 20/12 9h47), revérifiés dans l'onglet Programmé le 20/12 à 16h50, tous au stock au même prix. Rotation, garages dont la dernière publication est la plus ancienne : DSH Cars, Dolce&Cars, Garage Privé Wavre, Safety Motors, Niya Cars. Aucun nouveau garage pro au scan du 20/12. Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Anka motors. Écartées faute de photo avec la voiture entière (ou photos d'autres voitures) : Fiat 500 Collezione (Dolce&Cars), Mercedes CLA 180 Shooting Brake (Safety Motors), BMW 520d, Peugeot 308 SW, Hyundai i20 et Škoda Octavia (Niya Cars).
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
