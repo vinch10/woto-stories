@@ -2,35 +2,33 @@
 
 Mis à jour à chaque passage. Heures de Bruxelles. Sur chaque story, Facebook et Instagram : sticker « Voir l'annonce → ».
 
-## Samedi 19 décembre
-
-Sorties : 7h30 Audi Q5 (Kia), 9h00 Mercedes GLC 250 d (Mons Automobiles), 10h30 Renault Trafic (Luxury Cars Center), 12h00 Citroën Berlingo (Cardoen Mons), 13h30 SEAT Arosa (Garage des Chaufours). À venir (programmées FB+IG avec sticker, recontrôlées au passage du 19/12 14h12 dans Contenu > Stories > Planifié) :
-
-| 15h00 | 16h30 | 18h00 | 19h30 | 21h00 |
-|---|---|---|---|---|
-| <img src="stories/2026-12-19/woto-clio-15h00.jpg" width="160"> | <img src="stories/2026-12-19/woto-q3-16h30.jpg" width="160"> | <img src="stories/2026-12-19/woto-a5-18h00.jpg" width="160"> | <img src="stories/2026-12-19/woto-alto-19h30.jpg" width="160"> | <img src="stories/2026-12-19/woto-rs-q3-21h00.jpg" width="160"> |
-| Renault Clio, PP Auto | Audi Q3, Siyam Cars | Audi A5, DSH Cars | Suzuki Alto, MC Cars | Audi RS Q3, Salaz Motors |
-
-Suite des garages du 19/12 : Kia, Mons, Luxury, Cardoen, Chaufours, PP Auto, Siyam, DSH, MC Cars, Salaz — 10 garages différents.
-
 ## Dimanche 20 décembre
 
-Programmées FB+IG avec sticker (passage du 19/12 8h12 ; 9h00 remplacée au passage de 14h12, les 20 entrées revérifiées dans Contenu > Stories > Planifié) :
+Sorties : 7h30 Kia Ceed SW (Kia), 9h00 Citroën C5 (Wattiez), 10h30 Hyundai Tucson (Grs Auto), 12h00 Mercedes A 45 AMG (BCS Franzese). À venir (programmées FB+IG avec sticker, revérifiées dans l'agenda Meta au passage du 20/12) :
+
+| 13h30 | 15h00 | 16h30 | 18h00 | 19h30 | 21h00 |
+|---|---|---|---|---|---|
+| <img src="stories/2026-12-20/woto-c200-13h30.jpg" width="140"> | <img src="stories/2026-12-20/woto-golf-15h00.jpg" width="140"> | <img src="stories/2026-12-20/woto-tipo-16h30.jpg" width="140"> | <img src="stories/2026-12-20/woto-polo-18h00.jpg" width="140"> | <img src="stories/2026-12-20/woto-120i-19h30.jpg" width="140"> | <img src="stories/2026-12-20/woto-focus-21h00.jpg" width="140"> |
+| Mercedes C 200 Coupé, Garage Privé Wavre | Volkswagen Golf Variant, Niya Cars | Fiat Tipo Cross, Garage Iacono | Volkswagen Polo, FDS Motor | BMW 120i Cabriolet, Gores Pneus Cars | ⚠️ Ford Focus, Cars To Sale (VENDUE : fiche « SoldOut », story laissée en place) |
+
+Suite des garages du 20/12 : Kia, Wattiez, Grs, BCS, Garage Privé, Niya, Iacono, FDS, Gores, Cars To Sale — 10 garages différents.
+
+## Lundi 21 décembre
+
+Programmées FB+IG avec sticker « Voir l'annonce → » (passage du 20/12, vérifiées dans l'agenda Meta) :
 
 | 7h30 | 9h00 | 10h30 | 12h00 | 13h30 |
 |---|---|---|---|---|
-| <img src="stories/2026-12-20/woto-ceed-sw-7h30.jpg" width="160"> | <img src="stories/2026-12-20/woto-c5-9h00.jpg" width="160"> | <img src="stories/2026-12-20/woto-tucson-10h30.jpg" width="160"> | <img src="stories/2026-12-20/woto-a45-12h00.jpg" width="160"> | <img src="stories/2026-12-20/woto-c200-13h30.jpg" width="160"> |
-| Kia Ceed SW, Kia - La Louvière Motors | Citroën C5, Wattiez Motors | Hyundai Tucson, Grs Auto | Mercedes A 45 AMG, BCS Franzese | Mercedes C 200 Coupé, Garage Privé Wavre |
+| <img src="stories/2026-12-21/woto-sportage-7h30.jpg" width="160"> | <img src="stories/2026-12-21/woto-panda-9h00.jpg" width="160"> | <img src="stories/2026-12-21/woto-octavia-10h30.jpg" width="160"> | <img src="stories/2026-12-21/woto-duster-12h00.jpg" width="160"> | <img src="stories/2026-12-21/woto-gla200-13h30.jpg" width="160"> |
+| Kia Sportage, Kia - La Louvière Motors | Fiat Panda, Dolce&Cars | Škoda Octavia Break, Safety Motors | Dacia Duster, Auto Vedette & Fils | Mercedes GLA 200 d, Mercedes-Center Wasmuel |
 
 | 15h00 | 16h30 | 18h00 | 19h30 | 21h00 |
 |---|---|---|---|---|
-| <img src="stories/2026-12-20/woto-golf-15h00.jpg" width="160"> | <img src="stories/2026-12-20/woto-tipo-16h30.jpg" width="160"> | <img src="stories/2026-12-20/woto-polo-18h00.jpg" width="160"> | <img src="stories/2026-12-20/woto-120i-19h30.jpg" width="160"> | <img src="stories/2026-12-20/woto-focus-21h00.jpg" width="160"> |
-| Volkswagen Golf Variant, Niya Cars | Fiat Tipo Cross, Garage Iacono | Volkswagen Polo, FDS Motor | BMW 120i Cabriolet, Gores Pneus Cars | Ford Focus, Cars To Sale |
+| <img src="stories/2026-12-21/woto-a8-15h00.jpg" width="160"> | <img src="stories/2026-12-21/woto-ghibli-16h30.jpg" width="160"> | <img src="stories/2026-12-21/woto-sandero-18h00.jpg" width="160"> | <img src="stories/2026-12-21/woto-arosa-19h30.jpg" width="160"> | <img src="stories/2026-12-21/woto-espace-21h00.jpg" width="160"> |
+| Audi A8, Mons Automobiles | Maserati Ghibli, Luxury Cars Center | Dacia Sandero Stepway, Cardoen Mons | SEAT Arosa, Garage des Chaufours | Renault Espace, PP Auto |
 
-Suite des garages du 20/12 : Kia, Wattiez, Grs, BCS, Garage Privé, Niya, Iacono, FDS, Gores, Cars To Sale — 10 garages différents, Kia au premier créneau, aucun garage deux fois de suite (19/12 21h00 Salaz → 20/12 7h30 Kia). Ordre du tour : les garages dont la dernière story est la plus ancienne. Jamais montrées : Ceed SW, C5, C 200 Coupé, Tipo Cross, Polo, 120i Cabriolet, Focus. En boucle : Tucson, A 45 AMG, Golf Variant.
+Suite des garages du 21/12 : Kia, Dolce&Cars, Safety, Auto Vedette, Mercedes-Center Wasmuel, Mons, Luxury, Cardoen, Chaufours, PP Auto — 10 garages différents, Kia au premier créneau, aucun garage deux fois de suite (20/12 21h00 Cars To Sale → 21/12 7h30 Kia). Ordre : garages dont la dernière story est la plus ancienne. Jamais montrées : Sportage, Panda, Octavia, Duster. En boucle : GLA 200 d, A8, Ghibli, Sandero, Arosa (nouvelle fiche de la même voiture), Espace.
 
-Passage du 19/12 14h12 : scan 593 fiches (25 en erreur), 34 vendeurs pros, aucun nouveau garage. Doublon corrigé : le Peugeot Partner d'Officina (20/12 9h00) a été pris par les publications pour le 21/12 19h30 après la programmation de la story ; story supprimée FB+IG et remplacée par la Citroën C5 de Wattiez Motors (jamais montrée, garage suivant dans le tour ; Officina sauté, sa seule autre voiture n'a pas de photo entière). Écartée : Alfa Romeo MiTo Wattiez (compteur à 111 755 km sur la photo, 107 360 sur la fiche). Aucune violation de rotation, rien à rattraper (9h00 à 13h30 sortis), stories restantes du 19/12 toutes au stock au même prix. Note : les 6 dernières images de chaque fiche dans le scan viennent d'autres annonces (bloc « annonces similaires »), ce n'est pas la galerie du garage.
-
-Passage du 19/12 8h12 : scan 593 fiches (25 en erreur), 34 garages pros avec stock, aucun nouveau garage. Meta : 19/12 7h30 sorti, 9h00 à 21h00 planifiés FB+IG ; aucun doublon avec les publications des 7 prochains jours, aucune violation de rotation, rien à rattraper, stories restantes du 19/12 toutes au stock au même prix. Sautés ce tour-ci : SabanAuto (toutes les photos serrées, voiture coupée), DBDS (sa seule voiture est déjà prise par les publications le 20/12), et les garages sans logo (Garage AJM Bosch Frameries, Piscina, Imperial Motors, Autobedrijf D&B, DMK And Cars, auto bergen, Meticulous car care, Anka motors). Écartées : Ford Tourneo Connect (Officina, aucune photo avec la voiture entière), Audi A6 (FDS, voiture ou toit coupés sur toutes les photos), Alfa Romeo 4C (Iacono, galerie avec une photo d'un autre garage), Audi TTS (BCS, 30 386 km dans la description, 30 586 sur la fiche), BMW 520 Niya (« marchand / export »).
+Passage du 20/12 (lancé 10h40) : scan 599 fiches (25 en erreur), 34 vendeurs pros, aucun nouveau garage. ⚠️ La Ford Focus de Cars To Sale (20/12 21h00) est vendue (fiche « SoldOut », hors sitemap) : story laissée en place selon la règle, à retirer par Vincent s'il le souhaite. Aucun doublon avec les publications, aucune violation de rotation, rien à rattraper (7h30 à 10h30 sortis). Sautés ce tour-ci : SabanAuto (photos toujours serrées, voiture coupée), DBDS (sa seule voiture est prise par les publications du 20/12), Officina (Partner pris par les publications le 21/12, Tourneo sans photo entière), garages sans logo. Écartées : Audi Q3 et toutes les autres fiches Chaufours sauf l'Arosa (deux prix « particuliers / professionnels » dans la description), CLA 200 Wasmuel (30 000 km dans la description, 31 000 sur la fiche ; prix différent), Mercedes CLA 180 Safety (prise par les publications le 22/12), GLC 300 de Safety (aucune photo avec la voiture entière au format story), Ford Fiesta Mons (galerie mélangée avec d'autres voitures), Alfa Romeo Giulia Luxury (2 499 € et 1 km : données incohérentes).
 
 Règles : [RULES.md](RULES.md)
