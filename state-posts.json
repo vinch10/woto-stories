@@ -2016,7 +2016,8 @@
     "posts/2026-12-19/woto-mercedes-cla-21h30-fb.jpg",
     "posts/2026-12-19/woto-mercedes-cla-21h30-ig.jpg"
    ],
-   "programme": "17/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé", "comment": "ok"
+   "programme": "17/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé",
+   "comment": "ok"
   },
   {
    "slot": "2026-12-20T07:30",
@@ -2187,6 +2188,51 @@
    "note": "rotation des garages, passage du 19/12 9h47 ; photo 2 ; programmé FB+IG le 19/12 (passage 9h47), vérifié dans l'onglet Programmé",
    "tag": "aucun",
    "format": "v2"
+  },
+  {
+   "slot": "2026-12-22T07:30",
+   "garage": "dsh-cars",
+   "listing": "https://www.woto.be/listings/ford/puma/ffc27646-6e1f-4cf7-8840-ec621a0191cc",
+   "modele": "Ford Puma ST-Line X Puma 1.0 EcoBoost mHEV ST-Line X",
+   "status": "reserve",
+   "prix": 18990,
+   "note": "rotation des garages, passage du 20/12 9h47 ; jamais montrée"
+  },
+  {
+   "slot": "2026-12-22T12:15",
+   "garage": "22296f38-cda0-4881-be12-d173fa8e4662",
+   "listing": "https://www.woto.be/listings/fiat/500/cb21a5b5-b4f5-4cc8-8180-fdc2025fcd7c",
+   "modele": "Fiat 500 Collezione 500 1.2i Collezione (EU6d-TEMP) Garantie 12 mois Etat soignée",
+   "status": "reserve",
+   "prix": 9300,
+   "note": "rotation des garages, passage du 20/12 9h47 ; jamais montrée"
+  },
+  {
+   "slot": "2026-12-22T17:00",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/tesla/model-s/165baa85-be6d-4b85-b489-56d2f3a7d56c",
+   "modele": "Tesla Model S Model S 70D | DUAL MOTOR | SOH 87% | GARANTIE 12-60M",
+   "status": "reserve",
+   "prix": 20990,
+   "note": "rotation des garages, passage du 20/12 9h47 ; jamais montrée"
+  },
+  {
+   "slot": "2026-12-22T19:30",
+   "garage": "safety-motors",
+   "listing": "https://www.woto.be/listings/mercedes-benz/cla-180/788ca0a1-7106-4355-b297-7a477a46e40a",
+   "modele": "Mercedes-Benz CLA 180 CLA 180 essence Pack Amg break automatique garantie 12 mois",
+   "status": "reserve",
+   "prix": 19900,
+   "note": "rotation des garages, passage du 20/12 9h47 ; jamais montrée"
+  },
+  {
+   "slot": "2026-12-22T21:30",
+   "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+   "listing": "https://www.woto.be/listings/bmw/520/20bed542-2e8a-48ed-a67f-48b259d5461b",
+   "modele": "BMW 520 520d ** Marchand / export **",
+   "status": "reserve",
+   "prix": 5999,
+   "note": "rotation des garages, passage du 20/12 9h47 ; jamais montrée"
   }
  ]
 }
