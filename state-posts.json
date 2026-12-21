@@ -2291,11 +2291,12 @@
   {
    "slot": "2026-12-23T12:15",
    "garage": "ryan-khemir",
-   "listing": "https://www.woto.be/listings/mercedes-benz/cla-200/1690e640-7abd-4464-94a9-f676136c125e",
-   "modele": "Mercedes-Benz CLA 200 d Pack AMG Night Edition",
+   "listing": "https://www.woto.be/listings/mercedes-benz/gls-350/f7bf3d1f-6dc9-4a99-8d3b-95c3780ac711",
+   "modele": "Mercedes-Benz GLS 350 d 4MATIC AMG",
    "status": "reserve",
-   "prix": 42900,
-   "boucle": true
+   "prix": 104900,
+   "boucle": true,
+   "note": "CLA 200 d écartée (fiche 42 900 € / 31 000 km, description 43 900 € / 30 000 km)"
   },
   {
    "slot": "2026-12-23T17:00",
