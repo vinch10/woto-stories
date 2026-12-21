@@ -3415,14 +3415,14 @@
   {
    "slot": "2026-12-22T12:00",
    "garage": "dsh-cars",
-   "listing": "https://www.woto.be/listings/peugeot/208/efb891d5-7da6-45fe-b1c7-293b49584380",
+   "listing": "https://www.woto.be/listings/bmw/420/cad59559-3954-4d04-ac16-3eb6640e3908",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 6990,
-   "modele": "Peugeot 208",
-   "boucle": false,
-   "visuel": "stories/2026-12-22/woto-208-12h00.jpg",
-   "note": "rotation des garages, passage du 21/12 8h12 (lancé 12h43) ; photo 1"
+   "prix": 34990,
+   "modele": "BMW 420 Gran Coupé",
+   "boucle": true,
+   "visuel": "stories/2026-12-22/woto-420-12h00.jpg",
+   "note": "rotation des garages, passage du 21/12 8h12 (lancé 12h43) ; photo 1 ; Peugeot 208 écartée (fiche « destinée aux marchands professionnels, export »)"
   },
   {
    "slot": "2026-12-22T13:30",
@@ -3475,14 +3475,14 @@
   {
    "slot": "2026-12-22T19:30",
    "garage": "bcs-franzese",
-   "listing": "https://www.woto.be/listings/audi/tts/ca610667-b486-4cdc-b8ba-9b54e146634f",
+   "listing": "https://www.woto.be/listings/bmw/m2/b1a7b2f2-5680-45f5-ad62-1e118951d3b0",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 49990,
-   "modele": "Audi TTS Roadster",
+   "prix": 51990,
+   "modele": "BMW M2 Competition",
    "boucle": true,
-   "visuel": "stories/2026-12-22/woto-tts-19h30.jpg",
-   "note": "rotation des garages, passage du 21/12 8h12 (lancé 12h43) ; photo 1"
+   "visuel": "stories/2026-12-22/woto-m2-19h30.jpg",
+   "note": "rotation des garages, passage du 21/12 8h12 (lancé 12h43) ; photo 1 ; Audi TTS écartée (30 386 km dans la description, 30 586 sur la fiche) ; BMW M4 écartée (22 490 km / 22 000)"
   },
   {
    "slot": "2026-12-22T21:00",
