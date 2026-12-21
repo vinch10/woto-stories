@@ -5,7 +5,7 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Lundi 21 décembre
 
-7h30 et 12h15 sortis. Restent 17h, 19h30 et 21h30 : programmés FB + IG au nouveau format (passage du 19/12 9h47), revérifiés dans l'onglet Programmé le 21/12 à 13h, tous au stock au même prix au scan du 21/12 12h45.
+7h30 et 12h15 sortis. Restent 17h, 19h30 et 21h30 : programmés FB + IG au nouveau format (passage du 19/12 9h47), revérifiés dans l'onglet Programmé le 21/12 à 15h55, tous au stock au même prix au scan du 21/12 15h53.
 
 | 17h | 19h30 | 21h30 |
 |---|---|---|
@@ -14,7 +14,7 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Mardi 22 décembre
 
-Programmés FB + IG au nouveau format (passage du 20/12 9h47), revérifiés dans l'onglet Programmé le 21/12 à 13h, tous au stock au même prix au scan du 21/12 12h45. Rotation, garages dont la dernière publication est la plus ancienne : DSH Cars, Dolce&Cars, Garage Privé Wavre, Safety Motors, Niya Cars. Aucun nouveau garage pro au scan du 20/12. Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Anka motors. Écartées faute de photo avec la voiture entière (ou photos d'autres voitures) : Fiat 500 Collezione (Dolce&Cars), Mercedes CLA 180 Shooting Brake (Safety Motors), BMW 520d, Peugeot 308 SW, Hyundai i20 et Škoda Octavia (Niya Cars).
+Programmés FB + IG au nouveau format (passage du 20/12 9h47), revérifiés dans l'onglet Programmé le 21/12 à 15h55, tous au stock au même prix au scan du 21/12 15h53. Rotation, garages dont la dernière publication est la plus ancienne : DSH Cars, Dolce&Cars, Garage Privé Wavre, Safety Motors, Niya Cars. Aucun nouveau garage pro au scan du 20/12. Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Anka motors. Écartées faute de photo avec la voiture entière (ou photos d'autres voitures) : Fiat 500 Collezione (Dolce&Cars), Mercedes CLA 180 Shooting Brake (Safety Motors), BMW 520d, Peugeot 308 SW, Hyundai i20 et Škoda Octavia (Niya Cars).
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Programmés FB + IG au nouveau format (passage du 20/12 9h47), revérifiés dans
 
 ## Mercredi 23 décembre
 
-Programmés FB + IG au nouveau format (passage du 21/12 9h47, lancé 12h43), vérifiés dans l'onglet Programmé à 13h10. Rotation, garages dont la dernière publication est la plus ancienne : Mons Automobiles, Mercedes-Center Wasmuel, PP Auto, Wattiez Motors, Garage des Chaufours. Aucun nouveau garage pro au scan du 21/12 (Anka motors renommé Auto 06 Quaregnon, toujours sans logo). Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Auto 06 Quaregnon. Écartées : Renault Trafic (Mons, photos d'autres véhicules), Mercedes CLA 200 d (Mercedes-Center, prix et kilométrage différents entre fiche et description). Mini Clubman : 18 999 € sur la fiche (prix professionnel), le texte précise 19 999 € pour un particulier avec Car-Pass et garantie.
+Programmés FB + IG au nouveau format (passage du 21/12 9h47, lancé 12h43), vérifiés dans l'onglet Programmé à 13h10 et 15h55, tous au stock au même prix au scan du 21/12 15h53. Rotation, garages dont la dernière publication est la plus ancienne : Mons Automobiles, Mercedes-Center Wasmuel, PP Auto, Wattiez Motors, Garage des Chaufours. Aucun nouveau garage pro au scan du 21/12 (Anka motors renommé Auto 06 Quaregnon, toujours sans logo). Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Auto 06 Quaregnon. Écartées : Renault Trafic (Mons, photos d'autres véhicules), Mercedes CLA 200 d (Mercedes-Center, prix et kilométrage différents entre fiche et description). Mini Clubman : 18 999 € sur la fiche (prix professionnel), le texte précise 19 999 € pour un particulier avec Car-Pass et garantie.
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
