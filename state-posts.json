@@ -2284,44 +2284,81 @@
    "garage": "mons-automobiles",
    "listing": "https://www.woto.be/utilitaires/volkswagen/t7-transporter/f56ec39c-63a2-4d88-b5e2-56e7ab002f26",
    "modele": "Volkswagen T7 Transporter 2.0 TDI SCR",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 28999,
-   "boucle": true
+   "boucle": true,
+   "tag": "ok",
+   "tag_page": "Mons Automobiles By De Decker Emmanuel (32 K followers)",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel_fb": "posts/2026-12-23/woto-vw-t7-transporter-7h30-fb.jpg",
+   "visuel_ig": "posts/2026-12-23/woto-vw-t7-transporter-7h30-ig.jpg",
+   "note": "rotation des garages, passage du 21/12 9h47 (lancé 12h43) ; boucle (dernière apparition story 23/11) ; photo 8 (profil) ; Renault Trafic écarté (photos d'autres véhicules) ; programmé FB+IG le 21/12 (passage 9h47, fini vers 13h10), story FB désactivée, vérifié dans l'onglet Programmé",
+   "like": "déjà fait (fb_like: true)"
   },
   {
    "slot": "2026-12-23T12:15",
    "garage": "ryan-khemir",
    "listing": "https://www.woto.be/listings/mercedes-benz/gls-350/f7bf3d1f-6dc9-4a99-8d3b-95c3780ac711",
    "modele": "Mercedes-Benz GLS 350 d 4MATIC AMG",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 104900,
    "boucle": true,
-   "note": "CLA 200 d écartée (fiche 42 900 € / 31 000 km, description 43 900 € / 30 000 km)"
+   "note": "rotation des garages, passage du 21/12 9h47 ; boucle (story 18/12) ; photo 1 (profil) ; CLA 200 d écartée (fiche 42 900 € / 31 000 km, description 43 900 € / 30 000 km) ; programmé FB+IG le 21/12 (passage 9h47, fini vers 13h10), story FB désactivée, vérifié dans l'onglet Programmé",
+   "tag": "ok",
+   "tag_page": "Mercedes-Center Wasmuel (7,3 K followers)",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel_fb": "posts/2026-12-23/woto-mercedes-gls-12h15-fb.jpg",
+   "visuel_ig": "posts/2026-12-23/woto-mercedes-gls-12h15-ig.jpg",
+   "like": "déjà fait (fb_like: true)"
   },
   {
    "slot": "2026-12-23T17:00",
    "garage": "ppauto",
    "listing": "https://www.woto.be/listings/bmw/116/898876da-04e4-4f75-8f08-3c8e25b9ce4d",
    "modele": "BMW 116d EfficientDynamics Edition",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 8490,
-   "boucle": true
+   "boucle": true,
+   "tag": "aucun",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel_fb": "posts/2026-12-23/woto-bmw-116d-17h-fb.jpg",
+   "visuel_ig": "posts/2026-12-23/woto-bmw-116d-17h-ig.jpg",
+   "note": "rotation des garages, passage du 21/12 9h47 ; boucle (toutes les voitures PP Auto vues depuis moins de 7 jours, la plus ancienne : publication du 16/12) ; photo 0 ; page Facebook PP Auto introuvable : pas de tag ; programmé FB+IG le 21/12 (passage 9h47, fini vers 13h10), story FB désactivée, vérifié dans l'onglet Programmé"
   },
   {
    "slot": "2026-12-23T19:30",
    "garage": "wattiez-motors-srl",
    "listing": "https://www.woto.be/listings/peugeot/508/ceadc4b7-fd7f-40b4-93ad-30b87090fc4e",
    "modele": "Peugeot 508 1.6i Allure",
-   "status": "reserve",
-   "prix": 5399
+   "status": "programme_fb_ig",
+   "prix": 5399,
+   "tag": "ok",
+   "tag_page": "Wattiez Motors SRL (445 followers)",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel_fb": "posts/2026-12-23/woto-peugeot-508-19h30-fb.jpg",
+   "visuel_ig": "posts/2026-12-23/woto-peugeot-508-19h30-ig.jpg",
+   "note": "rotation des garages, passage du 21/12 9h47 ; jamais montrée ; photo 2 ; programmé FB+IG le 21/12 (passage 9h47, fini vers 13h10), story FB désactivée, vérifié dans l'onglet Programmé",
+   "like": "déjà fait (fb_like: true)"
   },
   {
    "slot": "2026-12-23T21:30",
    "garage": "garage-des-chaufours",
    "listing": "https://www.woto.be/listings/mini/cooper-d-clubman/25cc75b0-a2fc-4d96-ad19-0cc68a8faa77",
    "modele": "Mini Cooper D Clubman",
-   "status": "reserve",
-   "prix": 18999
+   "status": "programme_fb_ig",
+   "prix": 18999,
+   "tag": "ok",
+   "tag_page": "Garage des Chaufours SRL (19 K followers)",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel_fb": "posts/2026-12-23/woto-mini-clubman-21h30-fb.jpg",
+   "visuel_ig": "posts/2026-12-23/woto-mini-clubman-21h30-ig.jpg",
+   "note": "rotation des garages, passage du 21/12 9h47 ; jamais montrée ; photo 1 ; prix fiche 18 999 € (prix professionnel), 19 999 € pour un particulier avec Car-Pass et garantie, précisé dans le texte ; programmé FB+IG le 21/12 (passage 9h47, fini vers 13h10), story FB désactivée, vérifié dans l'onglet Programmé",
+   "like": "déjà fait (fb_like: true)"
   }
  ]
 }
