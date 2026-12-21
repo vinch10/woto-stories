@@ -2278,6 +2278,49 @@
    "tag_page": "Niya-Cars (2,6 K followers)",
    "tag_ig": "aucun (compte Instagram non confirmé)",
    "format": "v2"
+  },
+  {
+   "slot": "2026-12-23T07:30",
+   "garage": "mons-automobiles",
+   "listing": "https://www.woto.be/utilitaires/volkswagen/t7-transporter/f56ec39c-63a2-4d88-b5e2-56e7ab002f26",
+   "modele": "Volkswagen T7 Transporter 2.0 TDI SCR",
+   "status": "reserve",
+   "prix": 28999,
+   "boucle": true
+  },
+  {
+   "slot": "2026-12-23T12:15",
+   "garage": "ryan-khemir",
+   "listing": "https://www.woto.be/listings/mercedes-benz/cla-200/1690e640-7abd-4464-94a9-f676136c125e",
+   "modele": "Mercedes-Benz CLA 200 d Pack AMG Night Edition",
+   "status": "reserve",
+   "prix": 42900,
+   "boucle": true
+  },
+  {
+   "slot": "2026-12-23T17:00",
+   "garage": "ppauto",
+   "listing": "https://www.woto.be/listings/bmw/116/898876da-04e4-4f75-8f08-3c8e25b9ce4d",
+   "modele": "BMW 116d EfficientDynamics Edition",
+   "status": "reserve",
+   "prix": 8490,
+   "boucle": true
+  },
+  {
+   "slot": "2026-12-23T19:30",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/peugeot/508/ceadc4b7-fd7f-40b4-93ad-30b87090fc4e",
+   "modele": "Peugeot 508 1.6i Allure",
+   "status": "reserve",
+   "prix": 5399
+  },
+  {
+   "slot": "2026-12-23T21:30",
+   "garage": "garage-des-chaufours",
+   "listing": "https://www.woto.be/listings/mini/cooper-d-clubman/25cc75b0-a2fc-4d96-ad19-0cc68a8faa77",
+   "modele": "Mini Cooper D Clubman",
+   "status": "reserve",
+   "prix": 18999
   }
  ]
 }
