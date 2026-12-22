@@ -3619,13 +3619,13 @@
   {
    "slot": "2026-12-23T09:00",
    "garage": "ryan-khemir",
-   "listing": "https://www.woto.be/listings/mercedes-benz/cla-200/1690e640-7abd-4464-94a9-f676136c125e",
+   "listing": "https://www.woto.be/listings/mercedes-benz/gle-350/a830f2b0-8837-464b-8b86-afb2a4f900fd",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 42900,
-   "modele": "Mercedes CLA 200 d",
+   "prix": 44900,
+   "modele": "Mercedes GLE 350 de",
    "boucle": true,
-   "note": "remplace la Tonale (doublon publication), passage du 22/12 14h12"
+   "note": "remplace la Tonale (doublon publication), passage du 22/12 14h12 ; CLA 200 écartée (43 900 € dans la description, 42 900 € sur la fiche) ; toutes les Mercedes du garage vues depuis moins de 7 jours : GLE = apparition la plus ancienne (publication 18/12)"
   }
  ]
 }
