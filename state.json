@@ -3513,12 +3513,12 @@
    "garage": "c52264a1-a956-4dbc-95c2-fbc47dedea11",
    "listing": "https://www.woto.be/listings/alfa-romeo/tonale/1c2d8682-3622-4675-8b42-61dc9bbeabe6",
    "channel": "meta_sticker",
-   "status": "programme_fb_ig",
+   "status": "supprime_doublon",
    "prix": 25990,
    "modele": "Alfa Romeo Tonale",
    "boucle": false,
    "visuel": "stories/2026-12-23/woto-tonale-9h00.jpg",
-   "note": "rotation des garages, passage du 22/12 8h12 ; photo 1 ; nouveau garage (Ducati Bruxelles), en tête du tour ; programmé FB+IG avec sticker « Voir l'annonce → » le 22/12, vérifié dans Contenu → Stories → Planifié"
+   "note": "rotation des garages, passage du 22/12 8h12 ; photo 1 ; nouveau garage (Ducati Bruxelles), en tête du tour ; programmé FB+IG avec sticker « Voir l'annonce → » le 22/12, vérifié dans Contenu → Stories → Planifié ; supprimée dans Meta (FB et IG) au passage du 22/12 14h12 : la Tonale sort en publication le 24/12 7h30 (priorité aux publications)"
   },
   {
    "slot": "2026-12-23T10:30",
@@ -3615,6 +3615,17 @@
    "boucle": false,
    "visuel": "stories/2026-12-23/woto-fiesta-21h00.jpg",
    "note": "rotation des garages, passage du 22/12 8h12 ; photo 4 ; programmé FB+IG avec sticker « Voir l'annonce → » le 22/12, vérifié dans Contenu → Stories → Planifié"
+  },
+  {
+   "slot": "2026-12-23T09:00",
+   "garage": "ryan-khemir",
+   "listing": "https://www.woto.be/listings/mercedes-benz/cla-200/1690e640-7abd-4464-94a9-f676136c125e",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 42900,
+   "modele": "Mercedes CLA 200 d",
+   "boucle": true,
+   "note": "remplace la Tonale (doublon publication), passage du 22/12 14h12"
   }
  ]
 }
