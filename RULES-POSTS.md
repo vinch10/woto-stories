@@ -78,6 +78,7 @@ Compositeur : `https://business.facebook.com/latest/composer/?asset_id=120297105
 3. Facebook : désactiver « Partager dans la story Facebook » et confirmer « Ne pas partager cette publication ».
 4. « Définir la date et l'heure » : heures, minutes, puis date. Vérifier par capture date et heure, puis « Programmer ». Fenêtre boost : « Peut-être plus tard ». Ne jamais cliquer « Publier » pour un créneau futur, ne jamais booster.
 5. Vérifier dans l'agenda que chaque créneau a ses deux publications (icônes Facebook et Instagram).
+6. Attention (constaté le 22/12/2026) : l'onglet Programmé n'affiche que les 20 publications les plus lointaines (aujourd'hui disparaît du bas de la liste quand demain et le surlendemain sont pleins). Avant de conclure qu'un créneau est vide, chercher la voiture dans « Rechercher par ID ou légende ». Le 22/12 à 18h40, ce piège a fait reprogrammer en double la GLC (19h30) et la Golf (21h30) ; doublons supprimés aussitôt, originaux gardés.
 
 ## Jamais de créneau vide (règle de Vincent du 12 novembre 2026)
 - Chaque passage de programmation remplit tous les créneaux vides d'aujourd'hui (pas encore passés), de demain et du surlendemain, pas seulement le surlendemain.

@@ -5,16 +5,16 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Mardi 22 décembre
 
-7h30 sorti (Ford Puma, commentaire posté). Restent 12h15, 17h, 19h30 et 21h30 : programmés FB + IG au nouveau format (passage du 20/12 9h47), revérifiés dans l'onglet Programmé le 22/12 à 10h, tous au stock au même prix au scan du 22/12 9h51. Suite des garages du jour : DSH Cars, Dolce&Cars, Garage Privé Wavre, Safety Motors, Niya Cars (aucune répétition).
+Sortis : 7h30 (Ford Puma), 12h15 (Fiat 500C) et 17h (Tesla Model S), commentaires postés. Restent 19h30 et 21h30 : programmés FB + IG au nouveau format, revérifiés dans l'onglet Programmé le 22/12 à 19h10 (recherche par légende), toujours au stock au même prix au scan du 22/12 18h40. Suite des garages du jour : DSH Cars, Dolce&Cars, Garage Privé Wavre, Safety Motors, Niya Cars (aucune répétition).
 
-| 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|
-| <img src="posts/2026-12-22/woto-fiat-500c-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-22/woto-tesla-model-s-17h-fb.jpg" width="160"> | <img src="posts/2026-12-22/woto-mercedes-glc-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-22/woto-vw-golf-21h30-fb.jpg" width="160"> |
-| Fiat 500C 1.2 Lounge, Dolce&Cars (6 700 €, sans tag, jamais montrée) | Tesla Model S 70D Dual Motor, Garage Privé Wavre (20 990 €, sans tag, jamais montrée) | Mercedes-Benz GLC 300 de 4Matic, Safety Motors (25 900 €, tag FB, jamais montrée) | Volkswagen Golf 1.0 TSI R-Line, Niya Cars (14 799 €, tag FB, boucle) |
+| 19h30 | 21h30 |
+|---|---|
+| <img src="posts/2026-12-22/woto-mercedes-glc-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-22/woto-vw-golf-21h30-fb.jpg" width="160"> |
+| Mercedes-Benz GLC 300 de 4Matic, Safety Motors (25 900 €, tag FB, jamais montrée) | Volkswagen Golf 1.0 TSI R-Line, Niya Cars (14 799 €, tag FB, boucle) |
 
 ## Mercredi 23 décembre
 
-Programmés FB + IG au nouveau format (passage du 21/12 9h47, lancé 12h43), vérifiés dans l'onglet Programmé le 21/12 à 13h10 et 15h55 et le 22/12 à 10h, tous au stock au même prix au scan du 22/12 9h51. Rotation, garages dont la dernière publication est la plus ancienne : Mons Automobiles, Mercedes-Center Wasmuel, PP Auto, Wattiez Motors, Garage des Chaufours. Aucun nouveau garage pro au scan du 21/12 (Anka motors renommé Auto 06 Quaregnon, toujours sans logo). Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Auto 06 Quaregnon. Écartées : Renault Trafic (Mons, photos d'autres véhicules), Mercedes CLA 200 d (Mercedes-Center, prix et kilométrage différents entre fiche et description). Mini Clubman : 18 999 € sur la fiche (prix professionnel), le texte précise 19 999 € pour un particulier avec Car-Pass et garantie.
+Programmés FB + IG au nouveau format (passage du 21/12 9h47, lancé 12h43), vérifiés dans l'onglet Programmé le 21/12 à 13h10 et 15h55 le 22/12 à 10h et 19h10, tous au stock au même prix au scan du 22/12 18h40. Rotation, garages dont la dernière publication est la plus ancienne : Mons Automobiles, Mercedes-Center Wasmuel, PP Auto, Wattiez Motors, Garage des Chaufours. Aucun nouveau garage pro au scan du 21/12 (Anka motors renommé Auto 06 Quaregnon, toujours sans logo). Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Auto 06 Quaregnon. Écartées : Renault Trafic (Mons, photos d'autres véhicules), Mercedes CLA 200 d (Mercedes-Center, prix et kilométrage différents entre fiche et description). Mini Clubman : 18 999 € sur la fiche (prix professionnel), le texte précise 19 999 € pour un particulier avec Car-Pass et garantie.
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Programmés FB + IG au nouveau format (passage du 21/12 9h47, lancé 12h43), vé
 
 ## Jeudi 24 décembre
 
-Programmés FB + IG au nouveau format (passage du 22/12 9h47), vérifiés dans l'onglet Programmé à 10h15. Nouveau tour de rotation : Ducati Bruxelles (nouveau garage pro au scan du 22/12, tête du tour), puis les garages dont la dernière publication est la plus ancienne : Luxury Cars Center, Garage Iacono Rosario, FDS Motor, Gores Pneus Cars. Suite des garages du 22 au 24/12 sans répétition. Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Auto 06 Quaregnon, Decamps Auto's (nouveau, sa page pro n'a qu'une photo de Golf en guise de logo). Écartées : Alfa Giulia 1.6 Super (Luxury, kilométrage 1 km), Dacia Duster et SEAT Ibiza (FDS Motor, prix différent entre fiche et description). Ducati Bruxelles tagué (profil facebook.com/ducati.bruxelles) mais like impossible : c'est un profil, pas une page.
+Programmés FB + IG au nouveau format (passage du 22/12 9h47), vérifiés dans l'onglet Programmé à 10h15 et 19h10, tous au stock au même prix au scan du 22/12 18h40. Nouveau tour de rotation : Ducati Bruxelles (nouveau garage pro au scan du 22/12, tête du tour), puis les garages dont la dernière publication est la plus ancienne : Luxury Cars Center, Garage Iacono Rosario, FDS Motor, Gores Pneus Cars. Suite des garages du 22 au 24/12 sans répétition. Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Auto 06 Quaregnon, Decamps Auto's (nouveau, sa page pro n'a qu'une photo de Golf en guise de logo). Écartées : Alfa Giulia 1.6 Super (Luxury, kilométrage 1 km), Dacia Duster et SEAT Ibiza (FDS Motor, prix différent entre fiche et description). Ducati Bruxelles tagué (profil facebook.com/ducati.bruxelles) mais like impossible : c'est un profil, pas une page.
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
