@@ -3619,13 +3619,13 @@
   {
    "slot": "2026-12-23T09:00",
    "garage": "mons-automobiles",
-   "listing": "https://www.woto.be/listings/bmw/x1/84ae5b37-abf6-47bd-be81-5b15eed7d576",
+   "listing": "https://www.woto.be/listings/audi/a5/c03aed9e-24a5-42f8-aa65-7492c1fce0cf",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 18999,
-   "modele": "BMW X1",
-   "boucle": false,
-   "note": "remplace la Tonale (doublon publication), passage du 22/12 14h12 ; Mercedes-Center Wasmuel sauté : CLA 200 écartée (43 900 € dans la description, 42 900 € sur la fiche), GLE et GLS sans photo laissant la place au sticker sous la voiture, GLA montrée le 21/12 ; garage suivant de la rotation : Mons Automobiles ; jamais montrée"
+   "prix": 26999,
+   "modele": "Audi A5 Sportback",
+   "boucle": true,
+   "note": "remplace la Tonale (doublon publication), passage du 22/12 14h12 ; Mercedes-Center Wasmuel sauté : CLA 200 écartée (43 900 € dans la description, 42 900 € sur la fiche), GLE et GLS sans photo laissant la place au sticker sous la voiture, GLA montrée le 21/12 ; garage suivant de la rotation : Mons Automobiles ; Mons : X1, Picanto et Trafic sans photo, Fiesta ST galerie mélangée avec d'autres voitures → boucle : A5 Sportback (dernière apparition : publication du 23/11)"
   }
  ]
 }
