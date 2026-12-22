@@ -271,7 +271,10 @@
     "page": "https://www.woto.be/professional/c52264a1-a956-4dbc-95c2-fbc47dedea11",
     "logo": "assets/logos/ducati-bruxelles.png",
     "logo_box": "355x170",
-    "note": "Nouveau garage repéré au scan du 22/12/2026 8h12 (1 fiche : Alfa Romeo Tonale 25 990 €, Waterloo). Logo de la page pro recadré sur le bandeau DUCATI."
+    "note": "Nouveau garage repéré au scan du 22/12/2026 8h12 (1 fiche : Alfa Romeo Tonale 25 990 €, Waterloo). Logo de la page pro recadré sur le bandeau DUCATI.",
+    "fb_page": "https://www.facebook.com/ducati.bruxelles (profil, lien ducatibruxelles.be)",
+    "fb_like": false,
+    "fb_like_note": "22/12 : profil personnel, aucun bouton J'aime/Suivre pour la page Woto"
   },
   "c86683c3-00dc-4a29-b578-8bb82a202840": {
     "name": "Decamps Auto’s",

@@ -2374,9 +2374,15 @@
    "listing": "https://www.woto.be/listings/alfa-romeo/tonale/1c2d8682-3622-4675-8b42-61dc9bbeabe6",
    "modele": "Alfa Romeo Tonale 1.5 MHEV Edizione Speciale",
    "prix": 25990,
-   "status": "reserve",
-   "note": "rotation des garages, passage du 22/12 9h47",
-   "boucle": true
+   "status": "programme_fb_ig",
+   "note": "rotation des garages, passage du 22/12 9h47 ; nouveau garage (scan 22/12), tête du tour ; seule fiche du garage (story 23/12 9h00, gardée : priorité aux publications) ; photo 0 ; like impossible : profil personnel sans bouton J'aime/Suivre ; programmé FB+IG le 22/12 (passage 9h47), story FB désactivée, vérifié dans l'onglet Programmé",
+   "boucle": true,
+   "tag": "ok",
+   "tag_page": "Ducati Bruxelles (profil facebook.com/ducati.bruxelles, lien ducatibruxelles.be identique à la fiche)",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel_fb": "posts/2026-12-24/woto-alfa-tonale-7h30-fb.jpg",
+   "visuel_ig": "posts/2026-12-24/woto-alfa-tonale-7h30-ig.jpg"
   },
   {
    "slot": "2026-12-24T12:15",
@@ -2384,9 +2390,15 @@
    "listing": "https://www.woto.be/listings/ferrari/f355/1786eed7-ea5b-4910-8390-52ac927be35e",
    "modele": "Ferrari F355 Berlinetta",
    "prix": 149999,
-   "status": "reserve",
-   "note": "rotation des garages, passage du 22/12 9h47",
-   "boucle": true
+   "status": "programme_fb_ig",
+   "note": "rotation des garages, passage du 22/12 9h47 ; boucle (story 2/12) ; Alfa Giulia 1.6 Super écartée (kilométrage 1 km, à restaurer) ; 405 km expliqués dans la description (reconstruction complète, stockée depuis 2002) ; photo 0 ; like déjà fait ; programmé FB+IG le 22/12 (passage 9h47), story FB désactivée, vérifié dans l'onglet Programmé",
+   "boucle": true,
+   "tag": "ok",
+   "tag_page": "Luxury Cars Center SRL",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel_fb": "posts/2026-12-24/woto-ferrari-f355-12h15-fb.jpg",
+   "visuel_ig": "posts/2026-12-24/woto-ferrari-f355-12h15-ig.jpg"
   },
   {
    "slot": "2026-12-24T17:00",
@@ -2394,8 +2406,14 @@
    "listing": "https://www.woto.be/listings/peugeot/4008/8d4c8fdd-07b3-4d65-8d8b-7d8b6d734e56",
    "modele": "Peugeot 4008 Allure 4WD",
    "prix": 6500,
-   "status": "reserve",
-   "note": "rotation des garages, passage du 22/12 9h47"
+   "status": "programme_fb_ig",
+   "note": "rotation des garages, passage du 22/12 9h47 ; jamais montrée ; photo 0 ; programmé FB+IG le 22/12 (passage 9h47), story FB désactivée, vérifié dans l'onglet Programmé",
+   "tag": "aucun",
+   "tag_page": "page Facebook Garage Iacono Rosario introuvable (suggestions @Iacono : personnes sans rapport)",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel_fb": "posts/2026-12-24/woto-peugeot-4008-17h-fb.jpg",
+   "visuel_ig": "posts/2026-12-24/woto-peugeot-4008-17h-ig.jpg"
   },
   {
    "slot": "2026-12-24T19:30",
@@ -2403,8 +2421,14 @@
    "listing": "https://www.woto.be/listings/audi/a6/849e27db-b869-46c8-949c-655f18e660b0",
    "modele": "Audi A6 2.0 TDI",
    "prix": 11990,
-   "status": "reserve",
-   "note": "rotation des garages, passage du 22/12 9h47"
+   "status": "programme_fb_ig",
+   "note": "rotation des garages, passage du 22/12 9h47 ; jamais montrée ; Dacia Duster et SEAT Ibiza écartées (prix fiche 12 990 / 13 990 €, description 13 490 / 14 490 €) ; photo 0 ; programmé FB+IG le 22/12 (passage 9h47), story FB désactivée, vérifié dans l'onglet Programmé",
+   "tag": "aucun",
+   "tag_page": "page Facebook FDS Motor introuvable (seulement des groupes FDS)",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel_fb": "posts/2026-12-24/woto-audi-a6-19h30-fb.jpg",
+   "visuel_ig": "posts/2026-12-24/woto-audi-a6-19h30-ig.jpg"
   },
   {
    "slot": "2026-12-24T21:30",
@@ -2412,8 +2436,14 @@
    "listing": "https://www.woto.be/listings/ford/b-max/3b7e1370-a1a2-48a8-9b25-e42b7cbbd2d2",
    "modele": "Ford B-Max 1.6 TDCi Titanium",
    "prix": 3690,
-   "status": "reserve",
-   "note": "rotation des garages, passage du 22/12 9h47"
+   "status": "programme_fb_ig",
+   "note": "rotation des garages, passage du 22/12 9h47 ; jamais montrée ; photo 0 ; programmé FB+IG le 22/12 (passage 9h47), story FB désactivée, vérifié dans l'onglet Programmé",
+   "tag": "aucun",
+   "tag_page": "page Facebook Gores Pneus Cars introuvable (suggestions @Gores : personnes)",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "visuel_fb": "posts/2026-12-24/woto-ford-b-max-21h30-fb.jpg",
+   "visuel_ig": "posts/2026-12-24/woto-ford-b-max-21h30-ig.jpg"
   }
  ]
 }
