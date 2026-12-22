@@ -1396,8 +1396,6 @@
    ],
    "note": "nouvel arrivage (« Nouvel arrivage » dans la description) ; photo 5 (profil, voiture entière)",
    "format": "v2",
-   "comment": "ok",
-   "comment_note": "22/12 passage 21h35 : FB Woto sans @followers (2 liens woto.be bleus, aucune page taguée) + IG woto_app postés",
    "programme": "11/12 passage 15h47 (lancé 16h23) : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé",
    "comment": "ok",
    "comment_note": "13/12 passage 7h35 : FB avec @followers, 2 liens woto.be bleus, sans tag de page ; IG posté"
@@ -2293,7 +2291,9 @@
    "tag": "ok",
    "tag_page": "Niya-Cars (2,6 K followers)",
    "tag_ig": "aucun (compte Instagram non confirmé)",
-   "format": "v2"
+   "format": "v2",
+   "comment": "ok",
+   "comment_note": "22/12 passage 21h35 : FB Woto sans @followers (2 liens woto.be bleus, aucune page taguée) + IG woto_app postés"
   },
   {
    "slot": "2026-12-23T07:30",
