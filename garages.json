@@ -265,5 +265,19 @@
     "logo_box": "520x141",
     "note": "nouveau garage repéré au scan du 17/12 8h12 (5 fiches) ; logo = affiche, recadré sur le bandeau M.GORES (sans téléphones)",
     "fb_tag_note": "page Facebook introuvable au 17/12 dans les suggestions de tag Meta : pas de tag"
+  },
+  "c52264a1-a956-4dbc-95c2-fbc47dedea11": {
+    "name": "Ducati Bruxelles",
+    "page": "https://www.woto.be/professional/c52264a1-a956-4dbc-95c2-fbc47dedea11",
+    "logo": "assets/logos/ducati-bruxelles.png",
+    "logo_box": "355x170",
+    "note": "Nouveau garage repéré au scan du 22/12/2026 8h12 (1 fiche : Alfa Romeo Tonale 25 990 €, Waterloo). Logo de la page pro recadré sur le bandeau DUCATI."
+  },
+  "c86683c3-00dc-4a29-b578-8bb82a202840": {
+    "name": "Decamps Auto’s",
+    "page": "https://www.woto.be/professional/c86683c3-00dc-4a29-b578-8bb82a202840",
+    "logo": null,
+    "logo_box": null,
+    "note": "Nouveau garage repéré au scan du 22/12/2026 8h12 (2 fiches : VW Golf 11 499 €, VW Polo 14 299 €). Le « logo » de la page pro est une photo de Golf GTI sans nom : logo à fournir avant le premier visuel, sauté en attendant."
   }
 }

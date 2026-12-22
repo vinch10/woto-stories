@@ -3495,6 +3495,126 @@
    "boucle": false,
    "visuel": "stories/2026-12-22/woto-touran-21h00.jpg",
    "note": "rotation des garages, passage du 21/12 8h12 (lancé 12h43) ; photo 2 ; programmé FB+IG avec sticker « Voir l'annonce → » le 21/12 (passage 8h12, lancé 12h43), vérifié dans l'agenda Meta"
+  },
+  {
+   "slot": "2026-12-23T07:30",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/ceed-sw/a541e25a-c405-4403-9bf5-c89ddc39e757",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 22890,
+   "modele": "Kia Ceed SW",
+   "boucle": false,
+   "visuel": "stories/2026-12-23/woto-ceed-sw-7h30.jpg",
+   "note": "rotation des garages, passage du 22/12 8h12"
+  },
+  {
+   "slot": "2026-12-23T09:00",
+   "garage": "c52264a1-a956-4dbc-95c2-fbc47dedea11",
+   "listing": "https://www.woto.be/listings/alfa-romeo/tonale/1c2d8682-3622-4675-8b42-61dc9bbeabe6",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 25990,
+   "modele": "Alfa Romeo Tonale",
+   "boucle": false,
+   "visuel": "stories/2026-12-23/woto-tonale-9h00.jpg",
+   "note": "rotation des garages, passage du 22/12 8h12"
+  },
+  {
+   "slot": "2026-12-23T10:30",
+   "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+   "listing": "https://www.woto.be/listings/peugeot/308/cac90f97-f700-4557-add8-38e7b5486c31",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 12499,
+   "modele": "Peugeot 308 SW",
+   "boucle": true,
+   "visuel": "stories/2026-12-23/woto-308-sw-10h30.jpg",
+   "note": "rotation des garages, passage du 22/12 8h12"
+  },
+  {
+   "slot": "2026-12-23T12:00",
+   "garage": "2c8f7c17-8ee6-4a02-b43d-f35698782b78",
+   "listing": "https://www.woto.be/listings/alfa-romeo/4c/73fadb85-c056-410c-858b-4f8bc2ef2ddc",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 75000,
+   "modele": "Alfa Romeo 4C",
+   "boucle": false,
+   "visuel": "stories/2026-12-23/woto-4c-12h00.jpg",
+   "note": "rotation des garages, passage du 22/12 8h12"
+  },
+  {
+   "slot": "2026-12-23T13:30",
+   "garage": "fds-motor",
+   "listing": "https://www.woto.be/listings/hyundai/i10/8294eb53-fc63-4d10-85e1-cf7c4f5ec0b3",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 5990,
+   "modele": "Hyundai i10",
+   "boucle": false,
+   "visuel": "stories/2026-12-23/woto-i10-13h30.jpg",
+   "note": "rotation des garages, passage du 22/12 8h12"
+  },
+  {
+   "slot": "2026-12-23T15:00",
+   "garage": "gores-pneus-cars",
+   "listing": "https://www.woto.be/listings/ford/fiesta/9677fa68-49f6-456d-b2cf-c32e1ecfc533",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 6390,
+   "modele": "Ford Fiesta",
+   "boucle": false,
+   "visuel": "stories/2026-12-23/woto-fiesta-15h00.jpg",
+   "note": "rotation des garages, passage du 22/12 8h12"
+  },
+  {
+   "slot": "2026-12-23T16:30",
+   "garage": "492cd13f-2cff-4136-bf51-33af2631c1dd",
+   "listing": "https://www.woto.be/listings/fiat/500x/33c3264d-4d9b-45a3-8777-522d9b9539f3",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 5900,
+   "modele": "Fiat 500X",
+   "boucle": false,
+   "visuel": "stories/2026-12-23/woto-500x-16h30.jpg",
+   "note": "rotation des garages, passage du 22/12 8h12"
+  },
+  {
+   "slot": "2026-12-23T18:00",
+   "garage": "22296f38-cda0-4881-be12-d173fa8e4662",
+   "listing": "https://www.woto.be/listings/fiat/500/cb21a5b5-b4f5-4cc8-8180-fdc2025fcd7c",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 9300,
+   "modele": "Fiat 500 Collezione",
+   "boucle": false,
+   "visuel": "stories/2026-12-23/woto-500-collezione-18h00.jpg",
+   "note": "rotation des garages, passage du 22/12 8h12"
+  },
+  {
+   "slot": "2026-12-23T19:30",
+   "garage": "safety-motors",
+   "listing": "https://www.woto.be/listings/mercedes-benz/cla-180/788ca0a1-7106-4355-b297-7a477a46e40a",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 19900,
+   "modele": "Mercedes CLA 180 Shooting Brake",
+   "boucle": false,
+   "visuel": "stories/2026-12-23/woto-cla180-19h30.jpg",
+   "note": "rotation des garages, passage du 22/12 8h12"
+  },
+  {
+   "slot": "2026-12-23T21:00",
+   "garage": "auto-vedette-fils-srl",
+   "listing": "https://www.woto.be/listings/ford/fiesta/5dc9e1d6-22e1-4e45-997b-57e64e147c47",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 2490,
+   "modele": "Ford Fiesta",
+   "boucle": false,
+   "visuel": "stories/2026-12-23/woto-fiesta-21h00.jpg",
+   "note": "rotation des garages, passage du 22/12 8h12"
   }
  ]
 }
