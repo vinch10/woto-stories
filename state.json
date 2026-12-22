@@ -3618,14 +3618,14 @@
   },
   {
    "slot": "2026-12-23T09:00",
-   "garage": "ryan-khemir",
-   "listing": "https://www.woto.be/listings/mercedes-benz/gle-350/a830f2b0-8837-464b-8b86-afb2a4f900fd",
+   "garage": "mons-automobiles",
+   "listing": "https://www.woto.be/listings/bmw/x1/84ae5b37-abf6-47bd-be81-5b15eed7d576",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 44900,
-   "modele": "Mercedes GLE 350 de",
-   "boucle": true,
-   "note": "remplace la Tonale (doublon publication), passage du 22/12 14h12 ; CLA 200 écartée (43 900 € dans la description, 42 900 € sur la fiche) ; toutes les Mercedes du garage vues depuis moins de 7 jours : GLE = apparition la plus ancienne (publication 18/12)"
+   "prix": 18999,
+   "modele": "BMW X1",
+   "boucle": false,
+   "note": "remplace la Tonale (doublon publication), passage du 22/12 14h12 ; Mercedes-Center Wasmuel sauté : CLA 200 écartée (43 900 € dans la description, 42 900 € sur la fiche), GLE et GLS sans photo laissant la place au sticker sous la voiture, GLA montrée le 21/12 ; garage suivant de la rotation : Mons Automobiles ; jamais montrée"
   }
  ]
 }
