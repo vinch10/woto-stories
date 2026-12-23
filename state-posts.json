@@ -2460,47 +2460,57 @@
    "garage": "kia-la-louvire-motors",
    "listing": "https://www.woto.be/listings/kia/ceed/2e706adb-5eee-47ca-a934-e77edfbedc3a",
    "modele": "Kia Ceed 1.0 T-GDi Pulse",
-   "status": "reserve",
+   "status": "visuels_prets_non_programme",
    "prix": 14490,
-   "note": "rotation des garages, passage du 23/12 9h47 ; jamais montrée ; Sportage GT Line écartée (story du 24/12)"
+   "note": "rotation des garages, passage du 23/12 9h47 ; jamais montrée ; Sportage GT Line écartée (story du 24/12)",
+   "visuel_fb": "posts/2026-12-25/woto-kia-ceed-7h30-fb.jpg",
+   "visuel_ig": "posts/2026-12-25/woto-kia-ceed-7h30-ig.jpg"
   },
   {
    "slot": "2026-12-25T12:15",
    "garage": "492cd13f-2cff-4136-bf51-33af2631c1dd",
    "listing": "https://www.woto.be/listings/peugeot/206/8e0b9c52-4f19-4d91-a8c2-c9bec19d15aa",
    "modele": "Peugeot 206 CC 1.6i",
-   "status": "reserve",
+   "status": "visuels_prets_non_programme",
    "prix": 2500,
-   "note": "rotation des garages, passage du 23/12 9h47"
+   "note": "rotation des garages, passage du 23/12 9h47",
+   "visuel_fb": "posts/2026-12-25/woto-peugeot-206-cc-12h15-fb.jpg",
+   "visuel_ig": "posts/2026-12-25/woto-peugeot-206-cc-12h15-ig.jpg"
   },
   {
    "slot": "2026-12-25T17:00",
    "garage": "salaz-motors",
-   "listing": "https://www.woto.be/listings/audi/a5/b001eafd-0834-414d-9191-5106ceae5dda",
-   "modele": "Audi A5 Sportback 35 TFSI S line",
-   "status": "reserve",
-   "prix": 28990,
-   "note": "rotation des garages, passage du 23/12 9h47",
-   "boucle": true
+   "listing": "https://www.woto.be/listings/bmw/216/434ce201-0f4a-4b79-8644-4a0453dad1ca",
+   "modele": "BMW 216d Active Tourer",
+   "status": "visuels_prets_non_programme",
+   "prix": 6990,
+   "note": "rotation des garages, passage du 23/12 9h47 ; boucle (dernière apparition 23/11) ; photo 0 ; Audi Q3 Sportback, Tiguan et Octavia SW écartées (photos d'autres voitures), A5 Sportback écartée au rendu (voiture coupée)",
+   "boucle": true,
+   "visuel_fb": "posts/2026-12-25/woto-bmw-216d-17h-fb.jpg",
+   "visuel_ig": "posts/2026-12-25/woto-bmw-216d-17h-ig.jpg"
   },
   {
    "slot": "2026-12-25T19:30",
    "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
    "listing": "https://www.woto.be/listings/volkswagen/golf/782950a5-7e66-48bc-ad3a-970e12ad9f5a",
    "modele": "Volkswagen Golf 1.0 eTSI",
-   "status": "reserve",
+   "status": "visuels_prets_non_programme",
    "prix": 20490,
-   "note": "rotation des garages, passage du 23/12 9h47"
+   "note": "rotation des garages, passage du 23/12 9h47",
+   "visuel_fb": "posts/2026-12-25/woto-vw-golf-19h30-fb.jpg",
+   "visuel_ig": "posts/2026-12-25/woto-vw-golf-19h30-ig.jpg"
   },
   {
    "slot": "2026-12-25T21:30",
    "garage": "124ae3d7-dc48-4b11-ad60-4ff75f865af8",
    "listing": "https://www.woto.be/listings/renault/clio/b99ccebc-1ea7-452b-96b2-51fc70ea5568",
    "modele": "Renault Clio V 1.0 TCe 90 Zen",
-   "status": "reserve",
+   "status": "visuels_prets_non_programme",
    "prix": 11990,
    "note": "rotation des garages, passage du 23/12 9h47",
-   "boucle": true
+   "boucle": true,
+   "visuel_fb": "posts/2026-12-25/woto-renault-clio-21h30-fb.jpg",
+   "visuel_ig": "posts/2026-12-25/woto-renault-clio-21h30-ig.jpg"
   }
  ]
 }
