@@ -3633,110 +3633,120 @@
    "garage": "kia-la-louvire-motors",
    "listing": "https://www.woto.be/listings/kia/sportage/6ef3ff06-0f1d-4392-a087-48e30d4ee39c",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 26490,
    "modele": "Kia Sportage",
    "boucle": false,
-   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42)"
+   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42) ; photo 0 ; programmé FB+IG avec sticker « Voir l'annonce → » le 23/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-24/woto-sportage-7h30.jpg"
   },
   {
    "slot": "2026-12-24T09:00",
    "garage": "ryan-khemir",
    "listing": "https://www.woto.be/listings/mercedes-benz/gla-200/726861a2-17d1-4e7e-81cc-206d3cfe6f17",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 34900,
    "modele": "Mercedes GLA 200 d",
    "boucle": true,
-   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42)"
+   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42) ; visuel du 21/12 repris (prix inchangé) ; programmé FB+IG avec sticker « Voir l'annonce → » le 23/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-24/woto-gla200-9h00.jpg"
   },
   {
    "slot": "2026-12-24T10:30",
    "garage": "luxury-cars-center-by-alfonso",
    "listing": "https://www.woto.be/listings/ferrari/mondial/70c37a48-d67f-4caa-89d4-3f41ba7740c2",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 69999,
    "modele": "Ferrari Mondial T",
    "boucle": true,
-   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42)"
+   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42) ; visuel du 02/12 repris (prix inchangé) ; programmé FB+IG avec sticker « Voir l'annonce → » le 23/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-24/woto-mondial-10h30.jpg"
   },
   {
    "slot": "2026-12-24T12:00",
    "garage": "cardoen-mons",
    "listing": "https://www.woto.be/listings/bmw/x1/ad3210c1-cb07-4baf-b880-e6a87ba02655",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 25999,
    "modele": "BMW X1",
    "boucle": true,
-   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42)"
+   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42) ; photo 1, km corrigé à 84 500 (fiche) ; programmé FB+IG avec sticker « Voir l'annonce → » le 23/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-24/woto-x1-12h00.jpg"
   },
   {
    "slot": "2026-12-24T13:30",
    "garage": "garage-des-chaufours",
    "listing": "https://www.woto.be/listings/seat/arosa/a15d87e3-9222-4eef-8ba7-546b211f8fd0",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 3999,
    "modele": "Seat Arosa",
    "boucle": true,
-   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42)"
+   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42) ; visuel du 21/12 repris ; seule fiche Chaufours sans double prix pros/particuliers, montrée le 21/12 (moins de 7 jours) ; programmé FB+IG avec sticker « Voir l'annonce → » le 23/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-24/woto-arosa-13h30.jpg"
   },
   {
    "slot": "2026-12-24T15:00",
    "garage": "ppauto",
    "listing": "https://www.woto.be/listings/renault/clio/43af3eb7-bc8a-40e8-8ddb-a3fac85c0eef",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 4890,
    "modele": "Renault Clio",
    "boucle": true,
-   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42)"
+   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42) ; visuel du 12/12 repris ; toutes les fiches PP Auto vues il y a moins de 7 jours, la plus ancienne prise ; programmé FB+IG avec sticker « Voir l'annonce → » le 23/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-24/woto-clio-15h00.jpg"
   },
   {
    "slot": "2026-12-24T16:30",
    "garage": "sabanauto-quaregnon",
    "listing": "https://www.woto.be/listings/dacia/duster/157348c2-1fed-4958-bb0f-6308f3f64c22",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 12490,
    "modele": "Dacia Duster",
    "boucle": false,
-   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42)"
+   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42) ; photo 0, focus 0.45 ; 318i écartée (km description 108 000 ≠ fiche 107 000), Qashqai écarté (galerie mélangée) ; programmé FB+IG avec sticker « Voir l'annonce → » le 23/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-24/woto-duster-16h30.jpg"
   },
   {
    "slot": "2026-12-24T18:00",
    "garage": "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
    "listing": "https://www.woto.be/listings/volkswagen/passat/29575a38-3f04-46e8-84d8-bc4784559d38",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 12290,
    "modele": "Volkswagen Passat",
    "boucle": false,
-   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42)"
+   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42) ; photo 0 ; programmé FB+IG avec sticker « Voir l'annonce → » le 23/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-24/woto-passat-18h00.jpg"
   },
   {
    "slot": "2026-12-24T19:30",
    "garage": "dsh-cars",
    "listing": "https://www.woto.be/listings/bmw/x4/95bc1789-827a-4f70-a9e7-961b46b84910",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 32490,
    "modele": "BMW X4",
    "boucle": true,
-   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42)"
+   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42) ; visuel du 14/12 repris ; 208 écartée (marchands/export), X-Trail et M2 écartées (prix description ≠ fiche) ; programmé FB+IG avec sticker « Voir l'annonce → » le 23/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-24/woto-x4-19h30.jpg"
   },
   {
    "slot": "2026-12-24T21:00",
    "garage": "mc-cars",
    "listing": "https://www.woto.be/listings/suzuki/alto/b6399188-10ff-4ebb-b591-f932b146b36e",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 2850,
    "modele": "Suzuki Alto",
    "boucle": true,
-   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42)"
+   "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42) ; visuel du 19/12 repris ; toutes les fiches MC Cars vues il y a moins de 7 jours, la plus ancienne prise ; programmé FB+IG avec sticker « Voir l'annonce → » le 23/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-24/woto-alto-21h00.jpg"
   }
  ]
 }
