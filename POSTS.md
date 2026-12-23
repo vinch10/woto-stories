@@ -5,16 +5,16 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Mercredi 23 décembre
 
-Sorti : 7h30 (VW T7 Transporter, Mons Automobiles), commentaire posté. Restent 12h15, 17h, 19h30 et 21h30 : programmés FB + IG au nouveau format, revérifiés dans l'onglet Programmé le 23/12 à 10h15, tous au stock au même prix au scan du 23/12 9h50. Suite des garages du jour : Mons Automobiles, Mercedes-Center Wasmuel, PP Auto, Wattiez Motors, Garage des Chaufours (aucune répétition).
+Sortis : 7h30 (VW T7 Transporter, Mons Automobiles) et 12h15 (Mercedes GLS, Mercedes-Center Wasmuel), commentaires postés. Restent 17h, 19h30 et 21h30 : programmés FB + IG au nouveau format, revérifiés dans l'onglet Programmé le 23/12 à 10h15 et 15h55, tous au stock au même prix au scan du 23/12 15h50. Suite des garages du jour : Mons Automobiles, Mercedes-Center Wasmuel, PP Auto, Wattiez Motors, Garage des Chaufours (aucune répétition).
 
-| 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|
-| <img src="posts/2026-12-23/woto-mercedes-gls-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-23/woto-bmw-116d-17h-fb.jpg" width="160"> | <img src="posts/2026-12-23/woto-peugeot-508-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-23/woto-mini-clubman-21h30-fb.jpg" width="160"> |
-| Mercedes-Benz GLS 350 d 4MATIC, Mercedes-Center Wasmuel (104 900 €, tag FB, boucle) | BMW 116d EfficientDynamics Edition, PP Auto (8 490 €, sans tag, boucle) | Peugeot 508 1.6i Allure, Wattiez Motors (5 399 €, tag FB, jamais montrée) | Mini Cooper D Clubman, Garage des Chaufours (18 999 €, tag FB, jamais montrée) |
+| 17h | 19h30 | 21h30 |
+|---|---|---|
+| <img src="posts/2026-12-23/woto-bmw-116d-17h-fb.jpg" width="160"> | <img src="posts/2026-12-23/woto-peugeot-508-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-23/woto-mini-clubman-21h30-fb.jpg" width="160"> |
+| BMW 116d EfficientDynamics Edition, PP Auto (8 490 €, sans tag, boucle) | Peugeot 508 1.6i Allure, Wattiez Motors (5 399 €, tag FB, jamais montrée) | Mini Cooper D Clubman, Garage des Chaufours (18 999 €, tag FB, jamais montrée) |
 
 ## Jeudi 24 décembre
 
-Programmés FB + IG au nouveau format (passage du 22/12 9h47), vérifiés dans l'onglet Programmé le 22/12 à 10h15 et 19h10 et le 23/12 à 10h15, tous au stock au même prix au scan du 23/12 9h50. Nouveau tour de rotation : Ducati Bruxelles (nouveau garage pro au scan du 22/12, tête du tour), puis les garages dont la dernière publication est la plus ancienne : Luxury Cars Center, Garage Iacono Rosario, FDS Motor, Gores Pneus Cars. Suite des garages du 22 au 24/12 sans répétition. Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Auto 06 Quaregnon, Decamps Auto's (nouveau, sa page pro n'a qu'une photo de Golf en guise de logo). Écartées : Alfa Giulia 1.6 Super (Luxury, kilométrage 1 km), Dacia Duster et SEAT Ibiza (FDS Motor, prix différent entre fiche et description). Ducati Bruxelles tagué (profil facebook.com/ducati.bruxelles) mais like impossible : c'est un profil, pas une page.
+Programmés FB + IG au nouveau format (passage du 22/12 9h47), vérifiés dans l'onglet Programmé le 22/12 à 10h15 et 19h10 et le 23/12 à 10h15 et 15h55, tous au stock au même prix au scan du 23/12 15h50. Nouveau tour de rotation : Ducati Bruxelles (nouveau garage pro au scan du 22/12, tête du tour), puis les garages dont la dernière publication est la plus ancienne : Luxury Cars Center, Garage Iacono Rosario, FDS Motor, Gores Pneus Cars. Suite des garages du 22 au 24/12 sans répétition. Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Auto 06 Quaregnon, Decamps Auto's (nouveau, sa page pro n'a qu'une photo de Golf en guise de logo). Écartées : Alfa Giulia 1.6 Super (Luxury, kilométrage 1 km), Dacia Duster et SEAT Ibiza (FDS Motor, prix différent entre fiche et description). Ducati Bruxelles tagué (profil facebook.com/ducati.bruxelles) mais like impossible : c'est un profil, pas une page.
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Programmés FB + IG au nouveau format (passage du 22/12 9h47), vérifiés dans l
 
 ## Vendredi 25 décembre
 
-Programmés FB + IG au nouveau format (passage du 23/12 9h47), vérifiés dans l'onglet Programmé le 23/12 à 10h15. Rotation, garages dont la dernière publication est la plus ancienne : Kia - La Louvière Motors (premier créneau libre), Cars To Sale, Salaz Motors, Siyam Cars, DBDS Automotive. Suite des garages du 23 au 25/12 sans répétition. Aucun nouveau garage pro au scan du 23/12 (8 vendeurs particuliers sans page pro). Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Auto 06 Quaregnon, Decamps Auto's. Écartées : Kia Sportage GT Line (story du 24/12), Audi Q3 Sportback, Tiguan et Octavia SW Salaz (photos d'autres voitures), Audi A5 Sportback Salaz (voiture coupée au rendu), Renault Mégane et Opel Insignia Cars To Sale (kilométrage différent entre fiche et description).
+Programmés FB + IG au nouveau format (passage du 23/12 9h47), vérifiés dans l'onglet Programmé le 23/12 à 10h15 et 15h55. Rotation, garages dont la dernière publication est la plus ancienne : Kia - La Louvière Motors (premier créneau libre), Cars To Sale, Salaz Motors, Siyam Cars, DBDS Automotive. Suite des garages du 23 au 25/12 sans répétition. Aucun nouveau garage pro aux scans du 23/12 (8 vendeurs particuliers sans page pro). Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Auto 06 Quaregnon, Decamps Auto's. Écartées : Kia Sportage GT Line (story du 24/12), Audi Q3 Sportback, Tiguan et Octavia SW Salaz (photos d'autres voitures), Audi A5 Sportback Salaz (voiture coupée au rendu), Renault Mégane et Opel Insignia Cars To Sale (kilométrage différent entre fiche et description).
 
 | 7h30 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|---|
