@@ -2540,6 +2540,54 @@
    "tag_page": "aucune page DBDS dans les suggestions (23/12)",
    "format": "v2",
    "tag_ig": "aucun (compte Instagram non confirmé)"
+  },
+  {
+   "slot": "2026-12-26T07:30",
+   "garage": "sabanauto-quaregnon",
+   "listing": "https://www.woto.be/listings/bmw/318/0873fe52-0e7d-4630-bac0-1c5f141ad5a8",
+   "modele": "BMW 318",
+   "status": "reserve",
+   "prix": 27990,
+   "note": "rotation des garages, passage du 24/12 9h47"
+  },
+  {
+   "slot": "2026-12-26T12:15",
+   "garage": "cardoen-mons",
+   "listing": "https://www.woto.be/listings/citroen/berlingo/ec16c17f-ee65-4a1a-b9c9-577eead49621",
+   "modele": "Citroën Berlingo",
+   "status": "reserve",
+   "prix": 15000,
+   "note": "rotation des garages, passage du 24/12 9h47",
+   "boucle": true
+  },
+  {
+   "slot": "2026-12-26T17:00",
+   "garage": "bcs-franzese",
+   "listing": "https://www.woto.be/listings/bmw/m4/3381a3db-6fe8-4d74-bdca-c7f81c107641",
+   "modele": "BMW M4",
+   "status": "reserve",
+   "prix": 75990,
+   "note": "rotation des garages, passage du 24/12 9h47 ; Audi TTS écartée (story du 25/12)",
+   "boucle": true
+  },
+  {
+   "slot": "2026-12-26T19:30",
+   "garage": "auto-vedette-fils-srl",
+   "listing": "https://www.woto.be/listings/fiat/tipo/9dfd27f4-5d98-41e7-9765-9c5c51961039",
+   "modele": "Fiat Tipo",
+   "status": "reserve",
+   "prix": 9750,
+   "note": "rotation des garages, passage du 24/12 9h47"
+  },
+  {
+   "slot": "2026-12-26T21:30",
+   "garage": "grs-auto-srl",
+   "listing": "https://www.woto.be/listings/ford/puma/88a34c3a-8540-4391-9ce7-3dba708d1457",
+   "modele": "Ford Puma",
+   "status": "reserve",
+   "prix": 13990,
+   "note": "rotation des garages, passage du 24/12 9h47 ; Kia Ceed écartée (story du 25/12)",
+   "boucle": true
   }
  ]
 }
