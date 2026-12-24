@@ -3801,11 +3801,11 @@
    "garage": "bcs-franzese",
    "listing": "https://www.woto.be/listings/audi/a7/db555a4c-8616-4c57-943e-780e6489ebbd",
    "channel": "meta_sticker",
-   "status": "a_supprimer_doublon",
+   "status": "supprime_doublon",
    "prix": 52990,
    "modele": "Audi A7",
    "boucle": true,
-   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; Audi TTS écarté (30 386 km dans la description, 30 586 sur la fiche), BMW M4 écartée (22 490 km description, 22 000 fiche) ; A7 vue le 13/12 ; programmé FB+IG avec sticker « Voir l'annonce → » le 24/12, vérifié dans Contenu → Stories → Planifié ; DOUBLON : la même Audi A7 sort en publication le 26/12 17h00 (state-posts.json) → story à supprimer dans Meta et remplacer (passage 24/12 14h12)",
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; Audi TTS écarté (30 386 km dans la description, 30 586 sur la fiche), BMW M4 écartée (22 490 km description, 22 000 fiche) ; A7 vue le 13/12 ; programmé FB+IG avec sticker « Voir l'annonce → » le 24/12, vérifié dans Contenu → Stories → Planifié ; DOUBLON : la même Audi A7 sort en publication le 26/12 17h00 (state-posts.json) → story à supprimer dans Meta et remplacer (passage 24/12 14h12) ; supprimée dans Meta (FB + IG) le 24/12 vers 14h35",
    "visuel": "stories/2026-12-25/woto-a7-13h30.jpg"
   },
   {
