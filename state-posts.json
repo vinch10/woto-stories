@@ -2544,50 +2544,61 @@
   {
    "slot": "2026-12-26T07:30",
    "garage": "sabanauto-quaregnon",
-   "listing": "https://www.woto.be/listings/bmw/x3/b491e892-f686-4db9-9f85-632158038562",
-   "modele": "BMW X3",
-   "status": "reserve",
-   "prix": 31990,
-   "note": "rotation des garages, passage du 24/12 9h47 ; BMW 318i écartée (fiche 107 000 km, description 108 000 km)"
+   "listing": "https://www.woto.be/listings/mercedes-benz/cla-200/0b14bd1e-b5b2-4195-9286-022e60772884",
+   "modele": "Mercedes-Benz CLA 200 Shooting Brake",
+   "status": "visuels_prets_non_programme",
+   "prix": 20990,
+   "note": "rotation des garages, passage du 24/12 9h47 ; boucle (dernière publication 28/11) ; photo 1 ; BMW 318i écartée (fiche 107 000 km, description 108 000 km) ; BMW X3, Twingo, Clio et autres fiches jamais montrées écartées (aucune photo avec la voiture entière)",
+   "boucle": true,
+   "visuel_fb": "posts/2026-12-26/woto-mercedes-cla-7h30-fb.jpg",
+   "visuel_ig": "posts/2026-12-26/woto-mercedes-cla-7h30-ig.jpg"
   },
   {
    "slot": "2026-12-26T12:15",
    "garage": "cardoen-mons",
    "listing": "https://www.woto.be/listings/citroen/berlingo/ec16c17f-ee65-4a1a-b9c9-577eead49621",
    "modele": "Citroën Berlingo",
-   "status": "reserve",
+   "status": "visuels_prets_non_programme",
    "prix": 15000,
    "note": "rotation des garages, passage du 24/12 9h47",
-   "boucle": true
+   "boucle": true,
+   "visuel_fb": "posts/2026-12-26/woto-citroen-berlingo-12h15-fb.jpg",
+   "visuel_ig": "posts/2026-12-26/woto-citroen-berlingo-12h15-ig.jpg"
   },
   {
    "slot": "2026-12-26T17:00",
    "garage": "bcs-franzese",
    "listing": "https://www.woto.be/listings/audi/a7/db555a4c-8616-4c57-943e-780e6489ebbd",
    "modele": "Audi A7",
-   "status": "reserve",
+   "status": "visuels_prets_non_programme",
    "prix": 52990,
    "note": "rotation des garages, passage du 24/12 9h47 ; Audi TTS écartée (story du 25/12), BMW M4 écartée (fiche 22 000 km, description 22 490 km)",
-   "boucle": true
+   "boucle": true,
+   "visuel_fb": "posts/2026-12-26/woto-audi-a7-17h-fb.jpg",
+   "visuel_ig": "posts/2026-12-26/woto-audi-a7-17h-ig.jpg"
   },
   {
    "slot": "2026-12-26T19:30",
    "garage": "auto-vedette-fils-srl",
    "listing": "https://www.woto.be/listings/mini/cooper/6ed2801d-3c89-4b82-87d3-7c17c25cd52f",
    "modele": "Mini Cooper",
-   "status": "reserve",
+   "status": "visuels_prets_non_programme",
    "prix": 3990,
-   "note": "rotation des garages, passage du 24/12 9h47 ; Fiat Tipo écartée (fiche 09/2021, description 09/2020)"
+   "note": "rotation des garages, passage du 24/12 9h47 ; Fiat Tipo écartée (fiche 09/2021, description 09/2020)",
+   "visuel_fb": "posts/2026-12-26/woto-mini-cooper-19h30-fb.jpg",
+   "visuel_ig": "posts/2026-12-26/woto-mini-cooper-19h30-ig.jpg"
   },
   {
    "slot": "2026-12-26T21:30",
    "garage": "grs-auto-srl",
    "listing": "https://www.woto.be/listings/ford/puma/88a34c3a-8540-4391-9ce7-3dba708d1457",
    "modele": "Ford Puma",
-   "status": "reserve",
+   "status": "visuels_prets_non_programme",
    "prix": 13990,
    "note": "rotation des garages, passage du 24/12 9h47 ; Kia Ceed écartée (story du 25/12)",
-   "boucle": true
+   "boucle": true,
+   "visuel_fb": "posts/2026-12-26/woto-ford-puma-21h30-fb.jpg",
+   "visuel_ig": "posts/2026-12-26/woto-ford-puma-21h30-ig.jpg"
   }
  ]
 }
