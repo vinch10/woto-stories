@@ -3747,6 +3747,116 @@
    "boucle": true,
    "note": "rotation des garages, passage du 23/12 8h12 (lancé 9h42) ; visuel du 19/12 repris ; toutes les fiches MC Cars vues il y a moins de 7 jours, la plus ancienne prise ; programmé FB+IG avec sticker « Voir l'annonce → » le 23/12, vérifié dans Contenu → Stories → Planifié",
    "visuel": "stories/2026-12-24/woto-alto-21h00.jpg"
+  },
+  {
+   "slot": "2026-12-25T07:30",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/sportage/64cf9be8-3167-4544-a11d-d9197c8981bb",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 27490,
+   "modele": "Kia Sportage",
+   "boucle": true,
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
+  },
+  {
+   "slot": "2026-12-25T09:00",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/audi/q5/e92bd5dc-4cf2-4175-89be-f85b38d60524",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 27990,
+   "modele": "Audi Q5",
+   "boucle": false,
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
+  },
+  {
+   "slot": "2026-12-25T10:30",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/alfa-romeo/mito/25ccce31-2ad0-481e-91f3-711eba327c33",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 6499,
+   "modele": "Alfa Romeo MiTo",
+   "boucle": false,
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
+  },
+  {
+   "slot": "2026-12-25T12:00",
+   "garage": "grs-auto-srl",
+   "listing": "https://www.woto.be/listings/kia/ceed/2f02ea2c-98c7-4dbb-a6ab-e79900270b26",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 13990,
+   "modele": "Kia Ceed",
+   "boucle": true,
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
+  },
+  {
+   "slot": "2026-12-25T13:30",
+   "garage": "bcs-franzese",
+   "listing": "https://www.woto.be/listings/audi/tts/ca610667-b486-4cdc-b8ba-9b54e146634f",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 49990,
+   "modele": "Audi TTS Roadster",
+   "boucle": true,
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
+  },
+  {
+   "slot": "2026-12-25T15:00",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/bmw/x2/97cad5bd-ab08-4e21-be3d-1c9f1af29a36",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 21800,
+   "modele": "BMW X2",
+   "boucle": false,
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
+  },
+  {
+   "slot": "2026-12-25T16:30",
+   "garage": "mons-automobiles",
+   "listing": "https://www.woto.be/listings/ford/fiesta/2d071684-2667-4df0-a2a1-783b90cfb6e4",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 21999,
+   "modele": "Ford Fiesta ST",
+   "boucle": false,
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
+  },
+  {
+   "slot": "2026-12-25T18:00",
+   "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
+   "listing": "https://www.woto.be/listings/hyundai/i20/c58aece3-917e-4c77-930f-05c4021c5d87",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 7499,
+   "modele": "Hyundai i20 Active",
+   "boucle": true,
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
+  },
+  {
+   "slot": "2026-12-25T19:30",
+   "garage": "2c8f7c17-8ee6-4a02-b43d-f35698782b78",
+   "listing": "https://www.woto.be/listings/maserati/grancabrio/9b660c04-6175-4753-ae10-850f825b5d1e",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 43000,
+   "modele": "Maserati GranCabrio",
+   "boucle": true,
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; toutes les fiches valables d'Iacono vues il y a moins de 7 jours (Tucson et Quattroporte : marchand / pièces), la plus ancienne prise"
+  },
+  {
+   "slot": "2026-12-25T21:00",
+   "garage": "fds-motor",
+   "listing": "https://www.woto.be/listings/dacia/duster/7c097bd1-7da3-41ba-97b3-5ec68ce59f92",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 12990,
+   "modele": "Dacia Duster",
+   "boucle": false,
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
   }
  ]
 }
