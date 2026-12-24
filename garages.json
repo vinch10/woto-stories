@@ -1,293 +1,293 @@
 {
-  "wattiez-motors-srl": {
-    "name": "Wattiez Motors",
-    "page": "https://app.woto.be/professional/wattiez-motors-srl",
-    "logo": "assets/logos/wattiez.png",
-    "logo_box": "480x132",
-    "fb_page": "https://www.facebook.com/profile.php?id=61560306331012",
-    "fb_like": true
-  },
-  "luxury-cars-center-by-alfonso": {
-    "name": "Luxury Cars Center By Alfonso",
-    "page": "https://app.woto.be/professional/luxury-cars-center-by-alfonso",
-    "logo": "assets/logos/luxury.png",
-    "logo_box": "284x170",
-    "fb_page": "Luxury Cars Center SRL (876 followers, logo identique)",
-    "fb_like": true
-  },
-  "garage-des-chaufours": {
-    "name": "Garage des Chaufours",
-    "page": "https://app.woto.be/professional/garage-des-chaufours",
-    "logo": "assets/logos/chaufours.png",
-    "logo_box": "355x170",
-    "fb_page": "https://www.facebook.com/garagedeschaufours",
-    "fb_like": true
-  },
-  "kia-la-louvire-motors": {
-    "name": "Kia - La Louvière Motors",
-    "page": "https://app.woto.be/professional/kia-la-louvire-motors",
-    "logo": "assets/logos/kia.png",
-    "logo_box": "355x170",
-    "fb_page": "KIA Motors La Louvière (1,3 K followers, logo identique)",
-    "fb_like": true
-  },
-  "mons-automobiles": {
-    "name": "Mons Automobiles",
-    "page": "https://app.woto.be/professional/mons-automobiles",
-    "logo": "assets/logos/mons-automobiles.png",
-    "logo_box": "195x170",
-    "fb_page": "Mons Automobiles By De Decker Emmanuel (32 K followers, logo identique)",
-    "fb_like": true
-  },
-  "cardoen-mons": {
-    "name": "Cardoen Mons",
-    "page": "https://app.woto.be/professional/cardoen-mons",
-    "logo": "assets/logos/cardoen.png",
-    "logo_box": "272x170",
-    "fb_page": "Cardoen Gangai Mons (1,9 K followers, logo identique)",
-    "fb_like": true
-  },
-  "salaz-motors": {
-    "name": "Salaz Motors",
-    "page": "https://app.woto.be/professional/salaz-motors",
-    "logo": "assets/logos/salaz.png",
-    "logo_box": "960x530",
-    "fb_page": "https://www.facebook.com/SALAZAUTO",
-    "fb_like": true
-  },
-  "grs-auto-srl": {
-    "name": "Grs Auto",
-    "page": "https://app.woto.be/professional/grs-auto-srl",
-    "logo": "assets/logos/grs-auto.png",
-    "logo_box": "630x225",
-    "fb_tag_note": "page Facebook introuvable au 14/12 (recherche « GRS Auto Hensies ») : pas de tag"
-  },
-  "bcs-franzese": {
-    "name": "BCS Franzese",
-    "page": "https://app.woto.be/professional/bcs-franzese",
-    "logo": "assets/logos/bcs-franzese.png",
-    "logo_box": "840x350",
-    "fb_page": "BCS Franzese Automobile (7,3 K followers, logo identique)",
-    "fb_like_note": "like non fait le 19/12 : Chrome connecté au profil personnel, pas à la page Woto",
-    "fb_like": true
-  },
-  "auto-vedette-fils-srl": {
-    "name": "Auto Vedette & Fils",
-    "page": "https://app.woto.be/professional/auto-vedette-fils-srl",
-    "logo": "assets/logos/auto-vedette.png",
-    "logo_box": "473x46",
-    "fb_page": "https://www.facebook.com/profile.php?id=100054261680172 (Auto vedette & fils, Quaregnon, autovedette.be, 505 followers)",
-    "fb_like": true
-  },
-  "garage-priv-wavre": {
-    "name": "Garage Privé Wavre",
-    "page": "https://app.woto.be/professional/garage-priv-wavre",
-    "logo": "assets/logos/garage-prive.png",
-    "logo_box": "888x250",
-    "fb_page": "https://www.facebook.com/garageprivewavre",
-    "fb_like": true,
-    "fb_tag_note": "page (4 followers) absente des suggestions de tag Meta : nom en texte simple"
-  },
-  "dsh-cars": {
-    "name": "DSH Cars",
-    "page": "https://app.woto.be/professional/dsh-cars",
-    "logo": "assets/logos/dsh-cars.png",
-    "logo_box": "265x170",
-    "fb_page": "DSH CARS (Rue Wilson, Colfontaine, 1,2 K followers)",
-    "fb_like": true
-  },
-  "ppauto": {
-    "name": "PP Auto",
-    "page": "https://app.woto.be/professional/ppauto",
-    "logo": "assets/logos/ppauto-nom.png",
-    "logo_box": "520x128",
-    "logo_story": "assets/logos/ppauto-nom.png",
-    "logo_box_story": "520x128",
-    "fb_page": null,
-    "fb_tag_note": "page Facebook introuvable au 08/12 : pas de tag"
-  },
-  "sabanauto-quaregnon": {
-    "name": "SabanAuto Quaregnon",
-    "page": "https://app.woto.be/professional/sabanauto-quaregnon",
-    "logo": "assets/logos/sabanauto.png",
-    "logo_box": "520x128",
-    "fb_tag_note": "13/12 : aucune page dans les suggestions de tag Meta (SabanAuto, Saban Auto)"
-  },
-  "mc-cars": {
-    "name": "MC Cars",
-    "page": "https://app.woto.be/professional/mc-cars",
-    "logo": "assets/logos/mc-cars.png",
-    "logo_box": "480x86",
-    "fb_tag_note": "page Facebook introuvable au 14/12 : pas de tag"
-  },
-  "ryan-khemir": {
-    "name": "Mercedes-Center Wasmuel",
-    "page": "https://app.woto.be/professional/ryan-khemir",
-    "logo": "assets/logos/ryan-khemir.png",
-    "logo_box": "170x170",
-    "note": "ex-Ryan Khemir (même page pro, renommée, vue au scan du 06/12/2026) ; 5 Mercedes, toutes déjà montrées",
-    "fb_page": "Mercedes-Center Wasmuel (7 K followers)",
-    "fb_like": true
-  },
-  "124ae3d7-dc48-4b11-ad60-4ff75f865af8": {
-    "name": "DBDS Automotive",
-    "page": "https://www.woto.be/professional/124ae3d7-dc48-4b11-ad60-4ff75f865af8",
-    "logo": "assets/logos/dbds.png",
-    "logo_box": "480x128",
-    "note": "nouveau garage repéré au scan du 29/11/2026 14h (1 fiche : Renault Clio V 12 490 €), prioritaire au prochain créneau libre (01/12)",
-    "fb_tag_note": "13/12 : aucune page dans les suggestions de tag Meta"
-  },
-  "officina-m-basta": {
-    "name": "Officina M Basta",
-    "page": "https://www.woto.be/professional/officina-m-basta",
-    "logo": "assets/logos/officina-m-basta.png",
-    "logo_box": "230x230",
-    "note": "nouveau garage repéré au scan du 01/12/2026 8h (1 voiture), prioritaire",
-    "fb_tag_note": "page Facebook introuvable au 14/12 : pas de tag"
-  },
-  "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5": {
-    "name": "Siyam Cars",
-    "page": "https://app.woto.be/professional/cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
-    "logo": "assets/logos/siyam-cars.png",
-    "logo_box": "480x180",
-    "note": "nouveau garage repéré au scan du 02/12/2026 8h (75 voitures), prioritaire",
-    "fb_page": "https://www.facebook.com/profile.php?id=100057479229840",
-    "fb_like": true
-  },
-  "safety-motors": {
-    "name": "Safety Motors",
-    "page": "https://app.woto.be/professional/safety-motors",
-    "logo": "assets/logos/safety-motors.png",
-    "logo_box": "480x88",
-    "note": "nouveau garage repéré au scan du 02/12/2026 15h47 (15 voitures, Thulin), prioritaire",
-    "fb_page": "https://www.facebook.com/contactsafetymotors",
-    "fb_like": true
-  },
-  "a22d1a8b-05df-425d-a217-94aee452fb37": {
-    "name": "Niya Cars",
-    "page": "https://app.woto.be/professional/a22d1a8b-05df-425d-a217-94aee452fb37",
-    "logo": "assets/logos/niya-cars.png",
-    "logo_box": "300x170",
-    "note": "nouveau garage repéré au scan du 03/12/2026 8h (13 voitures), prioritaire",
-    "fb_page": "https://www.facebook.com/profile.php?id=100057273835324",
-    "fb_like": true
-  },
-  "492cd13f-2cff-4136-bf51-33af2631c1dd": {
-    "name": "CARS TO SALE",
-    "page": "https://app.woto.be/professional/492cd13f-2cff-4136-bf51-33af2631c1dd",
-    "logo": "assets/logos/cars-to-sale.png",
-    "logo_box": "355x170",
-    "note": "Nouveau garage repéré au scan du 04/12 14h12 (16 fiches). Aucun logo sur sa page pro ni sur ses fiches (le logo relevé par le scan est celui d'une autre carte de la page) : prioritaire, mais logo à fournir avant le premier visuel."
-  },
-  "autobedrijf-db": {
-    "name": "Autobedrijf D&B",
-    "page": "https://www.woto.be/professional/autobedrijf-db",
-    "logo": null,
-    "logo_box": "480x132",
-    "note": "Nouveau garage repéré au scan du 07/12/2026 14h12 (4 fiches, Gullegem : Vito, Sprinter, Fiat 500, GLC 300 de). Aucun logo sur sa page pro ; le logo relevé sur ses fiches est celui de Garage des Chaufours (autre carte de la page) : prioritaire, mais logo à fournir avant le premier visuel."
-  },
-  "a1d3614b-7aed-4d26-bc75-5ce03b9208d2": {
-    "name": "Imperial Motors Belgium",
-    "page": "https://www.woto.be/professional/a1d3614b-7aed-4d26-bc75-5ce03b9208d2",
-    "logo": null,
-    "logo_box": "480x132",
-    "note": "ajouté le 10/12/2026 ; le logo de la page pro est celui de Garage des Chaufours : logo à fournir avant le premier visuel"
-  },
-  "dmk-and-cars": {
-    "name": "DMK And Cars",
-    "page": "https://www.woto.be/professional/dmk-and-cars",
-    "logo": null,
-    "logo_box": "480x132",
-    "note": "ajouté le 10/12/2026 19h40 (1 fiche : BMW 114d Pack M Sport, 7 199 €) ; le logo relevé sur sa fiche est celui de Garage des Chaufours : logo à fournir avant le premier visuel"
-  },
-  "garage-ajm-bosch-frameries": {
-    "name": "Garage AJM Bosch Frameries",
-    "page": "https://app.woto.be/professional/garage-ajm-bosch-frameries",
-    "logo": null,
-    "logo_box": null,
-    "note": "Nouveau garage repéré au scan du 14/12/2026 14h12 (19 fiches : Toyota C-HR, Kia XCeed, Peugeot 2008, Audi A1, GLB 180 d…). Aucun logo sur sa page pro ; le logo relevé sur ses fiches est celui de Garage des Chaufours (autre carte de la page) : prioritaire, mais logo à fournir avant le premier visuel."
-  },
-  "piscina-citroen-peugeot": {
-    "name": "Piscina Citroën & Peugeot",
-    "page": "https://app.woto.be/professional/piscina-citroen-peugeot",
-    "logo": null,
-    "logo_box": null,
-    "note": "Nouveau garage repéré au scan du 14/12/2026 14h12 (5 fiches neuves/0 km : Foton Tunland V9, Forthing S7 et V9, BAIC BJ30 et X75). Aucun logo sur sa page pro ni sur ses fiches : prioritaire, mais logo à fournir avant le premier visuel."
-  },
-  "22296f38-cda0-4881-be12-d173fa8e4662": {
-    "name": "Dolce&Cars",
-    "page": "https://www.woto.be/professional/22296f38-cda0-4881-be12-d173fa8e4662",
-    "logo": "assets/logos/dolce-cars.png",
-    "logo_box": "480x100",
-    "note": "Nouveau garage repéré au scan du 15/12/2026 8h12 (6 fiches : Fiat 500L, 500C, 500, Panda, Hyundai i20, Dacia Duster). Logo de sa fiche (propre au garage), recadré sur le nom. Prioritaire une fois (16/12 9h00)."
-  },
-  "auto-bergen": {
-    "name": "auto bergen",
-    "page": "https://www.woto.be/professional/auto-bergen",
-    "logo": null,
-    "logo_box": null,
-    "note": "Nouveau garage repéré au scan du 15/12/2026 14h12 (14 fiches : Renault Mégane et Arkana, VW Golf Variant et Tiguan, BMW 223, 320, 518 et X4, Audi A6, Opel Grandland X…). Aucun logo sur sa page pro ; les logos relevés sur ses fiches sont ceux de Garage des Chaufours et Cardoen (autres cartes de la page) : prioritaire, mais logo à fournir avant le premier visuel."
-  },
-  "ef1884a0-1df7-475b-94ca-408b54a2deb9": {
-    "name": "Meticulous car care",
-    "page": "https://www.woto.be/professional/ef1884a0-1df7-475b-94ca-408b54a2deb9",
-    "logo": null,
-    "logo_box": null,
-    "note": "Nouveau garage repéré au scan du 15/12/2026 14h12 (1 fiche : Ford Transit Connect, 7 000 €). Aucun logo sur sa page pro ; le logo relevé sur sa fiche est celui de Garage des Chaufours : logo à fournir avant le premier visuel."
-  },
-  "7a7e0bbf-b63b-48b0-abaa-cbfac4beda15": {
-    "name": "Anka motors",
-    "page": "https://app.woto.be/professional/7a7e0bbf-b63b-48b0-abaa-cbfac4beda15",
-    "logo": null,
-    "logo_box": null,
-    "note": "nouveau garage repéré au scan du 16/12 14h12 (Quaregnon, 1 voiture : VW Polo 6 950 €) ; aucun logo sur Woto (logoUrl null) : sauté tant qu'il n'a pas de logo"
-  },
-  "2c8f7c17-8ee6-4a02-b43d-f35698782b78": {
-    "name": "Garage Iacono Rosario",
-    "page": "https://www.woto.be/professional/2c8f7c17-8ee6-4a02-b43d-f35698782b78",
-    "logo": "assets/logos/iacono.png",
-    "logo_box": "170x170",
-    "note": "nouveau garage repéré au scan du 17/12 8h12 (6 fiches) ; logo Woto (R sur fond rouge, sans nom)",
-    "fb_tag_note": "page Facebook introuvable au 17/12 dans les suggestions de tag Meta : pas de tag"
-  },
-  "fds-motor": {
-    "name": "FDS Motor",
-    "page": "https://www.woto.be/professional/fds-motor",
-    "logo": "assets/logos/fds-motor.png",
-    "logo_box": "480x166",
-    "note": "nouveau garage repéré au scan du 17/12 8h12 (15 fiches) ; logo recadré sur silhouette + nom",
-    "fb_tag_note": "page Facebook introuvable au 17/12 dans les suggestions de tag Meta : pas de tag"
-  },
-  "gores-pneus-cars": {
-    "name": "Gores Pneus Cars",
-    "page": "https://www.woto.be/professional/gores-pneus-cars",
-    "logo": "assets/logos/gores-pneus-cars.png",
-    "logo_box": "520x141",
-    "note": "nouveau garage repéré au scan du 17/12 8h12 (5 fiches) ; logo = affiche, recadré sur le bandeau M.GORES (sans téléphones)",
-    "fb_tag_note": "page Facebook introuvable au 17/12 dans les suggestions de tag Meta : pas de tag"
-  },
-  "c52264a1-a956-4dbc-95c2-fbc47dedea11": {
-    "name": "Ducati Bruxelles",
-    "page": "https://www.woto.be/professional/c52264a1-a956-4dbc-95c2-fbc47dedea11",
-    "logo": "assets/logos/ducati-bruxelles.png",
-    "logo_box": "355x170",
-    "note": "Nouveau garage repéré au scan du 22/12/2026 8h12 (1 fiche : Alfa Romeo Tonale 25 990 €, Waterloo). Logo de la page pro recadré sur le bandeau DUCATI.",
-    "fb_page": "https://www.facebook.com/ducati.bruxelles (profil, lien ducatibruxelles.be)",
-    "fb_like": false,
-    "fb_like_note": "22/12 : profil personnel, aucun bouton J'aime/Suivre pour la page Woto"
-  },
-  "c86683c3-00dc-4a29-b578-8bb82a202840": {
-    "name": "Decamps Auto’s",
-    "page": "https://www.woto.be/professional/c86683c3-00dc-4a29-b578-8bb82a202840",
-    "logo": null,
-    "logo_box": null,
-    "note": "Nouveau garage repéré au scan du 22/12/2026 8h12 (2 fiches : VW Golf 11 499 €, VW Polo 14 299 €). Le « logo » de la page pro est une photo de Golf GTI sans nom : logo à fournir avant le premier visuel, sauté en attendant."
-  },
-  "0a63f12f-2708-419d-83b7-b9ed304c9867": {
-    "name": "Pzi cars",
-    "page": "https://www.woto.be/professional/0a63f12f-2708-419d-83b7-b9ed304c9867",
-    "logo": null,
-    "logo_box": null,
-    "note": "Nouveau garage repéré au scan du 24/12/2026 9h51 (9 fiches, Châtelet : Clio, Transit Custom, Jumpy, Scala). Aucun logo sur la page pro : logo à fournir avant le premier visuel, sauté en attendant."
-  }
+ "wattiez-motors-srl": {
+  "name": "Wattiez Motors",
+  "page": "https://app.woto.be/professional/wattiez-motors-srl",
+  "logo": "assets/logos/wattiez.png",
+  "logo_box": "480x132",
+  "fb_page": "https://www.facebook.com/profile.php?id=61560306331012",
+  "fb_like": true
+ },
+ "luxury-cars-center-by-alfonso": {
+  "name": "Luxury Cars Center By Alfonso",
+  "page": "https://app.woto.be/professional/luxury-cars-center-by-alfonso",
+  "logo": "assets/logos/luxury.png",
+  "logo_box": "284x170",
+  "fb_page": "Luxury Cars Center SRL (876 followers, logo identique)",
+  "fb_like": true
+ },
+ "garage-des-chaufours": {
+  "name": "Garage des Chaufours",
+  "page": "https://app.woto.be/professional/garage-des-chaufours",
+  "logo": "assets/logos/chaufours.png",
+  "logo_box": "355x170",
+  "fb_page": "https://www.facebook.com/garagedeschaufours",
+  "fb_like": true
+ },
+ "kia-la-louvire-motors": {
+  "name": "Kia - La Louvière Motors",
+  "page": "https://app.woto.be/professional/kia-la-louvire-motors",
+  "logo": "assets/logos/kia.png",
+  "logo_box": "355x170",
+  "fb_page": "KIA Motors La Louvière (1,3 K followers, logo identique)",
+  "fb_like": true
+ },
+ "mons-automobiles": {
+  "name": "Mons Automobiles",
+  "page": "https://app.woto.be/professional/mons-automobiles",
+  "logo": "assets/logos/mons-automobiles.png",
+  "logo_box": "195x170",
+  "fb_page": "Mons Automobiles By De Decker Emmanuel (32 K followers, logo identique)",
+  "fb_like": true
+ },
+ "cardoen-mons": {
+  "name": "Cardoen Mons",
+  "page": "https://app.woto.be/professional/cardoen-mons",
+  "logo": "assets/logos/cardoen.png",
+  "logo_box": "272x170",
+  "fb_page": "Cardoen Gangai Mons (1,9 K followers, logo identique)",
+  "fb_like": true
+ },
+ "salaz-motors": {
+  "name": "Salaz Motors",
+  "page": "https://app.woto.be/professional/salaz-motors",
+  "logo": "assets/logos/salaz.png",
+  "logo_box": "960x530",
+  "fb_page": "https://www.facebook.com/SALAZAUTO",
+  "fb_like": true
+ },
+ "grs-auto-srl": {
+  "name": "Grs Auto",
+  "page": "https://app.woto.be/professional/grs-auto-srl",
+  "logo": "assets/logos/grs-auto.png",
+  "logo_box": "630x225",
+  "fb_tag_note": "page Facebook introuvable au 14/12 (recherche « GRS Auto Hensies ») : pas de tag"
+ },
+ "bcs-franzese": {
+  "name": "BCS Franzese",
+  "page": "https://app.woto.be/professional/bcs-franzese",
+  "logo": "assets/logos/bcs-franzese.png",
+  "logo_box": "840x350",
+  "fb_page": "BCS Franzese Automobile (7,3 K followers, logo identique)",
+  "fb_like_note": "like non fait le 19/12 : Chrome connecté au profil personnel, pas à la page Woto",
+  "fb_like": true
+ },
+ "auto-vedette-fils-srl": {
+  "name": "Auto Vedette & Fils",
+  "page": "https://app.woto.be/professional/auto-vedette-fils-srl",
+  "logo": "assets/logos/auto-vedette.png",
+  "logo_box": "473x46",
+  "fb_page": "https://www.facebook.com/profile.php?id=100054261680172 (Auto vedette & fils, Quaregnon, autovedette.be, 505 followers)",
+  "fb_like": true
+ },
+ "garage-priv-wavre": {
+  "name": "Garage Privé Wavre",
+  "page": "https://app.woto.be/professional/garage-priv-wavre",
+  "logo": "assets/logos/garage-prive.png",
+  "logo_box": "888x250",
+  "fb_page": "https://www.facebook.com/garageprivewavre",
+  "fb_like": true,
+  "fb_tag_note": "page (4 followers) absente des suggestions de tag Meta : nom en texte simple"
+ },
+ "dsh-cars": {
+  "name": "DSH Cars",
+  "page": "https://app.woto.be/professional/dsh-cars",
+  "logo": "assets/logos/dsh-cars.png",
+  "logo_box": "265x170",
+  "fb_page": "DSH CARS (Rue Wilson, Colfontaine, 1,2 K followers)",
+  "fb_like": true
+ },
+ "ppauto": {
+  "name": "PP Auto",
+  "page": "https://app.woto.be/professional/ppauto",
+  "logo": "assets/logos/ppauto-nom.png",
+  "logo_box": "520x128",
+  "logo_story": "assets/logos/ppauto-nom.png",
+  "logo_box_story": "520x128",
+  "fb_page": null,
+  "fb_tag_note": "page Facebook introuvable au 08/12 : pas de tag"
+ },
+ "sabanauto-quaregnon": {
+  "name": "SabanAuto Quaregnon",
+  "page": "https://app.woto.be/professional/sabanauto-quaregnon",
+  "logo": "assets/logos/sabanauto.png",
+  "logo_box": "520x128",
+  "fb_tag_note": "13/12 : aucune page dans les suggestions de tag Meta (SabanAuto, Saban Auto)"
+ },
+ "mc-cars": {
+  "name": "MC Cars",
+  "page": "https://app.woto.be/professional/mc-cars",
+  "logo": "assets/logos/mc-cars.png",
+  "logo_box": "480x86",
+  "fb_tag_note": "page Facebook introuvable au 14/12 : pas de tag"
+ },
+ "ryan-khemir": {
+  "name": "Mercedes-Center Wasmuel",
+  "page": "https://app.woto.be/professional/ryan-khemir",
+  "logo": "assets/logos/ryan-khemir.png",
+  "logo_box": "170x170",
+  "note": "ex-Ryan Khemir (même page pro, renommée, vue au scan du 06/12/2026) ; 5 Mercedes, toutes déjà montrées",
+  "fb_page": "Mercedes-Center Wasmuel (7 K followers)",
+  "fb_like": true
+ },
+ "124ae3d7-dc48-4b11-ad60-4ff75f865af8": {
+  "name": "DBDS Automotive",
+  "page": "https://www.woto.be/professional/124ae3d7-dc48-4b11-ad60-4ff75f865af8",
+  "logo": "assets/logos/dbds.png",
+  "logo_box": "480x128",
+  "note": "nouveau garage repéré au scan du 29/11/2026 14h (1 fiche : Renault Clio V 12 490 €), prioritaire au prochain créneau libre (01/12)",
+  "fb_tag_note": "13/12 : aucune page dans les suggestions de tag Meta"
+ },
+ "officina-m-basta": {
+  "name": "Officina M Basta",
+  "page": "https://www.woto.be/professional/officina-m-basta",
+  "logo": "assets/logos/officina-m-basta.png",
+  "logo_box": "230x230",
+  "note": "nouveau garage repéré au scan du 01/12/2026 8h (1 voiture), prioritaire",
+  "fb_tag_note": "page Facebook introuvable au 14/12 : pas de tag"
+ },
+ "cc5bf25f-c834-48e4-a0c8-8a6ea8110af5": {
+  "name": "Siyam Cars",
+  "page": "https://app.woto.be/professional/cc5bf25f-c834-48e4-a0c8-8a6ea8110af5",
+  "logo": "assets/logos/siyam-cars.png",
+  "logo_box": "480x180",
+  "note": "nouveau garage repéré au scan du 02/12/2026 8h (75 voitures), prioritaire",
+  "fb_page": "https://www.facebook.com/profile.php?id=100057479229840",
+  "fb_like": true
+ },
+ "safety-motors": {
+  "name": "Safety Motors",
+  "page": "https://app.woto.be/professional/safety-motors",
+  "logo": "assets/logos/safety-motors.png",
+  "logo_box": "480x88",
+  "note": "nouveau garage repéré au scan du 02/12/2026 15h47 (15 voitures, Thulin), prioritaire",
+  "fb_page": "https://www.facebook.com/contactsafetymotors",
+  "fb_like": true
+ },
+ "a22d1a8b-05df-425d-a217-94aee452fb37": {
+  "name": "Niya Cars",
+  "page": "https://app.woto.be/professional/a22d1a8b-05df-425d-a217-94aee452fb37",
+  "logo": "assets/logos/niya-cars.png",
+  "logo_box": "300x170",
+  "note": "nouveau garage repéré au scan du 03/12/2026 8h (13 voitures), prioritaire",
+  "fb_page": "https://www.facebook.com/profile.php?id=100057273835324",
+  "fb_like": true
+ },
+ "492cd13f-2cff-4136-bf51-33af2631c1dd": {
+  "name": "CARS TO SALE",
+  "page": "https://app.woto.be/professional/492cd13f-2cff-4136-bf51-33af2631c1dd",
+  "logo": "assets/logos/cars-to-sale.png",
+  "logo_box": "355x170",
+  "note": "Nouveau garage repéré au scan du 04/12 14h12 (16 fiches). Aucun logo sur sa page pro ni sur ses fiches (le logo relevé par le scan est celui d'une autre carte de la page) : prioritaire, mais logo à fournir avant le premier visuel."
+ },
+ "autobedrijf-db": {
+  "name": "Autobedrijf D&B",
+  "page": "https://www.woto.be/professional/autobedrijf-db",
+  "logo": null,
+  "logo_box": "480x132",
+  "note": "Nouveau garage repéré au scan du 07/12/2026 14h12 (4 fiches, Gullegem : Vito, Sprinter, Fiat 500, GLC 300 de). Aucun logo sur sa page pro ; le logo relevé sur ses fiches est celui de Garage des Chaufours (autre carte de la page) : prioritaire, mais logo à fournir avant le premier visuel."
+ },
+ "a1d3614b-7aed-4d26-bc75-5ce03b9208d2": {
+  "name": "Imperial Motors Belgium",
+  "page": "https://www.woto.be/professional/a1d3614b-7aed-4d26-bc75-5ce03b9208d2",
+  "logo": null,
+  "logo_box": "480x132",
+  "note": "ajouté le 10/12/2026 ; le logo de la page pro est celui de Garage des Chaufours : logo à fournir avant le premier visuel"
+ },
+ "dmk-and-cars": {
+  "name": "DMK And Cars",
+  "page": "https://www.woto.be/professional/dmk-and-cars",
+  "logo": null,
+  "logo_box": "480x132",
+  "note": "ajouté le 10/12/2026 19h40 (1 fiche : BMW 114d Pack M Sport, 7 199 €) ; le logo relevé sur sa fiche est celui de Garage des Chaufours : logo à fournir avant le premier visuel"
+ },
+ "garage-ajm-bosch-frameries": {
+  "name": "Garage AJM Bosch Frameries",
+  "page": "https://app.woto.be/professional/garage-ajm-bosch-frameries",
+  "logo": null,
+  "logo_box": null,
+  "note": "Nouveau garage repéré au scan du 14/12/2026 14h12 (19 fiches : Toyota C-HR, Kia XCeed, Peugeot 2008, Audi A1, GLB 180 d…). Aucun logo sur sa page pro ; le logo relevé sur ses fiches est celui de Garage des Chaufours (autre carte de la page) : prioritaire, mais logo à fournir avant le premier visuel."
+ },
+ "piscina-citroen-peugeot": {
+  "name": "Piscina Citroën & Peugeot",
+  "page": "https://app.woto.be/professional/piscina-citroen-peugeot",
+  "logo": null,
+  "logo_box": null,
+  "note": "Nouveau garage repéré au scan du 14/12/2026 14h12 (5 fiches neuves/0 km : Foton Tunland V9, Forthing S7 et V9, BAIC BJ30 et X75). Aucun logo sur sa page pro ni sur ses fiches : prioritaire, mais logo à fournir avant le premier visuel."
+ },
+ "22296f38-cda0-4881-be12-d173fa8e4662": {
+  "name": "Dolce&Cars",
+  "page": "https://www.woto.be/professional/22296f38-cda0-4881-be12-d173fa8e4662",
+  "logo": "assets/logos/dolce-cars.png",
+  "logo_box": "480x100",
+  "note": "Nouveau garage repéré au scan du 15/12/2026 8h12 (6 fiches : Fiat 500L, 500C, 500, Panda, Hyundai i20, Dacia Duster). Logo de sa fiche (propre au garage), recadré sur le nom. Prioritaire une fois (16/12 9h00)."
+ },
+ "auto-bergen": {
+  "name": "auto bergen",
+  "page": "https://www.woto.be/professional/auto-bergen",
+  "logo": null,
+  "logo_box": null,
+  "note": "Nouveau garage repéré au scan du 15/12/2026 14h12 (14 fiches : Renault Mégane et Arkana, VW Golf Variant et Tiguan, BMW 223, 320, 518 et X4, Audi A6, Opel Grandland X…). Aucun logo sur sa page pro ; les logos relevés sur ses fiches sont ceux de Garage des Chaufours et Cardoen (autres cartes de la page) : prioritaire, mais logo à fournir avant le premier visuel."
+ },
+ "ef1884a0-1df7-475b-94ca-408b54a2deb9": {
+  "name": "Meticulous car care",
+  "page": "https://www.woto.be/professional/ef1884a0-1df7-475b-94ca-408b54a2deb9",
+  "logo": null,
+  "logo_box": null,
+  "note": "Nouveau garage repéré au scan du 15/12/2026 14h12 (1 fiche : Ford Transit Connect, 7 000 €). Aucun logo sur sa page pro ; le logo relevé sur sa fiche est celui de Garage des Chaufours : logo à fournir avant le premier visuel."
+ },
+ "7a7e0bbf-b63b-48b0-abaa-cbfac4beda15": {
+  "name": "Anka motors",
+  "page": "https://app.woto.be/professional/7a7e0bbf-b63b-48b0-abaa-cbfac4beda15",
+  "logo": null,
+  "logo_box": null,
+  "note": "nouveau garage repéré au scan du 16/12 14h12 (Quaregnon, 1 voiture : VW Polo 6 950 €) ; aucun logo sur Woto (logoUrl null) : sauté tant qu'il n'a pas de logo"
+ },
+ "2c8f7c17-8ee6-4a02-b43d-f35698782b78": {
+  "name": "Garage Iacono Rosario",
+  "page": "https://www.woto.be/professional/2c8f7c17-8ee6-4a02-b43d-f35698782b78",
+  "logo": "assets/logos/iacono.png",
+  "logo_box": "170x170",
+  "note": "nouveau garage repéré au scan du 17/12 8h12 (6 fiches) ; logo Woto (R sur fond rouge, sans nom)",
+  "fb_tag_note": "page Facebook introuvable au 17/12 dans les suggestions de tag Meta : pas de tag"
+ },
+ "fds-motor": {
+  "name": "FDS Motor",
+  "page": "https://www.woto.be/professional/fds-motor",
+  "logo": "assets/logos/fds-motor.png",
+  "logo_box": "480x166",
+  "note": "nouveau garage repéré au scan du 17/12 8h12 (15 fiches) ; logo recadré sur silhouette + nom",
+  "fb_tag_note": "page Facebook introuvable au 17/12 dans les suggestions de tag Meta : pas de tag"
+ },
+ "gores-pneus-cars": {
+  "name": "Gores Pneus Cars",
+  "page": "https://www.woto.be/professional/gores-pneus-cars",
+  "logo": "assets/logos/gores-pneus-cars.png",
+  "logo_box": "520x141",
+  "note": "nouveau garage repéré au scan du 17/12 8h12 (5 fiches) ; logo = affiche, recadré sur le bandeau M.GORES (sans téléphones)",
+  "fb_tag_note": "page Facebook introuvable au 17/12 dans les suggestions de tag Meta : pas de tag"
+ },
+ "c52264a1-a956-4dbc-95c2-fbc47dedea11": {
+  "name": "Ducati Bruxelles",
+  "page": "https://www.woto.be/professional/c52264a1-a956-4dbc-95c2-fbc47dedea11",
+  "logo": "assets/logos/ducati-bruxelles.png",
+  "logo_box": "355x170",
+  "note": "Nouveau garage repéré au scan du 22/12/2026 8h12 (1 fiche : Alfa Romeo Tonale 25 990 €, Waterloo). Logo de la page pro recadré sur le bandeau DUCATI.",
+  "fb_page": "https://www.facebook.com/ducati.bruxelles (profil, lien ducatibruxelles.be)",
+  "fb_like": false,
+  "fb_like_note": "22/12 : profil personnel, aucun bouton J'aime/Suivre pour la page Woto"
+ },
+ "c86683c3-00dc-4a29-b578-8bb82a202840": {
+  "name": "Decamps Auto’s",
+  "page": "https://www.woto.be/professional/c86683c3-00dc-4a29-b578-8bb82a202840",
+  "logo": null,
+  "logo_box": null,
+  "note": "Nouveau garage repéré au scan du 22/12/2026 8h12 (2 fiches : VW Golf 11 499 €, VW Polo 14 299 €). Le « logo » de la page pro est une photo de Golf GTI sans nom : logo à fournir avant le premier visuel, sauté en attendant."
+ },
+ "0a63f12f-2708-419d-83b7-b9ed304c9867": {
+  "name": "Pzi cars",
+  "page": "https://www.woto.be/professional/0a63f12f-2708-419d-83b7-b9ed304c9867",
+  "logo": null,
+  "logo_box": null,
+  "note": "nouveau garage repéré au scan du 24/12 (9 fiches) ; le logo de sa page Woto est celui de Cardoen Gangai Mons : pas de logo utilisable, garage sauté tant qu'il n'a pas son propre logo"
+ }
 }

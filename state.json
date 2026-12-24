@@ -3757,7 +3757,8 @@
    "prix": 27490,
    "modele": "Kia Sportage",
    "boucle": true,
-   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)",
+   "visuel": "stories/2026-12-25/woto-sportage-7h30.jpg"
   },
   {
    "slot": "2026-12-25T09:00",
@@ -3768,18 +3769,20 @@
    "prix": 28990,
    "modele": "Audi A5 Sportback",
    "boucle": true,
-   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; aucune fiche Salaz jamais montrée valable (galeries mélangées avec des photos d'autres garages, ou marchand/export) ; A5 vue le 19/11"
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; aucune fiche Salaz jamais montrée valable (galeries mélangées avec des photos d'autres garages, ou marchand/export) ; A5 vue le 19/11",
+   "visuel": "stories/2026-12-25/woto-a5-9h00.jpg"
   },
   {
    "slot": "2026-12-25T10:30",
    "garage": "wattiez-motors-srl",
-   "listing": "https://www.woto.be/listings/alfa-romeo/mito/25ccce31-2ad0-481e-91f3-711eba327c33",
+   "listing": "https://www.woto.be/utilitaires/peugeot/partner/8da01a1e-b6e4-4d54-920b-6f3ca337739a",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 6499,
-   "modele": "Alfa Romeo MiTo",
+   "prix": 5999,
+   "modele": "Peugeot Partner",
    "boucle": false,
-   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; Alfa MiTo écarté (aucune photo avec la voiture entière au format du gabarit), Mercedes 180 écartée (toit coupé par la courbe)",
+   "visuel": "stories/2026-12-25/woto-partner-10h30.jpg"
   },
   {
    "slot": "2026-12-25T12:00",
@@ -3790,7 +3793,8 @@
    "prix": 13990,
    "modele": "Kia Ceed",
    "boucle": true,
-   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)",
+   "visuel": "stories/2026-12-25/woto-ceed-12h00.jpg"
   },
   {
    "slot": "2026-12-25T13:30",
@@ -3801,7 +3805,8 @@
    "prix": 52990,
    "modele": "Audi A7",
    "boucle": true,
-   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; Audi TTS écarté (30 386 km dans la description, 30 586 sur la fiche), BMW M4 écartée (22 490 km description, 22 000 fiche) ; A7 vue le 13/12"
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; Audi TTS écarté (30 386 km dans la description, 30 586 sur la fiche), BMW M4 écartée (22 490 km description, 22 000 fiche) ; A7 vue le 13/12",
+   "visuel": "stories/2026-12-25/woto-a7-13h30.jpg"
   },
   {
    "slot": "2026-12-25T15:00",
@@ -3812,7 +3817,8 @@
    "prix": 21800,
    "modele": "BMW X2",
    "boucle": false,
-   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)",
+   "visuel": "stories/2026-12-25/woto-x2-15h00.jpg"
   },
   {
    "slot": "2026-12-25T16:30",
@@ -3823,7 +3829,8 @@
    "prix": 19999,
    "modele": "Dacia Duster",
    "boucle": true,
-   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; Fiesta ST, Picanto, X1, Trafic écartés (galeries mélangées / prix HTVA) ; Duster vu le 24/11"
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; Fiesta ST, Picanto, X1, Trafic écartés (galeries mélangées / prix HTVA) ; Duster vu le 24/11",
+   "visuel": "stories/2026-12-25/woto-duster-16h30.jpg"
   },
   {
    "slot": "2026-12-25T18:00",
@@ -3834,7 +3841,8 @@
    "prix": 7499,
    "modele": "Hyundai i20 Active",
    "boucle": true,
-   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)",
+   "visuel": "stories/2026-12-25/woto-i20-18h00.jpg"
   },
   {
    "slot": "2026-12-25T19:30",
@@ -3845,7 +3853,8 @@
    "prix": 43000,
    "modele": "Maserati GranCabrio",
    "boucle": true,
-   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; toutes les fiches valables d'Iacono vues il y a moins de 7 jours (Tucson et Quattroporte : marchand / pièces), la plus ancienne prise"
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; toutes les fiches valables d'Iacono vues il y a moins de 7 jours (Tucson et Quattroporte : marchand / pièces), la plus ancienne prise",
+   "visuel": "stories/2026-12-25/woto-grancabrio-19h30.jpg"
   },
   {
    "slot": "2026-12-25T21:00",
@@ -3856,7 +3865,8 @@
    "prix": 5990,
    "modele": "Opel Corsa",
    "boucle": false,
-   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; Dacia Duster écarté (13 490 € dans la description, 12 990 € sur la fiche)"
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; Dacia Duster écarté (13 490 € dans la description, 12 990 € sur la fiche)",
+   "visuel": "stories/2026-12-25/woto-corsa-21h00.jpg"
   }
  ]
 }
