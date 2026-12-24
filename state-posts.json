@@ -2364,7 +2364,9 @@
    "visuel_fb": "posts/2026-12-23/woto-peugeot-508-19h30-fb.jpg",
    "visuel_ig": "posts/2026-12-23/woto-peugeot-508-19h30-ig.jpg",
    "note": "rotation des garages, passage du 21/12 9h47 ; jamais montrée ; photo 2 ; programmé FB+IG le 21/12 (passage 9h47, fini vers 13h10), story FB désactivée, vérifié dans l'onglet Programmé",
-   "like": "déjà fait (fb_like: true)"
+   "like": "déjà fait (fb_like: true)",
+   "comment": "ok",
+   "comment_note": "rattrapage 24/12 vers 10h (passage posts 9h47) : FB Woto (2 liens woto.be bleus, aucune page taguée) + IG woto_app postés"
   },
   {
    "slot": "2026-12-23T21:30",
@@ -2380,7 +2382,9 @@
    "visuel_fb": "posts/2026-12-23/woto-mini-clubman-21h30-fb.jpg",
    "visuel_ig": "posts/2026-12-23/woto-mini-clubman-21h30-ig.jpg",
    "note": "rotation des garages, passage du 21/12 9h47 ; jamais montrée ; photo 1 ; prix fiche 18 999 € (prix professionnel), 19 999 € pour un particulier avec Car-Pass et garantie, précisé dans le texte ; programmé FB+IG le 21/12 (passage 9h47, fini vers 13h10), story FB désactivée, vérifié dans l'onglet Programmé",
-   "like": "déjà fait (fb_like: true)"
+   "like": "déjà fait (fb_like: true)",
+   "comment": "ok",
+   "comment_note": "rattrapage 24/12 vers 10h (passage posts 9h47) : FB Woto (2 liens woto.be bleus, aucune page taguée) + IG woto_app postés"
   },
   {
    "slot": "2026-12-24T07:30",
@@ -2546,59 +2550,79 @@
    "garage": "sabanauto-quaregnon",
    "listing": "https://www.woto.be/listings/mercedes-benz/cla-200/0b14bd1e-b5b2-4195-9286-022e60772884",
    "modele": "Mercedes-Benz CLA 200 Shooting Brake",
-   "status": "visuels_prets_non_programme",
+   "status": "programme_fb_ig",
    "prix": 20990,
-   "note": "rotation des garages, passage du 24/12 9h47 ; boucle (dernière publication 28/11) ; photo 1 ; BMW 318i écartée (fiche 107 000 km, description 108 000 km) ; BMW X3, Twingo, Clio et autres fiches jamais montrées écartées (aucune photo avec la voiture entière)",
+   "note": "rotation des garages, passage du 24/12 9h47 ; boucle (dernière publication 28/11) ; photo 1 ; BMW 318i écartée (fiche 107 000 km, description 108 000 km) ; BMW X3, Twingo, Clio et autres fiches jamais montrées écartées (aucune photo avec la voiture entière) ; programmé FB+IG le 24/12 (passage 9h47), story FB désactivée, vérifié dans l'onglet Programmé",
    "boucle": true,
    "visuel_fb": "posts/2026-12-26/woto-mercedes-cla-7h30-fb.jpg",
-   "visuel_ig": "posts/2026-12-26/woto-mercedes-cla-7h30-ig.jpg"
+   "visuel_ig": "posts/2026-12-26/woto-mercedes-cla-7h30-ig.jpg",
+   "tag": "aucun",
+   "tag_page": "aucune page SabanAuto dans les suggestions (13/12), pas de tag",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2"
   },
   {
    "slot": "2026-12-26T12:15",
    "garage": "cardoen-mons",
    "listing": "https://www.woto.be/listings/citroen/berlingo/ec16c17f-ee65-4a1a-b9c9-577eead49621",
    "modele": "Citroën Berlingo",
-   "status": "visuels_prets_non_programme",
+   "status": "programme_fb_ig",
    "prix": 15000,
-   "note": "rotation des garages, passage du 24/12 9h47",
+   "note": "rotation des garages, passage du 24/12 9h47 ; programmé FB+IG le 24/12 (passage 9h47), story FB désactivée, vérifié dans l'onglet Programmé",
    "boucle": true,
    "visuel_fb": "posts/2026-12-26/woto-citroen-berlingo-12h15-fb.jpg",
-   "visuel_ig": "posts/2026-12-26/woto-citroen-berlingo-12h15-ig.jpg"
+   "visuel_ig": "posts/2026-12-26/woto-citroen-berlingo-12h15-ig.jpg",
+   "tag": "ok",
+   "tag_page": "Cardoen Gangai Mons (Page, 1,9 K followers)",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2"
   },
   {
    "slot": "2026-12-26T17:00",
    "garage": "bcs-franzese",
    "listing": "https://www.woto.be/listings/audi/a7/db555a4c-8616-4c57-943e-780e6489ebbd",
    "modele": "Audi A7",
-   "status": "visuels_prets_non_programme",
+   "status": "programme_fb_ig",
    "prix": 52990,
-   "note": "rotation des garages, passage du 24/12 9h47 ; Audi TTS écartée (story du 25/12), BMW M4 écartée (fiche 22 000 km, description 22 490 km)",
+   "note": "rotation des garages, passage du 24/12 9h47 ; Audi TTS écartée (story du 25/12), BMW M4 écartée (fiche 22 000 km, description 22 490 km) ; programmé FB+IG le 24/12 (passage 9h47), story FB désactivée, vérifié dans l'onglet Programmé",
    "boucle": true,
    "visuel_fb": "posts/2026-12-26/woto-audi-a7-17h-fb.jpg",
-   "visuel_ig": "posts/2026-12-26/woto-audi-a7-17h-ig.jpg"
+   "visuel_ig": "posts/2026-12-26/woto-audi-a7-17h-ig.jpg",
+   "tag": "ok",
+   "tag_page": "BCS Franzese Automobile (Page, 7,3 K followers)",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2"
   },
   {
    "slot": "2026-12-26T19:30",
    "garage": "auto-vedette-fils-srl",
    "listing": "https://www.woto.be/listings/mini/cooper/6ed2801d-3c89-4b82-87d3-7c17c25cd52f",
    "modele": "Mini Cooper",
-   "status": "visuels_prets_non_programme",
+   "status": "programme_fb_ig",
    "prix": 3990,
-   "note": "rotation des garages, passage du 24/12 9h47 ; Fiat Tipo écartée (fiche 09/2021, description 09/2020)",
+   "note": "rotation des garages, passage du 24/12 9h47 ; Fiat Tipo écartée (fiche 09/2021, description 09/2020) ; programmé FB+IG le 24/12 (passage 9h47), story FB désactivée, vérifié dans l'onglet Programmé",
    "visuel_fb": "posts/2026-12-26/woto-mini-cooper-19h30-fb.jpg",
-   "visuel_ig": "posts/2026-12-26/woto-mini-cooper-19h30-ig.jpg"
+   "visuel_ig": "posts/2026-12-26/woto-mini-cooper-19h30-ig.jpg",
+   "tag": "ok",
+   "tag_page": "Auto vedette & fils (Page, 505 followers)",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2"
   },
   {
    "slot": "2026-12-26T21:30",
    "garage": "grs-auto-srl",
    "listing": "https://www.woto.be/listings/ford/puma/88a34c3a-8540-4391-9ce7-3dba708d1457",
    "modele": "Ford Puma",
-   "status": "visuels_prets_non_programme",
+   "status": "programme_fb_ig",
    "prix": 13990,
-   "note": "rotation des garages, passage du 24/12 9h47 ; Kia Ceed écartée (story du 25/12)",
+   "note": "rotation des garages, passage du 24/12 9h47 ; Kia Ceed écartée (story du 25/12) ; programmé FB+IG le 24/12 (passage 9h47), story FB désactivée, vérifié dans l'onglet Programmé",
    "boucle": true,
    "visuel_fb": "posts/2026-12-26/woto-ford-puma-21h30-fb.jpg",
-   "visuel_ig": "posts/2026-12-26/woto-ford-puma-21h30-ig.jpg"
+   "visuel_ig": "posts/2026-12-26/woto-ford-puma-21h30-ig.jpg",
+   "tag": "ok",
+   "tag_page": "GRS Auto srl (Page, 869 followers, logo identique) : nouvelle page confirmée le 24/12",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2"
   }
  ]
 }
