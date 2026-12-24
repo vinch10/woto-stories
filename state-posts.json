@@ -2544,11 +2544,11 @@
   {
    "slot": "2026-12-26T07:30",
    "garage": "sabanauto-quaregnon",
-   "listing": "https://www.woto.be/listings/bmw/318/0873fe52-0e7d-4630-bac0-1c5f141ad5a8",
-   "modele": "BMW 318",
+   "listing": "https://www.woto.be/listings/bmw/x3/b491e892-f686-4db9-9f85-632158038562",
+   "modele": "BMW X3",
    "status": "reserve",
-   "prix": 27990,
-   "note": "rotation des garages, passage du 24/12 9h47"
+   "prix": 31990,
+   "note": "rotation des garages, passage du 24/12 9h47 ; BMW 318i écartée (fiche 107 000 km, description 108 000 km)"
   },
   {
    "slot": "2026-12-26T12:15",
@@ -2563,21 +2563,21 @@
   {
    "slot": "2026-12-26T17:00",
    "garage": "bcs-franzese",
-   "listing": "https://www.woto.be/listings/bmw/m4/3381a3db-6fe8-4d74-bdca-c7f81c107641",
-   "modele": "BMW M4",
+   "listing": "https://www.woto.be/listings/audi/a7/db555a4c-8616-4c57-943e-780e6489ebbd",
+   "modele": "Audi A7",
    "status": "reserve",
-   "prix": 75990,
-   "note": "rotation des garages, passage du 24/12 9h47 ; Audi TTS écartée (story du 25/12)",
+   "prix": 52990,
+   "note": "rotation des garages, passage du 24/12 9h47 ; Audi TTS écartée (story du 25/12), BMW M4 écartée (fiche 22 000 km, description 22 490 km)",
    "boucle": true
   },
   {
    "slot": "2026-12-26T19:30",
    "garage": "auto-vedette-fils-srl",
-   "listing": "https://www.woto.be/listings/fiat/tipo/9dfd27f4-5d98-41e7-9765-9c5c51961039",
-   "modele": "Fiat Tipo",
+   "listing": "https://www.woto.be/listings/mini/cooper/6ed2801d-3c89-4b82-87d3-7c17c25cd52f",
+   "modele": "Mini Cooper",
    "status": "reserve",
-   "prix": 9750,
-   "note": "rotation des garages, passage du 24/12 9h47"
+   "prix": 3990,
+   "note": "rotation des garages, passage du 24/12 9h47 ; Fiat Tipo écartée (fiche 09/2021, description 09/2020)"
   },
   {
    "slot": "2026-12-26T21:30",
