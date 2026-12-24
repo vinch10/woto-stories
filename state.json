@@ -3795,13 +3795,13 @@
   {
    "slot": "2026-12-25T13:30",
    "garage": "bcs-franzese",
-   "listing": "https://www.woto.be/listings/audi/tts/ca610667-b486-4cdc-b8ba-9b54e146634f",
+   "listing": "https://www.woto.be/listings/audi/a7/db555a4c-8616-4c57-943e-780e6489ebbd",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 49990,
-   "modele": "Audi TTS Roadster",
+   "prix": 52990,
+   "modele": "Audi A7",
    "boucle": true,
-   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; Audi TTS écarté (30 386 km dans la description, 30 586 sur la fiche), BMW M4 écartée (22 490 km description, 22 000 fiche) ; A7 vue le 13/12"
   },
   {
    "slot": "2026-12-25T15:00",
@@ -3850,13 +3850,13 @@
   {
    "slot": "2026-12-25T21:00",
    "garage": "fds-motor",
-   "listing": "https://www.woto.be/listings/dacia/duster/7c097bd1-7da3-41ba-97b3-5ec68ce59f92",
+   "listing": "https://www.woto.be/listings/opel/corsa/a14d6a5e-1d3a-4616-bd22-f98731572696",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 12990,
-   "modele": "Dacia Duster",
+   "prix": 5990,
+   "modele": "Opel Corsa",
    "boucle": false,
-   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; Dacia Duster écarté (13 490 € dans la description, 12 990 € sur la fiche)"
   }
  ]
 }
