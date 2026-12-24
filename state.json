@@ -3762,13 +3762,13 @@
   {
    "slot": "2026-12-25T09:00",
    "garage": "salaz-motors",
-   "listing": "https://www.woto.be/listings/audi/q5/e92bd5dc-4cf2-4175-89be-f85b38d60524",
+   "listing": "https://www.woto.be/listings/audi/a5/b001eafd-0834-414d-9191-5106ceae5dda",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 27990,
-   "modele": "Audi Q5",
-   "boucle": false,
-   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
+   "prix": 28990,
+   "modele": "Audi A5 Sportback",
+   "boucle": true,
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; aucune fiche Salaz jamais montrée valable (galeries mélangées avec des photos d'autres garages, ou marchand/export) ; A5 vue le 19/11"
   },
   {
    "slot": "2026-12-25T10:30",
@@ -3817,13 +3817,13 @@
   {
    "slot": "2026-12-25T16:30",
    "garage": "mons-automobiles",
-   "listing": "https://www.woto.be/listings/ford/fiesta/2d071684-2667-4df0-a2a1-783b90cfb6e4",
+   "listing": "https://www.woto.be/listings/dacia/duster/3b40201d-83ca-4786-9d09-4d40b71a041e",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 21999,
-   "modele": "Ford Fiesta ST",
-   "boucle": false,
-   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55)"
+   "prix": 19999,
+   "modele": "Dacia Duster",
+   "boucle": true,
+   "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; Fiesta ST, Picanto, X1, Trafic écartés (galeries mélangées / prix HTVA) ; Duster vu le 24/11"
   },
   {
    "slot": "2026-12-25T18:00",
