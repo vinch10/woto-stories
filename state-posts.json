@@ -2396,7 +2396,9 @@
    "tag_ig": "aucun (compte Instagram non confirmé)",
    "format": "v2",
    "visuel_fb": "posts/2026-12-24/woto-alfa-tonale-7h30-fb.jpg",
-   "visuel_ig": "posts/2026-12-24/woto-alfa-tonale-7h30-ig.jpg"
+   "visuel_ig": "posts/2026-12-24/woto-alfa-tonale-7h30-ig.jpg",
+   "comment": "ok",
+   "comment_note": "24/12 passage 7h35 (tourné à 9h55) : FB Woto avec @followers (2 liens woto.be bleus, aucune page taguée) + IG woto_app postés. Doublon FB : un 2e commentaire Woto quasi identique (nom complet du modèle) posté à la même minute par une autre session, non supprimé"
   },
   {
    "slot": "2026-12-24T12:15",
