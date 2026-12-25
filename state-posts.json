@@ -2633,6 +2633,44 @@
    "tag_page": "GRS Auto srl (Page, 869 followers, logo identique) : nouvelle page confirmée le 24/12",
    "tag_ig": "aucun (compte Instagram non confirmé)",
    "format": "v2"
+  },
+  {
+   "slot": "2026-12-27T07:30",
+   "garage": "officina-m-basta",
+   "listing": "https://app.woto.be/listings/ford/tourneo-connect/43caa40f-47b9-4893-81f9-0515437abf73",
+   "modele": "Ford Tourneo Connect",
+   "status": "reserve",
+   "boucle": true
+  },
+  {
+   "slot": "2026-12-27T12:15",
+   "garage": "mc-cars",
+   "listing": "https://app.woto.be/listings/citroen/c3/60fff0f3-129b-4362-93ca-2243dd536d8a",
+   "modele": "Citroën C3",
+   "status": "reserve",
+   "boucle": true
+  },
+  {
+   "slot": "2026-12-27T17:00",
+   "garage": "dsh-cars",
+   "listing": "https://app.woto.be/listings/nissan/x-trail/3659b358-550e-405f-b2d9-752e4ef30109",
+   "modele": "Nissan X-Trail",
+   "status": "reserve",
+   "boucle": true
+  },
+  {
+   "slot": "2026-12-27T19:30",
+   "garage": "22296f38-cda0-4881-be12-d173fa8e4662",
+   "listing": "https://app.woto.be/listings/fiat/500/cb21a5b5-b4f5-4cc8-8180-fdc2025fcd7c",
+   "modele": "Fiat 500",
+   "status": "reserve"
+  },
+  {
+   "slot": "2026-12-27T21:30",
+   "garage": "garage-priv-wavre",
+   "listing": "https://app.woto.be/listings/bmw/x5/906dfa43-e5a8-48a6-a73a-3029770e31a0",
+   "modele": "BMW X5",
+   "status": "reserve"
   }
  ]
 }
