@@ -2661,9 +2661,11 @@
   {
    "slot": "2026-12-27T19:30",
    "garage": "22296f38-cda0-4881-be12-d173fa8e4662",
-   "listing": "https://app.woto.be/listings/fiat/500/cb21a5b5-b4f5-4cc8-8180-fdc2025fcd7c",
-   "modele": "Fiat 500",
-   "status": "reserve"
+   "listing": "https://app.woto.be/listings/fiat/500l/168a5f97-923a-44dc-8ef8-79c5dd62e3e1",
+   "modele": "Fiat 500L",
+   "status": "reserve",
+   "boucle": true,
+   "note": "Fiat 500 Collezione (jamais montrée) écartée : photos « en arrivage » et voitures d'autres garages"
   },
   {
    "slot": "2026-12-27T21:30",
