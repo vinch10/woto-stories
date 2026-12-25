@@ -2,35 +2,38 @@
 
 Mis à jour à chaque passage. Heures de Bruxelles. Sur chaque story, Facebook et Instagram : sticker « Voir l'annonce → ».
 
-## Jeudi 24 décembre
-
-Sorties : 7h30 Kia Sportage (Kia), 9h00 Mercedes GLA 200 d (Mercedes-Center Wasmuel), 10h30 Ferrari Mondial T (Luxury), 12h00 BMW X1 (Cardoen), 13h30 Seat Arosa (Chaufours). À venir (programmées FB+IG avec sticker, revérifiées au passage du 24/12 14h12) :
-
-| 15h00 | 16h30 | 18h00 | 19h30 | 21h00 |
-|---|---|---|---|---|
-| <img src="stories/2026-12-24/woto-clio-15h00.jpg" width="140"> | <img src="stories/2026-12-24/woto-duster-16h30.jpg" width="140"> | <img src="stories/2026-12-24/woto-passat-18h00.jpg" width="140"> | <img src="stories/2026-12-24/woto-x4-19h30.jpg" width="140"> | <img src="stories/2026-12-24/woto-alto-21h00.jpg" width="140"> |
-| Renault Clio, PP Auto | Dacia Duster, SabanAuto | Volkswagen Passat, Siyam Cars | BMW X4, DSH Cars | Suzuki Alto, MC Cars |
-
-Suite des garages du 24/12 : Kia, Wasmuel, Luxury, Cardoen, Chaufours, PP Auto, SabanAuto, Siyam, DSH, MC Cars — 10 garages différents. Prix des 5 stories à venir inchangés au scan de 14h12.
-
 ## Vendredi 25 décembre
 
-Programmées FB+IG avec sticker « Voir l'annonce → » (passage du 24/12 8h12, 13h30 refait au passage de 14h12 ; vérifiées dans Contenu → Stories → Planifié : 10 × FB + 10 × IG) :
+Sortie : 7h30 Kia Sportage (Kia). À venir (programmées FB+IG avec sticker, revérifiées au passage du 25/12 8h12 : 9 × FB + 9 × IG de 9h00 à 21h00) :
+
+| 9h00 | 10h30 | 12h00 | 13h30 | 15h00 | 16h30 |
+|---|---|---|---|---|---|
+| <img src="stories/2026-12-25/woto-a5-9h00.jpg" width="140"> | <img src="stories/2026-12-25/woto-partner-10h30.jpg" width="140"> | <img src="stories/2026-12-25/woto-ceed-12h00.jpg" width="140"> | <img src="stories/2026-12-25/woto-levante-13h30.jpg" width="140"> | <img src="stories/2026-12-25/woto-x2-15h00.jpg" width="140"> | <img src="stories/2026-12-25/woto-duster-16h30.jpg" width="140"> |
+| Audi A5 Sportback, Salaz Motors | Peugeot Partner, Wattiez Motors | Kia Ceed, GRS Auto | Maserati Levante, BCS Franzese | BMW X2, Garage Privé Wavre | Dacia Duster, Mons Automobiles |
+
+| 18h00 | 19h30 | 21h00 |
+|---|---|---|
+| <img src="stories/2026-12-25/woto-i20-18h00.jpg" width="140"> | <img src="stories/2026-12-25/woto-grancabrio-19h30.jpg" width="140"> | <img src="stories/2026-12-25/woto-corsa-21h00.jpg" width="140"> |
+| Hyundai i20, Niya Cars | Maserati GranCabrio, Garage Iacono Rosario | Opel Corsa, FDS Motor |
+
+Suite des garages du 25/12 : Kia, Salaz, Wattiez, GRS, BCS, Garage Privé, Mons Automobiles, Niya, Iacono, FDS — 10 garages différents. Aucun doublon avec les publications, stock et prix inchangés au scan du 25/12.
+
+## Samedi 26 décembre
+
+Programmées FB+IG avec sticker « Voir l'annonce → » (passage du 25/12 8h12 ; vérifiées dans Contenu → Stories → Planifié : 10 × FB + 10 × IG) :
 
 | 7h30 | 9h00 | 10h30 | 12h00 | 13h30 |
 |---|---|---|---|---|
-| <img src="stories/2026-12-25/woto-sportage-7h30.jpg" width="160"> | <img src="stories/2026-12-25/woto-a5-9h00.jpg" width="160"> | <img src="stories/2026-12-25/woto-partner-10h30.jpg" width="160"> | <img src="stories/2026-12-25/woto-ceed-12h00.jpg" width="160"> | <img src="stories/2026-12-25/woto-levante-13h30.jpg" width="160"> |
-| Kia Sportage, Kia - La Louvière Motors | Audi A5 Sportback, Salaz Motors | Peugeot Partner, Wattiez Motors | Kia Ceed, GRS Auto | Maserati Levante, BCS Franzese |
+| <img src="stories/2026-12-26/woto-sportage-7h30.jpg" width="160"> | <img src="stories/2026-12-26/woto-vitara-9h00.jpg" width="160"> | <img src="stories/2026-12-26/woto-tipo-10h30.jpg" width="160"> | <img src="stories/2026-12-26/woto-duster-12h00.jpg" width="160"> | <img src="stories/2026-12-26/woto-clio-13h30.jpg" width="160"> |
+| Kia Sportage HEV, Kia - La Louvière Motors | Suzuki Vitara, Gores Pneus Cars | Fiat Tipo, Auto Vedette & Fils | Dacia Duster, Dolce&Cars | Renault Clio, PP Auto |
 
 | 15h00 | 16h30 | 18h00 | 19h30 | 21h00 |
 |---|---|---|---|---|
-| <img src="stories/2026-12-25/woto-x2-15h00.jpg" width="160"> | <img src="stories/2026-12-25/woto-duster-16h30.jpg" width="160"> | <img src="stories/2026-12-25/woto-i20-18h00.jpg" width="160"> | <img src="stories/2026-12-25/woto-grancabrio-19h30.jpg" width="160"> | <img src="stories/2026-12-25/woto-corsa-21h00.jpg" width="160"> |
-| BMW X2, Garage Privé Wavre | Dacia Duster, Mons Automobiles | Hyundai i20, Niya Cars | Maserati GranCabrio, Garage Iacono Rosario | Opel Corsa, FDS Motor |
+| <img src="stories/2026-12-26/woto-sportage-15h00.jpg" width="160"> | <img src="stories/2026-12-26/woto-gls-16h30.jpg" width="160"> | <img src="stories/2026-12-26/woto-911-18h00.jpg" width="160"> | <img src="stories/2026-12-26/woto-arosa-19h30.jpg" width="160"> | <img src="stories/2026-12-26/woto-altea-21h00.jpg" width="160"> |
+| Kia Sportage, Cardoen Mons | Mercedes GLS, Mercedes-Center Wasmuel | Porsche 911 Targa, Luxury Cars Center | SEAT Arosa, Garage des Chaufours | SEAT Altea, Cars To Sale |
 
-Suite des garages du 25/12 : Kia, Salaz, Wattiez, GRS, BCS, Garage Privé, Mons Automobiles, Niya, Iacono, FDS — 10 garages différents, Kia au premier créneau, aucun garage deux fois de suite (24/12 21h00 MC Cars → 25/12 7h30 Kia). Ordre : garages dont la dernière story est la plus ancienne. Jamais montrées : Partner, X2, Corsa. En boucle : Sportage (22/11), A5 (19/11), Ceed (27/11), Levante (15/12), Duster Mons (24/11), i20 (6/12), et GranCabrio (19/12, faute d'autre fiche valable chez Iacono).
+Suite des garages du 26/12 : Kia, Gores, Auto Vedette, Dolce&Cars, PP Auto, Cardoen, Wasmuel, Luxury, Chaufours, Cars To Sale — 10 garages différents, aucun garage deux fois de suite (25/12 21h00 FDS → 26/12 7h30 Kia). Ordre : garages dont la dernière story est la plus ancienne. Jamais montrées : Tipo, Altea. En boucle : Sportage HEV (24/11), Vitara (18/12), Duster (17/12), Clio (19/12), Sportage Cardoen (20/12), Porsche 911 (03/12), et, faute d'autre fiche valable dans leur garage, GLS (publication du 23/12) et Arosa (story du 24/12).
 
-Passage du 24/12 14h12 : scan 617 fiches (47 sans données structurées), aucun nouveau garage. Doublon corrigé : l'Audi A7 (BCS) du 25/12 13h30 sortait aussi en publication le 26/12 17h00 → supprimée dans Meta (FB + IG) et remplacée par la Maserati Levante de BCS (même garage, rotation inchangée). Aucune violation de rotation, rien à rattraper, prix et stock des stories restantes du 24/12 inchangés.
-
-Passage du 24/12 8h12 (lancé 9h55) : scan 617 fiches (47 sans données structurées), 37 vendeurs pros. Nouveau garage : Pzi cars (9 fiches) — le logo de sa page Woto est celui de Cardoen Gangai Mons, donc pas de logo utilisable : sauté tant qu'il n'a pas le sien. Aucun doublon avec les publications, aucune violation de rotation, rien à rattraper. Sautés ce tour-ci : Officina (Tourneo sans photo entière, Partner en publication le 21/12), DBDS (seule voiture en publication le 25/12), Ducati Bruxelles (seule voiture en publication le 24/12), garages sans logo. Écartées : Audi TTS BCS (30 386 km description / 30 586 fiche), BMW M4 BCS (22 490 / 22 000 km), Dacia Duster FDS (13 490 € description / 12 990 € fiche), Ford Fiesta ST, Picanto, X1 et Trafic Mons Automobiles (galeries mélangées avec d'autres voitures, Trafic prix HTVA), toutes les fiches Salaz jamais montrées (galeries mélangées avec des photos d'autres garages ou marchand/export), Alfa MiTo Wattiez (aucune photo avec la voiture entière au format), Mercedes 180 Wattiez (toit coupé par la courbe), Tucson et Quattroporte Iacono (marchand / pièces).
+Passage du 25/12 8h12 : scan 620 fiches (47 sans données structurées), 37 vendeurs pros, aucun nouveau garage (Benoit Prevot = particulier sans page pro). Aucun doublon avec les publications, aucune violation de rotation, rien à rattraper : les stories du 25/12 étaient déjà programmées. Sautés ce tour-ci : Safety Motors (toutes les photos testées trop serrées pour le gabarit, voiture coupée : remplacé par PP Auto, il repasse au prochain tour), Officina (Partner en publication le 21/12, Tourneo sans photo entière), DBDS (seule voiture en publication le 25/12), Ducati Bruxelles (seule voiture en publication le 24/12), garages sans logo (Pzi cars, Imperial Motors, auto bergen, Autobedrijf D&B, AJM Bosch, Piscina, DMK, Decamps, Meticulous, Auto 06 Quaregnon). Écartées : CLA 200 Wasmuel (43 900 € dans la description, 42 900 € sur la fiche), GLE Wasmuel (prix net en plus), 77 fiches Chaufours sur 78 (prix pros + particuliers), Fiat 500 Collezione Dolce&Cars (galerie mélangée), Combo, Mégane 1.2 et Focus Cars To Sale (km description ≠ fiche), Alfa Giulia Luxury (1 km, à restaurer).
 
 Règles : [RULES.md](RULES.md)

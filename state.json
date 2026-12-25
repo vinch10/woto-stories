@@ -3889,7 +3889,8 @@
    "prix": 29890,
    "modele": "Kia Sportage",
    "boucle": true,
-   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+   "note": "rotation des garages, passage du 25/12 8h12 ; Kia en tête de journée ; dernière apparition 24/11 ; photo 0 ; programmé FB+IG avec sticker « Voir l'annonce → » le 25/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-26/woto-sportage-7h30.jpg"
   },
   {
    "slot": "2026-12-26T09:00",
@@ -3900,7 +3901,8 @@
    "prix": 17590,
    "modele": "Suzuki Vitara",
    "boucle": true,
-   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+   "note": "rotation des garages, passage du 25/12 8h12 ; dernière apparition 18/12 ; photo 0 ; programmé FB+IG avec sticker « Voir l'annonce → » le 25/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-26/woto-vitara-9h00.jpg"
   },
   {
    "slot": "2026-12-26T10:30",
@@ -3911,7 +3913,8 @@
    "prix": 9750,
    "modele": "Fiat Tipo",
    "boucle": false,
-   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+   "note": "rotation des garages, passage du 25/12 8h12 ; jamais montrée ; photo 2 (la 1re porte un bandeau texte) ; programmé FB+IG avec sticker « Voir l'annonce → » le 25/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-26/woto-tipo-10h30.jpg"
   },
   {
    "slot": "2026-12-26T12:00",
@@ -3922,7 +3925,8 @@
    "prix": 9800,
    "modele": "Dacia Duster",
    "boucle": true,
-   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+   "note": "rotation des garages, passage du 25/12 8h12 ; dernière apparition 17/12 ; Fiat 500 Collezione écartée (galerie mélangée) ; photo 0 ; programmé FB+IG avec sticker « Voir l'annonce → » le 25/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-26/woto-duster-12h00.jpg"
   },
   {
    "slot": "2026-12-26T13:30",
@@ -3933,7 +3937,8 @@
    "prix": 6999,
    "modele": "Renault Clio",
    "boucle": true,
-   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+   "note": "rotation des garages, passage du 25/12 8h12 ; PP Auto à la place de Safety Motors (photos des fiches trop serrées pour le gabarit : Partner, 2008, Berlingo, V60, Mii, Aygo testés) ; dernière apparition 19/12 ; photo 0 ; programmé FB+IG avec sticker « Voir l'annonce → » le 25/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-26/woto-clio-13h30.jpg"
   },
   {
    "slot": "2026-12-26T15:00",
@@ -3944,7 +3949,8 @@
    "prix": 12999,
    "modele": "Kia Sportage",
    "boucle": true,
-   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+   "note": "rotation des garages, passage du 25/12 8h12 ; dernière apparition 20/12 ; Berlingo en publication le 26/12 ; photo 6, --photo-h 810 ; programmé FB+IG avec sticker « Voir l'annonce → » le 25/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-26/woto-sportage-15h00.jpg"
   },
   {
    "slot": "2026-12-26T16:30",
@@ -3955,40 +3961,44 @@
    "prix": 104900,
    "modele": "Mercedes GLS 350 d",
    "boucle": true,
-   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+   "note": "rotation des garages, passage du 25/12 8h12 ; CLA (prix description ≠ fiche) et GLE (prix net en plus) écartés, GLA vue le 24/12 ; GLS vue en publication le 23/12 ; photo 0, focus 0.6 ; programmé FB+IG avec sticker « Voir l'annonce → » le 25/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-26/woto-gls-16h30.jpg"
   },
   {
    "slot": "2026-12-26T18:00",
    "garage": "luxury-cars-center-by-alfonso",
    "listing": "https://www.woto.be/listings/porsche/911/29174c5d-b83f-422a-ab71-3e051e9159af",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 74999,
    "modele": "Porsche 911 Targa",
    "boucle": true,
-   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+   "note": "rotation des garages, passage du 25/12 8h12 ; dernière apparition 03/12 ; Giulia écartée (1 km, à restaurer) ; photo 0 ; programmé FB+IG avec sticker « Voir l'annonce → » le 25/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-26/woto-911-18h00.jpg"
   },
   {
    "slot": "2026-12-26T19:30",
    "garage": "garage-des-chaufours",
    "listing": "https://www.woto.be/listings/seat/arosa/a15d87e3-9222-4eef-8ba7-546b211f8fd0",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 3999,
    "modele": "SEAT Arosa",
    "boucle": true,
-   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+   "note": "rotation des garages, passage du 25/12 8h12 ; seule fiche Chaufours sans double prix pros/particuliers, vue le 24/12 (règle : le garage passe quand même) ; km Car-Pass 122 984 ; photo 6 ; programmé FB+IG avec sticker « Voir l'annonce → » le 25/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-26/woto-arosa-19h30.jpg"
   },
   {
    "slot": "2026-12-26T21:00",
    "garage": "492cd13f-2cff-4136-bf51-33af2631c1dd",
    "listing": "https://www.woto.be/listings/seat/altea/68f731ff-e5fa-4c2f-8a4d-962bd0145c1a",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "prix": 2400,
    "modele": "SEAT Altea Freetrack",
    "boucle": false,
-   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+   "note": "rotation des garages, passage du 25/12 8h12 ; jamais montrée ; Combo, Mégane et Focus écartées (km description ≠ fiche) ; photo 0 ; programmé FB+IG avec sticker « Voir l'annonce → » le 25/12, vérifié dans Contenu → Stories → Planifié",
+   "visuel": "stories/2026-12-26/woto-altea-21h00.jpg"
   }
  ]
 }
