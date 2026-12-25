@@ -3830,7 +3830,8 @@
    "modele": "Dacia Duster",
    "boucle": true,
    "note": "rotation des garages, passage du 24/12 8h12 (lancé 9h55) ; Fiesta ST, Picanto, X1, Trafic écartés (galeries mélangées / prix HTVA) ; Duster vu le 24/11 ; programmé FB+IG avec sticker « Voir l'annonce → » le 24/12, vérifié dans Contenu → Stories → Planifié",
-   "visuel": "stories/2026-12-25/woto-duster-16h30.jpg"
+   "visuel": "stories/2026-12-25/woto-duster-16h30.jpg",
+   "alerte": "25/12 14h12 : fiche marquée vendue (SoldOut) sur woto.be, absente du sitemap ; story laissée en place (règle : ne rien supprimer), signalée à Vincent"
   },
   {
    "slot": "2026-12-25T18:00",
