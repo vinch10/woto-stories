@@ -3879,6 +3879,116 @@
    "boucle": true,
    "note": "remplace l'Audi A7 (doublon avec la publication du 26/12), même garage pour garder la rotation ; dernière apparition 15/12 (passage 24/12 14h12) ; 2e photo (3/4 arrière), --photo-h 812 ; fiche contrôlée (49 990 €, 81 000 km, aucun autre prix) ; programmé FB+IG avec sticker « Voir l'annonce → » le 24/12, vérifié dans Contenu → Stories → Planifié",
    "visuel": "stories/2026-12-25/woto-levante-13h30.jpg"
+  },
+  {
+   "slot": "2026-12-26T07:30",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/sportage/af5f8a2b-f5f1-4589-af21-a9351d1b1a21",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 29890,
+   "modele": "Kia Sportage",
+   "boucle": true,
+   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+  },
+  {
+   "slot": "2026-12-26T09:00",
+   "garage": "gores-pneus-cars",
+   "listing": "https://www.woto.be/listings/suzuki/vitara/eff9b4e2-19b3-4f95-bb0e-9f96cb5045f5",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 17590,
+   "modele": "Suzuki Vitara",
+   "boucle": true,
+   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+  },
+  {
+   "slot": "2026-12-26T10:30",
+   "garage": "auto-vedette-fils-srl",
+   "listing": "https://www.woto.be/listings/fiat/tipo/9dfd27f4-5d98-41e7-9765-9c5c51961039",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 9750,
+   "modele": "Fiat Tipo",
+   "boucle": false,
+   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+  },
+  {
+   "slot": "2026-12-26T12:00",
+   "garage": "22296f38-cda0-4881-be12-d173fa8e4662",
+   "listing": "https://www.woto.be/listings/dacia/duster/b953efe1-543e-4d4d-93c0-02dd493b68e1",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 9800,
+   "modele": "Dacia Duster",
+   "boucle": true,
+   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+  },
+  {
+   "slot": "2026-12-26T13:30",
+   "garage": "safety-motors",
+   "listing": "https://www.woto.be/utilitaires/peugeot/partner/53bda3a9-5f7c-4d9a-8ed8-ef67039805e7",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 8990,
+   "modele": "Peugeot Partner",
+   "boucle": false,
+   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+  },
+  {
+   "slot": "2026-12-26T15:00",
+   "garage": "cardoen-mons",
+   "listing": "https://www.woto.be/listings/kia/sportage/f954aa9c-234e-4ca1-96a2-c5c9039f8ac5",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 12999,
+   "modele": "Kia Sportage",
+   "boucle": true,
+   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+  },
+  {
+   "slot": "2026-12-26T16:30",
+   "garage": "ryan-khemir",
+   "listing": "https://www.woto.be/listings/mercedes-benz/gls-350/f7bf3d1f-6dc9-4a99-8d3b-95c3780ac711",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 104900,
+   "modele": "Mercedes GLS 350 d",
+   "boucle": true,
+   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+  },
+  {
+   "slot": "2026-12-26T18:00",
+   "garage": "luxury-cars-center-by-alfonso",
+   "listing": "https://www.woto.be/listings/porsche/911/29174c5d-b83f-422a-ab71-3e051e9159af",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 74999,
+   "modele": "Porsche 911 Targa",
+   "boucle": true,
+   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+  },
+  {
+   "slot": "2026-12-26T19:30",
+   "garage": "garage-des-chaufours",
+   "listing": "https://www.woto.be/listings/seat/arosa/a15d87e3-9222-4eef-8ba7-546b211f8fd0",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 3999,
+   "modele": "SEAT Arosa",
+   "boucle": true,
+   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
+  },
+  {
+   "slot": "2026-12-26T21:00",
+   "garage": "492cd13f-2cff-4136-bf51-33af2631c1dd",
+   "listing": "https://www.woto.be/listings/seat/altea/68f731ff-e5fa-4c2f-8a4d-962bd0145c1a",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "prix": 2400,
+   "modele": "SEAT Altea Freetrack",
+   "boucle": false,
+   "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
   }
  ]
 }
