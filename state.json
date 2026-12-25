@@ -3926,13 +3926,13 @@
   },
   {
    "slot": "2026-12-26T13:30",
-   "garage": "safety-motors",
-   "listing": "https://www.woto.be/utilitaires/peugeot/partner/53bda3a9-5f7c-4d9a-8ed8-ef67039805e7",
+   "garage": "ppauto",
+   "listing": "https://www.woto.be/listings/renault/clio/f85516fa-f766-4df4-8424-a2051c5919b2",
    "channel": "meta_sticker",
    "status": "reserve",
-   "prix": 8990,
-   "modele": "Peugeot Partner",
-   "boucle": false,
+   "prix": 6999,
+   "modele": "Renault Clio",
+   "boucle": true,
    "note": "rotation des garages, passage du 25/12 8h12 ; réservé"
   },
   {
