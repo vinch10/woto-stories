@@ -5,12 +5,12 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Vendredi 25 décembre
 
-Sorti : 7h30 (Kia Ceed, Kia - La Louvière Motors), commentaires FB + IG postés. Restent 12h15, 17h, 19h30 et 21h30 : programmés FB + IG au nouveau format (passage du 23/12 9h47), revérifiés dans l'onglet Programmé le 25/12 à 10h, tous au stock au même prix au scan du 25/12 9h53. Rotation, garages dont la dernière publication est la plus ancienne : Kia - La Louvière Motors (premier créneau libre), Cars To Sale, Salaz Motors, Siyam Cars, DBDS Automotive. Suite des garages du 23 au 25/12 sans répétition. Aucun nouveau garage pro aux scans du 23/12 (8 vendeurs particuliers sans page pro). Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Auto 06 Quaregnon, Decamps Auto's. Écartées : Kia Sportage GT Line (story du 24/12), Audi Q3 Sportback, Tiguan et Octavia SW Salaz (photos d'autres voitures), Audi A5 Sportback Salaz (voiture coupée au rendu), Renault Mégane et Opel Insignia Cars To Sale (kilométrage différent entre fiche et description).
+Sortis : 7h30 (Kia Ceed, Kia - La Louvière Motors) et 12h15 (Peugeot 206 CC, Cars To Sale), commentaires FB + IG postés. Restent 17h, 19h30 et 21h30 : programmés FB + IG au nouveau format (passage du 23/12 9h47), revérifiés dans l'onglet Programmé le 25/12 à 15h55 (26 publications à venir du 25 au 27/12, deux par créneau, aucune à l'ancien format), tous au stock au même prix au scan du 25/12 15h54. Suite des garages du 25 au 27/12 sans répétition : Kia - La Louvière Motors, Cars To Sale, Salaz Motors, Siyam Cars, DBDS Automotive / SabanAuto Quaregnon, Cardoen Mons, BCS Franzese, Auto Vedette & Fils, Grs Auto / Officina M Basta, MC Cars, DSH Cars, Dolce&Cars, Garage Privé Wavre. Aucun nouveau garage pro au scan du 25/12 15h54 (620 fiches, 37 vendeurs, tous connus). Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Auto 06 Quaregnon, Decamps Auto's, Pzi cars, Anka motors.
 
-| 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|
-| <img src="posts/2026-12-25/woto-peugeot-206-cc-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-25/woto-bmw-216d-17h-fb.jpg" width="160"> | <img src="posts/2026-12-25/woto-vw-golf-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-25/woto-renault-clio-21h30-fb.jpg" width="160"> |
-| Peugeot 206 CC 1.6i, Cars To Sale (2 500 €, sans tag, jamais montrée) | BMW 216d Active Tourer, Salaz Motors (6 990 €, tag FB, boucle) | Volkswagen Golf 1.0 eTSI, Siyam Cars (20 490 €, tag FB, jamais montrée) | Renault Clio V 1.0 TCe 90 Zen, DBDS Automotive (11 990 €, sans tag, boucle) |
+| 17h | 19h30 | 21h30 |
+|---|---|---|
+| <img src="posts/2026-12-25/woto-bmw-216d-17h-fb.jpg" width="160"> | <img src="posts/2026-12-25/woto-vw-golf-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-25/woto-renault-clio-21h30-fb.jpg" width="160"> |
+| BMW 216d Active Tourer, Salaz Motors (6 990 €, tag FB, boucle) | Volkswagen Golf 1.0 eTSI, Siyam Cars (20 490 €, tag FB, jamais montrée) | Renault Clio V 1.0 TCe 90 Zen, DBDS Automotive (11 990 €, sans tag, boucle) |
 
 ## Samedi 26 décembre
 
