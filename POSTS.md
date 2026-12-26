@@ -5,7 +5,7 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Samedi 26 décembre
 
-Sorti : 7h30 (Mercedes-Benz CLA 200 Shooting Brake, SabanAuto Quaregnon). Restent 12h15, 17h, 19h30 et 21h30 : programmés FB + IG au nouveau format (passage du 24/12 9h47), revérifiés dans l'onglet Programmé le 26/12 à 9h55, tous au stock au même prix au scan du 26/12 9h54.
+Sorti : 7h30 (Mercedes-Benz CLA 200 Shooting Brake, SabanAuto Quaregnon). Restent 12h15, 17h, 19h30 et 21h30 : programmés FB + IG au nouveau format (passage du 24/12 9h47), revérifiés dans l'onglet Programmé le 26/12 à 9h55 et 15h55 (26 publications du 26/12 17h au 28/12 21h30, toutes au nouveau format), tous au stock au même prix au scan du 26/12 15h52 (622 fiches, aucun nouveau garage pro).
 
 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|
