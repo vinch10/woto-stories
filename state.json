@@ -4164,11 +4164,11 @@
   {
    "slot": "2026-12-28T13:30",
    "garage": "mons-automobiles",
-   "listing": "https://www.woto.be/listings/ford/fiesta/2d071684-2667-4df0-a2a1-783b90cfb6e4",
-   "modele": "Ford Fiesta",
-   "prix": 21999,
+   "listing": "https://www.woto.be/listings/skoda/scala/f2eda74e-03cb-49e7-b768-9018943c0977",
+   "modele": "Škoda Scala",
+   "prix": 16999,
    "status": "reserve",
-   "boucle": false,
+   "boucle": true,
    "channel": "meta_sticker"
   },
   {
