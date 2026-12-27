@@ -11,7 +11,7 @@ Sorties : 7h30 Kia Stonic (Kia), 9h00 Mini Cooper (SabanAuto), 10h30 Audi A6 (Si
 | <img src="stories/2026-12-27/woto-3008-15h00.jpg" width="140"> | <img src="stories/2026-12-27/woto-mercedes180-16h30.jpg" width="140"> | <img src="stories/2026-12-27/woto-318d-18h00.jpg" width="140"> | <img src="stories/2026-12-27/woto-m3-19h30.jpg" width="140"> | <img src="stories/2026-12-27/woto-218i-21h00.jpg" width="140"> |
 | Peugeot 3008, Salaz Motors | Mercedes 180, Wattiez Motors | BMW 318d, GRS Auto | BMW M3 Competition, BCS Franzese | BMW 218i Active Tourer, Garage Privé Wavre |
 
-Suite des garages du 27/12 : Kia, SabanAuto, Siyam, DSH, MC Cars, Salaz, Wattiez, GRS, BCS, Garage Privé — 10 garages différents. Scan du 27/12 : les 5 voitures à venir sont au stock, prix inchangés.
+Suite des garages du 27/12 : Kia, SabanAuto, Siyam, DSH, MC Cars, Salaz, Wattiez, GRS, BCS, Garage Privé — 10 garages différents. Contrôle du passage de 14h12 (27/12) : scan 623 fiches (47 en erreur), 39 vendeurs pros, aucun nouveau garage ; les 5 voitures à venir aujourd'hui et les 10 de demain sont au stock, prix inchangés, aucun doublon avec les publications, rotation respectée ; agenda Meta : 2 × (FB + IG) par créneau de 15h00 à 21h00 aujourd'hui et de 7h30 à 21h00 demain.
 
 ## Lundi 28 décembre
 
