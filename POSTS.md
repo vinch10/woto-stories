@@ -5,12 +5,12 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Dimanche 27 décembre
 
-Sortis : 7h30 (Ford Tourneo Connect, Officina M Basta) et 12h15 (Citroën C3, MC Cars), premiers commentaires postés. Restent 17h, 19h30 et 21h30 : programmés FB + IG au nouveau format (passage du 25/12), revérifiés dans l'onglet Programmé le 27/12 à 13h35. Suite des garages du 27 au 29/12 sans répétition.
+Sortis : 7h30 (Ford Tourneo Connect, Officina M Basta), 12h15 (Citroën C3, MC Cars), 17h (Nissan X-Trail, DSH Cars) et 19h30 (Fiat 500L, Dolce&Cars). Reste 21h30 : programmé FB + IG au nouveau format, revérifié dans l'onglet Programmé le 27/12 à 20h05 (recherche « BMW X5 », Woto et woto_app à 21:30). Passage du 27/12 15h47 (lancé à 19h58) : les 15 créneaux du 27 au 29/12 sont pleins dans Meta, au nouveau format, rotation respectée (aucun garage deux fois de suite ni deux fois le même jour), prix inchangés au scan. Scan 27/12 20h : 639 fiches (47 en erreur). Nouveaux vendeurs pros : JMP CARS (13 fiches, l'image de sa page pro est une photo de façade : logo à fournir, passera en tête du tour dès qu'il est là) et Cars 28 (1 seule fiche « marchand / export », écartée). Prochain créneau libre : 30/12 7h30, pour Kia - La Louvière Motors (règle du 12/12) si aucun nouveau garage avec logo ne passe avant.
 
-| 17h | 19h30 | 21h30 |
-|---|---|---|
-| <img src="posts/2026-12-27/woto-nissan-x-trail-17h-fb.jpg" width="160"> | <img src="posts/2026-12-27/woto-fiat-500l-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-27/woto-bmw-x5-21h30-fb.jpg" width="160"> |
-| Nissan X-Trail e-Power e-4ORCE Tekna, DSH Cars (25 990 €, tag FB, boucle) | Fiat 500L City Cross 1.4, Dolce&Cars (9 990 €, sans tag, boucle) | BMW X5 M60i xDrive, Garage Privé Wavre (98 995 €, sans tag, jamais montrée) |
+| 21h30 |
+|---|
+| <img src="posts/2026-12-27/woto-bmw-x5-21h30-fb.jpg" width="160"> |
+| BMW X5 M60i xDrive, Garage Privé Wavre (98 995 €, sans tag, jamais montrée) |
 
 ## Lundi 28 décembre
 
