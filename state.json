@@ -4144,9 +4144,9 @@
   {
    "slot": "2026-12-28T10:30",
    "garage": "3fdb0582-46f8-4f25-846e-ebe7b6b16b5f",
-   "listing": "https://www.woto.be/listings/bmw/320/9afb94cb-1333-4ac5-9ff7-e57b81af6c8a",
-   "modele": "BMW 320",
-   "prix": 26490,
+   "listing": "https://www.woto.be/listings/mini/cooper-c/2dd4431b-8ffd-4046-ba7c-8a8903b49608",
+   "modele": "Mini Cooper C",
+   "prix": 23990,
    "status": "reserve",
    "boucle": false,
    "channel": "meta_sticker"
@@ -4174,19 +4174,19 @@
   {
    "slot": "2026-12-28T15:00",
    "garage": "a22d1a8b-05df-425d-a217-94aee452fb37",
-   "listing": "https://www.woto.be/listings/bmw/520/20bed542-2e8a-48ed-a67f-48b259d5461b",
-   "modele": "BMW 520",
-   "prix": 5999,
+   "listing": "https://www.woto.be/listings/skoda/octavia/9bbd6984-fe5b-4503-b919-a5f6cb234a8f",
+   "modele": "Škoda Octavia",
+   "prix": 12499,
    "status": "reserve",
-   "boucle": false,
+   "boucle": true,
    "channel": "meta_sticker"
   },
   {
    "slot": "2026-12-28T16:30",
    "garage": "2c8f7c17-8ee6-4a02-b43d-f35698782b78",
-   "listing": "https://www.woto.be/listings/hyundai/tucson/6ad01fa0-18d7-4e4d-a276-7718ea131ca7",
-   "modele": "Hyundai Tucson",
-   "prix": 15000,
+   "listing": "https://www.woto.be/utilitaires/mercedes-benz/sprinter/fb47546a-b912-4fc2-93d1-4ed45157aeef",
+   "modele": "Mercedes-Benz Sprinter",
+   "prix": 28000,
    "status": "reserve",
    "boucle": false,
    "channel": "meta_sticker"
@@ -4194,9 +4194,9 @@
   {
    "slot": "2026-12-28T18:00",
    "garage": "fds-motor",
-   "listing": "https://www.woto.be/listings/seat/ibiza/be25f6ab-1349-4741-9184-b5776f6024e4",
-   "modele": "SEAT Ibiza",
-   "prix": 13990,
+   "listing": "https://www.woto.be/listings/seat/leon/c1893aaf-bf30-49fc-b045-9102561aa88e",
+   "modele": "SEAT Leon",
+   "prix": 10990,
    "status": "reserve",
    "boucle": false,
    "channel": "meta_sticker"
@@ -4204,9 +4204,9 @@
   {
    "slot": "2026-12-28T19:30",
    "garage": "gores-pneus-cars",
-   "listing": "https://www.woto.be/listings/volkswagen/beetle/deffae0f-61cc-45e0-8fda-8a27a15f1096",
-   "modele": "Volkswagen Beetle",
-   "prix": 8990,
+   "listing": "https://www.woto.be/listings/ford/fiesta/9677fa68-49f6-456d-b2cf-c32e1ecfc533",
+   "modele": "Ford Fiesta",
+   "prix": 6390,
    "status": "reserve",
    "boucle": true,
    "channel": "meta_sticker"
@@ -4214,8 +4214,8 @@
   {
    "slot": "2026-12-28T21:00",
    "garage": "auto-vedette-fils-srl",
-   "listing": "https://www.woto.be/listings/fiat/500l/1a3dff6e-cb1c-47f9-8ef6-87261d97fe32",
-   "modele": "Fiat 500L",
+   "listing": "https://www.woto.be/listings/dacia/duster/b5efd506-dc6b-49f7-89e6-c7203ec832d2",
+   "modele": "Dacia Duster",
    "prix": 9990,
    "status": "reserve",
    "boucle": true,
