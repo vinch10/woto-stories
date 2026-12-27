@@ -292,5 +292,19 @@
     "logo": null,
     "logo_box": null,
     "note": "nouveau garage repéré au scan du 24/12 (9 fiches) ; le logo de sa page Woto est celui de Cardoen Gangai Mons : pas de logo utilisable, garage sauté tant qu'il n'a pas son propre logo"
+  },
+  "b35b89ea-0e4e-48ad-8a48-54f0f429c2d0": {
+    "name": "Garage des Fagnes",
+    "page": "https://app.woto.be/professional/b35b89ea-0e4e-48ad-8a48-54f0f429c2d0",
+    "logo": "assets/logos/garage-des-fagnes.png",
+    "logo_box": "480x150",
+    "ajoute": "2026-12-27"
+  },
+  "3fdb0582-46f8-4f25-846e-ebe7b6b16b5f": {
+    "name": "L’écrin Automobile",
+    "page": "https://app.woto.be/professional/3fdb0582-46f8-4f25-846e-ebe7b6b16b5f",
+    "logo": "assets/logos/ecrin-automobile.png",
+    "logo_box": "323x170",
+    "ajoute": "2026-12-27"
   }
 }
