@@ -2644,7 +2644,7 @@
       "tag_ig": "aucun (compte Instagram non confirmé)",
       "format": "v2",
       "comment": "ok",
-      "comment_note": "vu le 27/12 à 13h40 : commentaires FB + IG déjà présents (postés par un autre passage)"
+      "comment_note": "27/12 passage 13h32 (tâche de 12h35) : FB Woto (2 liens woto.be bleus, aucune page taguée) + IG woto_app postés (« La Ford Puma »)"
     },
     {
       "slot": "2026-12-27T07:30",
@@ -2680,7 +2680,9 @@
       "tag_ig": "aucun (compte Instagram non confirmé)",
       "visuel_fb": "posts/2026-12-27/woto-citroen-c3-12h15-fb.jpg",
       "visuel_ig": "posts/2026-12-27/woto-citroen-c3-12h15-ig.jpg",
-      "programme": "25/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé"
+      "programme": "25/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, vérifiés dans l'onglet Programmé",
+      "comment": "ok",
+      "comment_note": "27/12 passage 13h45 : FB Woto sans @followers (2 liens woto.be bleus, aucune page taguée) + IG woto_app postés (« La Citroën C3 1.2 »)"
     },
     {
       "slot": "2026-12-27T17:00",
