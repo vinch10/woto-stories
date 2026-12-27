@@ -2,35 +2,33 @@
 
 Mis à jour à chaque passage. Heures de Bruxelles. Sur chaque story, Facebook et Instagram : sticker « Voir l'annonce → ».
 
-## Samedi 26 décembre
+## Dimanche 27 décembre
 
-Sorties : 7h30 Kia Sportage HEV (Kia), 9h00 Suzuki Vitara (Gores Pneus Cars), 10h30 Fiat Tipo (Auto Vedette), 12h00 Dacia Duster (Dolce&Cars), 13h30 Renault Clio (PP Auto) : en ligne sur FB et IG (contrôle du 26/12 14h12). À venir (programmées FB+IG avec sticker, vérifiées au passage du 26/12 14h12 dans Contenu > Stories > Planifié : 15h00 à 21h00, 2 × par créneau) :
+Sorties : 7h30 Kia Stonic (Kia), 9h00 Mini Cooper (SabanAuto), 10h30 Audi A6 (Siyam Cars), 12h00 Toyota Yaris Hybrid (DSH Cars), 13h30 Suzuki Wagon R (MC Cars). À venir (programmées FB+IG avec sticker, vérifiées au passage du 27/12 dans Contenu > Stories > Planifié : 15h00 à 21h00, 2 × par créneau) :
 
 | 15h00 | 16h30 | 18h00 | 19h30 | 21h00 |
 |---|---|---|---|---|
-| <img src="stories/2026-12-26/woto-sportage-15h00.jpg" width="140"> | <img src="stories/2026-12-26/woto-gls-16h30.jpg" width="140"> | <img src="stories/2026-12-26/woto-911-18h00.jpg" width="140"> | <img src="stories/2026-12-26/woto-arosa-19h30.jpg" width="140"> | <img src="stories/2026-12-26/woto-altea-21h00.jpg" width="140"> |
-| Kia Sportage, Cardoen Mons | Mercedes GLS, Mercedes-Center Wasmuel | Porsche 911 Targa, Luxury Cars Center | SEAT Arosa, Garage des Chaufours | SEAT Altea, Cars To Sale |
+| <img src="stories/2026-12-27/woto-3008-15h00.jpg" width="140"> | <img src="stories/2026-12-27/woto-mercedes180-16h30.jpg" width="140"> | <img src="stories/2026-12-27/woto-318d-18h00.jpg" width="140"> | <img src="stories/2026-12-27/woto-m3-19h30.jpg" width="140"> | <img src="stories/2026-12-27/woto-218i-21h00.jpg" width="140"> |
+| Peugeot 3008, Salaz Motors | Mercedes 180, Wattiez Motors | BMW 318d, GRS Auto | BMW M3 Competition, BCS Franzese | BMW 218i Active Tourer, Garage Privé Wavre |
 
-Suite des garages du 26/12 : Kia, Gores, Auto Vedette, Dolce&Cars, PP Auto, Cardoen, Wasmuel, Luxury, Chaufours, Cars To Sale — 10 garages différents. Scans du 26/12 (8h12 et 14h12) : toutes au stock, prix inchangés.
+Suite des garages du 27/12 : Kia, SabanAuto, Siyam, DSH, MC Cars, Salaz, Wattiez, GRS, BCS, Garage Privé — 10 garages différents. Scan du 27/12 : les 5 voitures à venir sont au stock, prix inchangés.
 
-## Dimanche 27 décembre
+## Lundi 28 décembre
 
-Programmées FB+IG avec sticker « Voir l'annonce → » (passage du 26/12 8h12 ; vérifiées dans l'agenda Meta : 10 × FB + 10 × IG) :
+Programmées FB+IG avec sticker « Voir l'annonce → » (passage du 27/12 ; vérifiées dans Contenu > Stories > Planifié : 10 × FB + 10 × IG) :
 
 | 7h30 | 9h00 | 10h30 | 12h00 | 13h30 |
 |---|---|---|---|---|
-| <img src="stories/2026-12-27/woto-stonic-7h30.jpg" width="160"> | <img src="stories/2026-12-27/woto-mini-9h00.jpg" width="160"> | <img src="stories/2026-12-27/woto-a6-10h30.jpg" width="160"> | <img src="stories/2026-12-27/woto-yaris-12h00.jpg" width="160"> | <img src="stories/2026-12-27/woto-wagonr-13h30.jpg" width="160"> |
-| Kia Stonic, Kia - La Louvière Motors | Mini Cooper, SabanAuto Quaregnon | Audi A6, Siyam Cars | Toyota Yaris Hybrid, DSH Cars | Suzuki Wagon R, MC Cars |
+| <img src="stories/2026-12-28/woto-ceed-7h30.jpg" width="160"> | <img src="stories/2026-12-28/woto-polo-9h00.jpg" width="160"> | <img src="stories/2026-12-28/woto-mini-10h30.jpg" width="160"> | <img src="stories/2026-12-28/woto-panda-12h00.jpg" width="160"> | <img src="stories/2026-12-28/woto-scala-13h30.jpg" width="160"> |
+| Kia Ceed, Kia - La Louvière Motors | Volkswagen Polo, Garage des Fagnes (nouveau) | Mini Cooper C, L'écrin Automobile (nouveau) | Fiat Panda, Dolce&Cars | Škoda Scala, Mons Automobiles |
 
 | 15h00 | 16h30 | 18h00 | 19h30 | 21h00 |
 |---|---|---|---|---|
-| <img src="stories/2026-12-27/woto-3008-15h00.jpg" width="160"> | <img src="stories/2026-12-27/woto-mercedes180-16h30.jpg" width="160"> | <img src="stories/2026-12-27/woto-318d-18h00.jpg" width="160"> | <img src="stories/2026-12-27/woto-m3-19h30.jpg" width="160"> | <img src="stories/2026-12-27/woto-218i-21h00.jpg" width="160"> |
-| Peugeot 3008, Salaz Motors | Mercedes 180, Wattiez Motors | BMW 318d, GRS Auto | BMW M3 Competition, BCS Franzese | BMW 218i Active Tourer, Garage Privé Wavre |
+| <img src="stories/2026-12-28/woto-octavia-15h00.jpg" width="160"> | <img src="stories/2026-12-28/woto-sprinter-16h30.jpg" width="160"> | <img src="stories/2026-12-28/woto-leon-18h00.jpg" width="160"> | <img src="stories/2026-12-28/woto-fiesta-19h30.jpg" width="160"> | <img src="stories/2026-12-28/woto-duster-21h00.jpg" width="160"> |
+| Škoda Octavia, Niya Cars | Mercedes Sprinter, Garage Rosario Iacono | SEAT Leon, FDS Motor | Ford Fiesta, Gores Pneus Cars | Dacia Duster, Auto Vedette & Fils |
 
-Suite des garages du 27/12 : Kia, SabanAuto, Siyam, DSH, MC Cars, Salaz, Wattiez, GRS, BCS, Garage Privé — 10 garages différents, aucun deux fois de suite (26/12 21h00 Cars To Sale → 27/12 7h30 Kia). Ordre : garages dont la dernière story est la plus ancienne. Jamais montrées : Mini, A6, 3008, Mercedes 180, 218i. En boucle : Stonic (24/11), Yaris (17/12), Wagon R (22/12, seule fiche MC Cars possible : C3 en publication le 27/12, Alto le 24/12), 318d (01/12), M3 (17/12).
+Suite des garages du 28/12 : Kia, Garage des Fagnes, L'écrin, Dolce&Cars, Mons Automobiles, Niya, Iacono, FDS, Gores, Auto Vedette — 10 garages différents, aucun deux fois de suite (27/12 21h00 Garage Privé → 28/12 7h30 Kia). Jamais montrées : Polo, Mini, Sprinter, Leon. En boucle : Ceed (25/11), Panda (21/12), Scala (25/11), Octavia (07/12), Fiesta (23/12, toutes les voitures Gores passées depuis moins de 7 jours : la plus ancienne), Duster (21/12).
 
-Passage du 26/12 8h12 : scan 621 fiches (47 en erreur), 37 vendeurs pros, aucun nouveau garage. Aucun doublon avec les publications, aucune violation de rotation, rien à rattraper. Sautés ce tour-ci : Safety Motors (photos panoramiques trop serrées pour le gabarit, CLA 180 et Range Rover testés ; Range Rover aussi écarté pour 26 900 € dans la description contre 26 990 € sur la fiche), Officina (Tourneo en publication le 27/12, Partner le 21/12), DBDS et Ducati Bruxelles (seule voiture en publication récente), garages sans logo. Écartées : BMW 318i et Kia Sportage Black Edition SabanAuto (km description ≠ fiche), Audi Q5 Salaz (galerie mélangée avec des photos d'un autre garage), Audi RS4 BCS (32 000 km description, 32 872 fiche), Yaris remplace le M2 DSH (prix description ≠ fiche).
-
-Passage du 26/12 14h12 : scan 622 fiches (47 en erreur), 37 vendeurs pros, aucun nouveau garage. Stories du jour et de demain toutes présentes dans Meta (FB + IG), aucun doublon avec les publications à venir, aucune violation de rotation, rien à rattraper ni à programmer. Note : la vue semaine de l'agenda Meta n'affiche pas les stories du jour ; contrôle fait dans Contenu > Stories (Actif / Planifié).
+Passage du 27/12 : scan 623 fiches (47 en erreur), 39 vendeurs pros. Deux nouveaux garages ajoutés à `garages.json` avec leur logo : Garage des Fagnes (4 voitures) et L'écrin Automobile (3 voitures), passés en tête du tour. Aucun doublon avec les publications, aucune violation de rotation, rien à rattraper. Sauté ce tour-ci : Safety Motors (photos du Volvo V60 trop serrées pour le gabarit, comme le 26/12), DBDS, Ducati Bruxelles et Officina (seules voitures en publication récente), garages sans logo. Écartées : BMW 320 L'écrin (prix HTVA pour professionnels dans la description ; Macan déjà en publication le 29/12), BMW 520 Niya et Hyundai Tucson Iacono (réservés marchands / export), BMW i3 Mons (réservée aux professionnels), Ford Fiesta ST Mons (galerie mélangée avec d'autres voitures), Fiat 500 Dolce (galerie mélangée, bandeau « en arrivage »), SEAT Ibiza et Dacia Duster FDS (prix description ≠ fiche), VW Beetle Gores (km description ≠ fiche), Fiat 500L Auto Vedette (prix description ≠ fiche), Maserati Quattroporte Iacono (pièces).
 
 Règles : [RULES.md](RULES.md)

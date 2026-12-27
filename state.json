@@ -4127,9 +4127,10 @@
    "listing": "https://www.woto.be/listings/kia/ceed/fd7180b9-a309-426f-9bb2-8537eb4d395c",
    "modele": "Kia Ceed",
    "prix": 15890,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-28/woto-ceed-7h30.jpg"
   },
   {
    "slot": "2026-12-28T09:00",
@@ -4137,9 +4138,10 @@
    "listing": "https://www.woto.be/listings/volkswagen/polo/c2acbecc-bd15-4596-bfd2-f2f2f7e6cf96",
    "modele": "Volkswagen Polo",
    "prix": 15990,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": false,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-28/woto-polo-9h00.jpg"
   },
   {
    "slot": "2026-12-28T10:30",
@@ -4147,9 +4149,10 @@
    "listing": "https://www.woto.be/listings/mini/cooper-c/2dd4431b-8ffd-4046-ba7c-8a8903b49608",
    "modele": "Mini Cooper C",
    "prix": 23990,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": false,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-28/woto-mini-10h30.jpg"
   },
   {
    "slot": "2026-12-28T12:00",
@@ -4157,9 +4160,10 @@
    "listing": "https://www.woto.be/listings/fiat/panda/d5c2d2b3-32f6-4224-bc42-9732a0bb91ed",
    "modele": "Fiat Panda",
    "prix": 7700,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-28/woto-panda-12h00.jpg"
   },
   {
    "slot": "2026-12-28T13:30",
@@ -4167,9 +4171,10 @@
    "listing": "https://www.woto.be/listings/skoda/scala/f2eda74e-03cb-49e7-b768-9018943c0977",
    "modele": "Škoda Scala",
    "prix": 16999,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-28/woto-scala-13h30.jpg"
   },
   {
    "slot": "2026-12-28T15:00",
@@ -4177,9 +4182,10 @@
    "listing": "https://www.woto.be/listings/skoda/octavia/9bbd6984-fe5b-4503-b919-a5f6cb234a8f",
    "modele": "Škoda Octavia",
    "prix": 12499,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-28/woto-octavia-15h00.jpg"
   },
   {
    "slot": "2026-12-28T16:30",
@@ -4187,9 +4193,10 @@
    "listing": "https://www.woto.be/utilitaires/mercedes-benz/sprinter/fb47546a-b912-4fc2-93d1-4ed45157aeef",
    "modele": "Mercedes-Benz Sprinter",
    "prix": 28000,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": false,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-28/woto-sprinter-16h30.jpg"
   },
   {
    "slot": "2026-12-28T18:00",
@@ -4197,9 +4204,10 @@
    "listing": "https://www.woto.be/listings/seat/leon/c1893aaf-bf30-49fc-b045-9102561aa88e",
    "modele": "SEAT Leon",
    "prix": 10990,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": false,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-28/woto-leon-18h00.jpg"
   },
   {
    "slot": "2026-12-28T19:30",
@@ -4207,9 +4215,10 @@
    "listing": "https://www.woto.be/listings/ford/fiesta/9677fa68-49f6-456d-b2cf-c32e1ecfc533",
    "modele": "Ford Fiesta",
    "prix": 6390,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-28/woto-fiesta-19h30.jpg"
   },
   {
    "slot": "2026-12-28T21:00",
@@ -4217,9 +4226,10 @@
    "listing": "https://www.woto.be/listings/dacia/duster/b5efd506-dc6b-49f7-89e6-c7203ec832d2",
    "modele": "Dacia Duster",
    "prix": 9990,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-28/woto-duster-21h00.jpg"
   }
  ]
 }
