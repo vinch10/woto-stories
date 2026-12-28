@@ -320,5 +320,12 @@
     "logo": null,
     "logo_box": "480x132",
     "note": "ajouté le 27/12/2026 20h (1 fiche : Volvo S60 annoncée « marchand / export », écartée) ; aucune fiche valable, logo à vérifier"
+  },
+  "20d1e985-2e7a-41e1-af0e-d29774043f4f": {
+    "name": "Garage François",
+    "page": "https://www.woto.be/professional/20d1e985-2e7a-41e1-af0e-d29774043f4f",
+    "logo": "assets/logos/garage-francois.png",
+    "logo_box": "480x132",
+    "note": "ajouté le 28/12/2026 9h55 (17 fiches, vendeur « Garage FRANCOIS sa », concession Kia de Libramont d'après le logo) ; nouveau garage : en tête du tour (posts 30/12 7h30)"
   }
 }
