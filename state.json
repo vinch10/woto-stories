@@ -4284,9 +4284,9 @@
   {
    "slot": "2026-12-29T15:00",
    "garage": "ryan-khemir",
-   "listing": "https://www.woto.be/listings/mercedes-benz/cla-200/1690e640-7abd-4464-94a9-f676136c125e",
-   "modele": "Mercedes-Benz CLA 200",
-   "prix": 42900,
+   "listing": "https://www.woto.be/listings/mercedes-benz/gls-350/f7bf3d1f-6dc9-4a99-8d3b-95c3780ac711",
+   "modele": "Mercedes-Benz GLS 350",
+   "prix": 104900,
    "status": "reserve",
    "boucle": true,
    "channel": "meta_sticker"
@@ -4304,11 +4304,11 @@
   {
    "slot": "2026-12-29T18:00",
    "garage": "garage-des-chaufours",
-   "listing": "https://www.woto.be/listings/mercedes-benz/cla-180/001eb93d-7d84-40c4-a8c1-1bc9fb111e09",
-   "modele": "Mercedes-Benz CLA 180",
-   "prix": 22999,
+   "listing": "https://www.woto.be/listings/seat/arosa/a15d87e3-9222-4eef-8ba7-546b211f8fd0",
+   "modele": "SEAT Arosa",
+   "prix": 3999,
    "status": "reserve",
-   "boucle": false,
+   "boucle": true,
    "channel": "meta_sticker"
   },
   {
@@ -4324,9 +4324,9 @@
   {
    "slot": "2026-12-29T21:00",
    "garage": "sabanauto-quaregnon",
-   "listing": "https://www.woto.be/listings/kia/sportage/1f419710-7632-439a-8dc1-b66be37053bb",
-   "modele": "Kia Sportage",
-   "prix": 17990,
+   "listing": "https://www.woto.be/listings/renault/captur/29fb5164-16d3-44c2-b13a-1e6860c10b60",
+   "modele": "Renault Captur",
+   "prix": 10990,
    "status": "reserve",
    "boucle": false,
    "channel": "meta_sticker"
