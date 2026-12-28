@@ -4314,9 +4314,9 @@
   {
    "slot": "2026-12-29T19:30",
    "garage": "492cd13f-2cff-4136-bf51-33af2631c1dd",
-   "listing": "https://www.woto.be/listings/fiat/500x/33c3264d-4d9b-45a3-8777-522d9b9539f3",
-   "modele": "Fiat 500X",
-   "prix": 5500,
+   "listing": "https://www.woto.be/listings/ford/b-max/9e6c2433-5b95-4c19-baa2-6ce892dd994a",
+   "modele": "Ford B-Max",
+   "prix": 2900,
    "status": "reserve",
    "boucle": false,
    "channel": "meta_sticker"
@@ -4324,9 +4324,9 @@
   {
    "slot": "2026-12-29T21:00",
    "garage": "sabanauto-quaregnon",
-   "listing": "https://www.woto.be/listings/renault/captur/29fb5164-16d3-44c2-b13a-1e6860c10b60",
-   "modele": "Renault Captur",
-   "prix": 10990,
+   "listing": "https://www.woto.be/listings/audi/a5/5f028a33-1fdb-453e-8574-fcae7e2ca858",
+   "modele": "Audi A5",
+   "prix": 22990,
    "status": "reserve",
    "boucle": false,
    "channel": "meta_sticker"
