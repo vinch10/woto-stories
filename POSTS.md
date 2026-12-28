@@ -5,7 +5,7 @@ Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h3
 
 ## Lundi 28 décembre
 
-Sorti : 7h30 (Range Rover Sport, Safety Motors). Restent 12h15, 17h, 19h30 et 21h30 : programmés FB + IG au nouveau format (passage du 26/12 9h47), revérifiés dans l'onglet Programmé le 28/12 à 9h55 (Woto et woto_app à chaque heure, prix inchangés au scan). Suite des garages : Niya Cars, Mons Automobiles, Mercedes-Center Wasmuel, PP Auto.
+Sorti : 7h30 (Range Rover Sport, Safety Motors). Restent 12h15, 17h, 19h30 et 21h30 : programmés FB + IG au nouveau format (passage du 26/12 9h47), revérifiés dans l'onglet Programmé le 28/12 à 9h55 (Woto et woto_app à chaque heure, prix inchangés au scan). Suite des garages : Niya Cars, Mons Automobiles, Mercedes-Center Wasmuel, PP Auto. Passage de 15h51 : 17h, 19h30 et 21h30 retrouvés dans Meta (Woto + woto_app, recherche par légende), 29/12 et 30/12 complets (20 publications), aucune publication à l'ancien format ; scan 657 fiches (47 en erreur), les 13 voitures à venir toujours au stock au même prix, aucun nouveau garage.
 
 | 12h15 | 17h | 19h30 | 21h30 |
 |---|---|---|---|
