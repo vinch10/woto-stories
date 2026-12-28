@@ -4237,9 +4237,10 @@
    "listing": "https://www.woto.be/listings/kia/sportage/38e77a4a-362d-4522-8005-ba46544842f3",
    "modele": "Kia Sportage",
    "prix": 23490,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-29/woto-sportage-7h30.jpg"
   },
   {
    "slot": "2026-12-29T09:00",
@@ -4247,9 +4248,10 @@
    "listing": "https://www.woto.be/listings/peugeot/partner/8d360a06-94e2-45d2-8774-95354c8b15bb",
    "modele": "Peugeot Partner",
    "prix": 2390,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-29/woto-partner-9h00.jpg"
   },
   {
    "slot": "2026-12-29T10:30",
@@ -4257,9 +4259,10 @@
    "listing": "https://www.woto.be/listings/bmw/116/898876da-04e4-4f75-8f08-3c8e25b9ce4d",
    "modele": "BMW 116",
    "prix": 8490,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-29/woto-116d-10h30.jpg"
   },
   {
    "slot": "2026-12-29T12:00",
@@ -4267,9 +4270,10 @@
    "listing": "https://www.woto.be/listings/dacia/sandero/a02be491-6f79-4e5b-8ded-3d9b73e59cc6",
    "modele": "Dacia Sandero",
    "prix": 9499,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-29/woto-sandero-12h00.jpg"
   },
   {
    "slot": "2026-12-29T13:30",
@@ -4277,9 +4281,10 @@
    "listing": "https://www.woto.be/listings/mercedes-benz/gls-350/f7bf3d1f-6dc9-4a99-8d3b-95c3780ac711",
    "modele": "Mercedes-Benz GLS 350",
    "prix": 104900,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-29/woto-gls-13h30.jpg"
   },
   {
    "slot": "2026-12-29T15:00",
@@ -4287,9 +4292,10 @@
    "listing": "https://www.woto.be/listings/alfa-romeo/spider/3b8216e1-2bb1-4778-b1fa-9cf0454456e9",
    "modele": "Alfa Romeo Spider",
    "prix": 20999,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-29/woto-spider-15h00.jpg"
   },
   {
    "slot": "2026-12-29T16:30",
@@ -4297,9 +4303,10 @@
    "listing": "https://www.woto.be/listings/seat/arosa/a15d87e3-9222-4eef-8ba7-546b211f8fd0",
    "modele": "SEAT Arosa",
    "prix": 3999,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-29/woto-arosa-16h30.jpg"
   },
   {
    "slot": "2026-12-29T18:00",
@@ -4307,9 +4314,10 @@
    "listing": "https://www.woto.be/listings/ford/b-max/9e6c2433-5b95-4c19-baa2-6ce892dd994a",
    "modele": "Ford B-Max",
    "prix": 2900,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": false,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-29/woto-bmax-18h00.jpg"
   },
   {
    "slot": "2026-12-29T19:30",
@@ -4317,9 +4325,10 @@
    "listing": "https://www.woto.be/listings/audi/a5/5f028a33-1fdb-453e-8574-fcae7e2ca858",
    "modele": "Audi A5",
    "prix": 22990,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": false,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-29/woto-a5-19h30.jpg"
   },
   {
    "slot": "2026-12-29T21:00",
@@ -4327,9 +4336,10 @@
    "listing": "https://www.woto.be/listings/mercedes-benz/c-180/363622fa-41a1-4c92-ad85-61d45a7b5d8f",
    "modele": "Mercedes-Benz C 180",
    "prix": 20990,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": false,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-29/woto-c180-21h00.jpg"
   }
  ]
 }
