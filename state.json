@@ -4349,7 +4349,8 @@
    "prix": 27890,
    "status": "reserve",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-30/woto-sportage-7h30.jpg"
   },
   {
    "slot": "2026-12-30T09:00",
@@ -4359,7 +4360,8 @@
    "prix": 13900,
    "status": "reserve",
    "boucle": false,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-30/woto-jogger-9h00.jpg"
   },
   {
    "slot": "2026-12-30T10:30",
@@ -4369,77 +4371,85 @@
    "prix": 11990,
    "status": "reserve",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-30/woto-clio-10h30.jpg"
   },
   {
    "slot": "2026-12-30T12:00",
-   "garage": "safety-motors",
-   "listing": "https://www.woto.be/listings/volvo/v60/8dae7376-d775-499f-90ab-21edcb1061dc",
-   "modele": "Volvo V60",
-   "prix": 17500,
-   "status": "reserve",
-   "boucle": false,
-   "channel": "meta_sticker"
-  },
-  {
-   "slot": "2026-12-30T13:30",
    "garage": "dsh-cars",
    "listing": "https://www.woto.be/listings/bmw/x4/a0a8969c-4687-4819-a962-9923438b2243",
    "modele": "BMW X4",
    "prix": 30990,
    "status": "reserve",
    "boucle": false,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-30/woto-x4-12h00.jpg"
   },
   {
-   "slot": "2026-12-30T15:00",
+   "slot": "2026-12-30T13:30",
    "garage": "mc-cars",
    "listing": "https://www.woto.be/listings/suzuki/alto/b6399188-10ff-4ebb-b591-f932b146b36e",
    "modele": "Suzuki Alto",
    "prix": 2850,
    "status": "reserve",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-30/woto-alto-13h30.jpg"
   },
   {
-   "slot": "2026-12-30T16:30",
+   "slot": "2026-12-30T15:00",
    "garage": "salaz-motors",
    "listing": "https://www.woto.be/listings/mini/cooper-s/1c89a947-25e7-487d-8593-916da43af7b3",
    "modele": "Mini Cooper S",
    "prix": 2500,
    "status": "reserve",
    "boucle": false,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-30/woto-coopers-15h00.jpg"
   },
   {
-   "slot": "2026-12-30T18:00",
+   "slot": "2026-12-30T16:30",
    "garage": "wattiez-motors-srl",
    "listing": "https://www.woto.be/listings/alfa-romeo/mito/25ccce31-2ad0-481e-91f3-711eba327c33",
    "modele": "Alfa Romeo MiTo",
    "prix": 6499,
    "status": "reserve",
    "boucle": false,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-30/woto-mito-16h30.jpg"
   },
   {
-   "slot": "2026-12-30T19:30",
+   "slot": "2026-12-30T18:00",
    "garage": "grs-auto-srl",
    "listing": "https://www.woto.be/listings/fiat/500/9a09c14d-04c6-444b-9ed5-41ef79e64dc3",
    "modele": "Fiat 500",
    "prix": 9490,
    "status": "reserve",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-30/woto-fiat500-18h00.jpg"
   },
   {
-   "slot": "2026-12-30T21:00",
+   "slot": "2026-12-30T19:30",
    "garage": "bcs-franzese",
    "listing": "https://www.woto.be/listings/mercedes-benz/a-45-amg/c2cd5ab4-a5e3-41cb-828c-3c216c319e82",
    "modele": "Mercedes-Benz A 45 AMG",
    "prix": 30990,
    "status": "reserve",
    "boucle": true,
-   "channel": "meta_sticker"
+   "channel": "meta_sticker",
+   "visuel": "stories/2026-12-30/woto-a45-19h30.jpg"
+  },
+  {
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/toyota/proace/963e86ea-e430-4ac0-8ce5-3596184af9bf",
+   "modele": "Toyota Proace",
+   "prix": 25600,
+   "status": "reserve",
+   "boucle": false,
+   "channel": "meta_sticker",
+   "slot": "2026-12-30T21:00",
+   "visuel": "stories/2026-12-30/woto-proace-21h00.jpg"
   }
  ]
 }
