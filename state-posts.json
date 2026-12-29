@@ -3003,6 +3003,56 @@
       "tag_ig": "aucun (compte Instagram non confirmé)",
       "format": "v2",
       "programme": "28/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, date, heure et texte vérifiés avant « Programmer » et dans l'onglet Programmé"
+    },
+    {
+      "slot": "2026-12-31T07:30",
+      "garage": "dmk-and-cars-018c",
+      "listing": "https://www.woto.be/listings/bmw/114/cc845779-e6bc-40f0-865d-aea717498fad",
+      "modele": "BMW 114d M Sport Edition",
+      "prix": 7000,
+      "status": "reserve",
+      "boucle": false,
+      "note": "rotation des garages, passage du 29/12 9h47 ; nouveau garage en tête du tour (Volvo V90 écartée : prix et km fiche/description différents)"
+    },
+    {
+      "slot": "2026-12-31T12:15",
+      "garage": "gores-pneus-cars",
+      "listing": "https://www.woto.be/listings/citroen/c4-picasso/d4d0df96-53e9-4c74-b407-41f5b6bf1e2e",
+      "modele": "Citroën C4 Picasso 1.6 BlueHDi 7 places",
+      "prix": 7990,
+      "status": "reserve",
+      "boucle": false,
+      "note": "rotation des garages, passage du 29/12 9h47"
+    },
+    {
+      "slot": "2026-12-31T17:00",
+      "garage": "cars-to-sale",
+      "listing": "https://www.woto.be/listings/fiat/500x/33c3264d-4d9b-45a3-8777-522d9b9539f3",
+      "modele": "Fiat 500X 1.0",
+      "prix": 5500,
+      "status": "reserve",
+      "boucle": false,
+      "note": "rotation des garages, passage du 29/12 9h47"
+    },
+    {
+      "slot": "2026-12-31T19:30",
+      "garage": "salaz-motors",
+      "listing": "https://www.woto.be/listings/audi/q3/229acc74-f14a-42a2-b14a-38092153c117",
+      "modele": "Audi Q3 Sportback",
+      "prix": 25990,
+      "status": "reserve",
+      "boucle": false,
+      "note": "rotation des garages, passage du 29/12 9h47"
+    },
+    {
+      "slot": "2026-12-31T21:30",
+      "garage": "siyam-cars",
+      "listing": "https://www.woto.be/listings/volvo/xc40/e557d39b-f5f0-4044-afe7-81a3195f2540",
+      "modele": "Volvo XC40 2.0 D3",
+      "prix": 13990,
+      "status": "reserve",
+      "boucle": false,
+      "note": "rotation des garages, passage du 29/12 9h47"
     }
   ]
 }
