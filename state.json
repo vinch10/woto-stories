@@ -4354,9 +4354,9 @@
   {
    "slot": "2026-12-30T09:00",
    "garage": "garage-francois-sa",
-   "listing": "https://www.woto.be/listings/abarth/595c/d1e31eea-c520-480c-861a-da8defd4d7e4",
-   "modele": "Abarth 595C",
-   "prix": 27900,
+   "listing": "https://www.woto.be/listings/dacia/jogger/18619021-f647-4a3a-9739-5e719564b516",
+   "modele": "Dacia Jogger",
+   "prix": 13900,
    "status": "reserve",
    "boucle": false,
    "channel": "meta_sticker"
@@ -4434,9 +4434,9 @@
   {
    "slot": "2026-12-30T21:00",
    "garage": "bcs-franzese",
-   "listing": "https://www.woto.be/listings/audi/tts/ca610667-b486-4cdc-b8ba-9b54e146634f",
-   "modele": "Audi TTS",
-   "prix": 49990,
+   "listing": "https://www.woto.be/listings/mercedes-benz/a-45-amg/c2cd5ab4-a5e3-41cb-828c-3c216c319e82",
+   "modele": "Mercedes-Benz A 45 AMG",
+   "prix": 30990,
    "status": "reserve",
    "boucle": true,
    "channel": "meta_sticker"
