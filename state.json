@@ -4388,13 +4388,13 @@
   {
    "slot": "2026-12-30T13:30",
    "garage": "mc-cars",
-   "listing": "https://www.woto.be/listings/suzuki/alto/b6399188-10ff-4ebb-b591-f932b146b36e",
-   "modele": "Suzuki Alto",
-   "prix": 2850,
+   "listing": "https://www.woto.be/listings/citroen/c3/60fff0f3-129b-4362-93ca-2243dd536d8a",
+   "modele": "Citroën C3",
+   "prix": 3750,
    "status": "reserve",
    "boucle": true,
    "channel": "meta_sticker",
-   "visuel": "stories/2026-12-30/woto-alto-13h30.jpg"
+   "visuel": "stories/2026-12-30/woto-c3-13h30.jpg"
   },
   {
    "slot": "2026-12-30T15:00",
