@@ -4347,7 +4347,7 @@
    "listing": "https://www.woto.be/listings/kia/sportage/b78eb599-e30f-4679-8935-c582a257d2fe",
    "modele": "Kia Sportage",
    "prix": 27890,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
    "channel": "meta_sticker",
    "visuel": "stories/2026-12-30/woto-sportage-7h30.jpg"
@@ -4358,7 +4358,7 @@
    "listing": "https://www.woto.be/listings/dacia/jogger/18619021-f647-4a3a-9739-5e719564b516",
    "modele": "Dacia Jogger",
    "prix": 13900,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": false,
    "channel": "meta_sticker",
    "visuel": "stories/2026-12-30/woto-jogger-9h00.jpg"
@@ -4369,7 +4369,7 @@
    "listing": "https://www.woto.be/listings/renault/clio/b99ccebc-1ea7-452b-96b2-51fc70ea5568",
    "modele": "Renault Clio",
    "prix": 11990,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
    "channel": "meta_sticker",
    "visuel": "stories/2026-12-30/woto-clio-10h30.jpg"
@@ -4380,7 +4380,7 @@
    "listing": "https://www.woto.be/listings/bmw/x4/a0a8969c-4687-4819-a962-9923438b2243",
    "modele": "BMW X4",
    "prix": 30990,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": false,
    "channel": "meta_sticker",
    "visuel": "stories/2026-12-30/woto-x4-12h00.jpg"
@@ -4391,7 +4391,7 @@
    "listing": "https://www.woto.be/listings/citroen/c3/60fff0f3-129b-4362-93ca-2243dd536d8a",
    "modele": "Citroën C3",
    "prix": 3750,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
    "channel": "meta_sticker",
    "visuel": "stories/2026-12-30/woto-c3-13h30.jpg"
@@ -4402,7 +4402,7 @@
    "listing": "https://www.woto.be/listings/mini/cooper-s/1c89a947-25e7-487d-8593-916da43af7b3",
    "modele": "Mini Cooper S",
    "prix": 2500,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": false,
    "channel": "meta_sticker",
    "visuel": "stories/2026-12-30/woto-coopers-15h00.jpg"
@@ -4413,7 +4413,7 @@
    "listing": "https://www.woto.be/listings/citroen/berlingo/577564ed-2ce6-4acd-82ee-0b6fa6ee5f85",
    "modele": "Citroën Berlingo",
    "prix": 5199,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": false,
    "channel": "meta_sticker",
    "visuel": "stories/2026-12-30/woto-berlingo-16h30.jpg"
@@ -4424,7 +4424,7 @@
    "listing": "https://www.woto.be/listings/fiat/500/9a09c14d-04c6-444b-9ed5-41ef79e64dc3",
    "modele": "Fiat 500",
    "prix": 9490,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
    "channel": "meta_sticker",
    "visuel": "stories/2026-12-30/woto-fiat500-18h00.jpg"
@@ -4435,7 +4435,7 @@
    "listing": "https://www.woto.be/listings/mercedes-benz/a-45-amg/c2cd5ab4-a5e3-41cb-828c-3c216c319e82",
    "modele": "Mercedes-Benz A 45 AMG",
    "prix": 30990,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
    "channel": "meta_sticker",
    "visuel": "stories/2026-12-30/woto-a45-19h30.jpg"
@@ -4445,7 +4445,7 @@
    "listing": "https://www.woto.be/listings/toyota/proace/963e86ea-e430-4ac0-8ce5-3596184af9bf",
    "modele": "Toyota Proace",
    "prix": 25600,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": false,
    "channel": "meta_sticker",
    "slot": "2026-12-30T21:00",
