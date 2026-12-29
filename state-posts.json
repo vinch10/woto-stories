@@ -3010,9 +3010,16 @@
       "listing": "https://www.woto.be/listings/bmw/114/cc845779-e6bc-40f0-865d-aea717498fad",
       "modele": "BMW 114d M Sport Edition",
       "prix": 7000,
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "boucle": false,
-      "note": "rotation des garages, passage du 29/12 9h47 ; nouveau garage en tête du tour (Volvo V90 écartée : prix et km fiche/description différents)"
+      "note": "rotation des garages, passage du 29/12 9h47 ; nouveau garage en tête du tour (Volvo V90 écartée : prix et km fiche/description différents) ; nouveau garage en tête du tour ; photo 2 (profil avant)",
+      "visuel_fb": "posts/2026-12-31/woto-bmw-114d-7h30-fb.jpg",
+      "visuel_ig": "posts/2026-12-31/woto-bmw-114d-7h30-ig.jpg",
+      "tag": "aucun",
+      "tag_page": "DMK and Cars : aucune page dans les suggestions (@DMK and Cars), nom en texte simple ; pas de like",
+      "tag_ig": "aucun (compte Instagram non confirmé)",
+      "format": "v2",
+      "programme": "29/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, date, heure et texte vérifiés avant « Programmer » et dans l'onglet Programmé"
     },
     {
       "slot": "2026-12-31T12:15",
@@ -3020,9 +3027,16 @@
       "listing": "https://www.woto.be/listings/citroen/c4-picasso/d4d0df96-53e9-4c74-b407-41f5b6bf1e2e",
       "modele": "Citroën C4 Picasso 1.6 BlueHDi 7 places",
       "prix": 7990,
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "boucle": false,
-      "note": "rotation des garages, passage du 29/12 9h47"
+      "note": "rotation des garages, passage du 29/12 9h47 ; jamais montrée ; photo 1",
+      "visuel_fb": "posts/2026-12-31/woto-citroen-c4-picasso-12h15-fb.jpg",
+      "visuel_ig": "posts/2026-12-31/woto-citroen-c4-picasso-12h15-ig.jpg",
+      "tag": "aucun",
+      "tag_page": "page Facebook Gores Pneus Cars introuvable (garages.json), nom en texte simple",
+      "tag_ig": "aucun (compte Instagram non confirmé)",
+      "format": "v2",
+      "programme": "29/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, date, heure et texte vérifiés avant « Programmer » et dans l'onglet Programmé"
     },
     {
       "slot": "2026-12-31T17:00",
@@ -3030,9 +3044,16 @@
       "listing": "https://www.woto.be/listings/opel/insignia/0e8814e0-13c6-4178-a2ae-5dd9bf212978",
       "modele": "Opel Insignia Grand Sport 1.6 CDTI",
       "prix": 6200,
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "boucle": false,
-      "note": "rotation des garages, passage du 29/12 9h47 ; Fiat 500X écartée (avant accidenté sur les photos) ; km fiche 192 000, description « chaîne remplacée à 190 000 km »"
+      "note": "rotation des garages, passage du 29/12 9h47 ; Fiat 500X écartée (avant accidenté sur les photos) ; km fiche 192 000, description « chaîne remplacée à 190 000 km » ; jamais montrée ; photo 1",
+      "visuel_fb": "posts/2026-12-31/woto-opel-insignia-17h-fb.jpg",
+      "visuel_ig": "posts/2026-12-31/woto-opel-insignia-17h-ig.jpg",
+      "tag": "aucun",
+      "tag_page": "page Facebook Cars To Sale introuvable (garages.json), nom en texte simple",
+      "tag_ig": "aucun (compte Instagram non confirmé)",
+      "format": "v2",
+      "programme": "29/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, date, heure et texte vérifiés avant « Programmer » et dans l'onglet Programmé"
     },
     {
       "slot": "2026-12-31T19:30",
@@ -3040,9 +3061,16 @@
       "listing": "https://www.woto.be/listings/bmw/418/b6bd6437-f7f3-4ba8-8bae-fd1d2b3d7561",
       "modele": "BMW 418d Gran Coupé",
       "prix": 12990,
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "boucle": true,
-      "note": "rotation des garages, passage du 29/12 9h47 ; voitures jamais montrées de Salaz écartées (photo « bientôt disponible » + photos de Garage des Chaufours : Q3, Q5, T-Roc, Picanto…) ; boucle, dernière apparition 25/11"
+      "note": "rotation des garages, passage du 29/12 9h47 ; voitures jamais montrées de Salaz écartées (photo « bientôt disponible » + photos de Garage des Chaufours : Q3, Q5, T-Roc, Picanto…) ; boucle, dernière apparition 25/11 ; photo 5 (profil), --photo-h 728 en fb et ig pour garder la voiture entière",
+      "visuel_fb": "posts/2026-12-31/woto-bmw-418d-19h30-fb.jpg",
+      "visuel_ig": "posts/2026-12-31/woto-bmw-418d-19h30-ig.jpg",
+      "tag": "ok",
+      "tag_page": "Salaz Motors (13 K followers), lien /SALAZAUTO vérifié dans l'aperçu ; @ parasite retiré avant programmation ; page déjà aimée",
+      "tag_ig": "aucun (compte Instagram non confirmé)",
+      "format": "v2",
+      "programme": "29/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, date, heure et texte vérifiés avant « Programmer » et dans l'onglet Programmé"
     },
     {
       "slot": "2026-12-31T21:30",
@@ -3050,9 +3078,16 @@
       "listing": "https://www.woto.be/listings/volvo/xc40/e557d39b-f5f0-4044-afe7-81a3195f2540",
       "modele": "Volvo XC40 2.0 D3",
       "prix": 13990,
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "boucle": false,
-      "note": "rotation des garages, passage du 29/12 9h47"
+      "note": "rotation des garages, passage du 29/12 9h47 ; jamais montrée ; photo 1",
+      "visuel_fb": "posts/2026-12-31/woto-volvo-xc40-21h30-fb.jpg",
+      "visuel_ig": "posts/2026-12-31/woto-volvo-xc40-21h30-ig.jpg",
+      "tag": "ok",
+      "tag_page": "Siyam-Cars (7,1 K followers), lien vérifié dans l'aperçu ; @ parasite retiré avant programmation ; page déjà aimée",
+      "tag_ig": "aucun (compte Instagram non confirmé)",
+      "format": "v2",
+      "programme": "29/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, date, heure et texte vérifiés avant « Programmer » et dans l'onglet Programmé"
     }
   ]
 }

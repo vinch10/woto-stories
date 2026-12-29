@@ -3,23 +3,16 @@
 Séparé du projet 1 (stories, voir README.md). Heures de Bruxelles : 7h30, 12h15, 17h00, 19h30 et 21h30, programmées 48 h à l'avance. Règles : [RULES-POSTS.md](RULES-POSTS.md).
 Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h35 (avec @followers sur Facebook), 12h35, 17h35, 19h35 et 21h35.
 
-## Lundi 28 décembre
-
-Sorti : 7h30 (Range Rover Sport, Safety Motors). Restent 12h15, 17h, 19h30 et 21h30 : programmés FB + IG au nouveau format (passage du 26/12 9h47), revérifiés dans l'onglet Programmé le 28/12 à 9h55 (Woto et woto_app à chaque heure, prix inchangés au scan). Suite des garages : Niya Cars, Mons Automobiles, Mercedes-Center Wasmuel, PP Auto. Passage de 15h51 : 17h, 19h30 et 21h30 retrouvés dans Meta (Woto + woto_app, recherche par légende), 29/12 et 30/12 complets (20 publications), aucune publication à l'ancien format ; scan 657 fiches (47 en erreur), les 13 voitures à venir toujours au stock au même prix, aucun nouveau garage.
-
-| 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|
-| <img src="posts/2026-12-28/woto-vw-caddy-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-28/woto-toyota-corolla-17h-fb.jpg" width="160"> | <img src="posts/2026-12-28/woto-mercedes-gle-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-28/woto-renault-espace-21h30-fb.jpg" width="160"> |
-| Volkswagen Caddy utilitaire, Niya Cars (15 999 €, tag FB, boucle) | Toyota Corolla Touring Sports 1.8 Hybrid Premium, Mons Automobiles (26 499 €, tag FB, jamais montrée) | Mercedes-Benz GLE 350 de 4MATIC, Mercedes-Center Wasmuel (44 900 €, tag FB, boucle) | Renault Espace 1.6 dCi Energy Intens, PP Auto (8 490 €, sans tag, boucle) |
-
 ## Mardi 29 décembre
+
+Sorti : 7h30 (Porsche Macan, L'écrin Automobile). Restent 12h15, 17h, 19h30 et 21h30 : retrouvés dans l'onglet Programmé le 29/12 à 9h55 (Woto et woto_app à chaque heure, nouveau format), prix inchangés au scan du 29/12.
 
 Programmés FB + IG au nouveau format (passage du 27/12 9h47, lancé à 13h31), vérifiés dans l'onglet Programmé (10 publications, dates, heures, textes et tags conformes), story Facebook désactivée. Scan du 27/12 13h35 : 623 fiches lues (47 en erreur, fiches motos sans données structurées). Deux nouveaux garages pros, en tête du tour : L'écrin Automobile (3 voitures) et Garage des Fagnes (4 voitures), logos ajoutés. Puis rotation, garages dont la dernière publication est la plus ancienne : Wattiez Motors, Garage des Chaufours, Ducati Bruxelles. Ducati Bruxelles n'a qu'une fiche (Tonale, déjà passée le 24/12) : elle repasse en boucle. Écartée : Alfa Romeo MiTo Wattiez (aucune photo avec la voiture entière), remplacée par la Fiat Punto Evo. Pages Facebook introuvables (nom en texte simple) : L'écrin Automobile, Garage des Fagnes. Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Decamps Auto's, Pzi cars, Anka motors.
 
-| 7h30 | 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|---|
-| <img src="posts/2026-12-29/woto-porsche-macan-7h30-fb.jpg" width="160"> | <img src="posts/2026-12-29/woto-peugeot-5008-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-29/woto-fiat-punto-evo-17h-fb.jpg" width="160"> | <img src="posts/2026-12-29/woto-audi-a3-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-29/woto-alfa-tonale-21h30-fb.jpg" width="160"> |
-| Porsche Macan 2.0 Turbo PDK, L'écrin Automobile (38 990 €, sans tag, nouveau garage, jamais montrée) | Peugeot 5008 1.5 BlueHDi GT Pack, Garage des Fagnes (17 490 €, sans tag, nouveau garage, jamais montrée) | Fiat Punto Evo 1.2i, Wattiez Motors (4 699 €, tag FB, jamais montrée) | Audi A3 Limousine 35 TDI S tronic, Garage des Chaufours (20 999 €, tag FB, jamais montrée) | Alfa Romeo Tonale 1.5 MHEV Edizione Speciale, Ducati Bruxelles (25 990 €, tag FB, boucle) |
+| 12h15 | 17h | 19h30 | 21h30 |
+|---|---|---|---|
+| <img src="posts/2026-12-29/woto-peugeot-5008-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-29/woto-fiat-punto-evo-17h-fb.jpg" width="160"> | <img src="posts/2026-12-29/woto-audi-a3-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-29/woto-alfa-tonale-21h30-fb.jpg" width="160"> |
+| Peugeot 5008 1.5 BlueHDi GT Pack, Garage des Fagnes (17 490 €, sans tag, nouveau garage, jamais montrée) | Fiat Punto Evo 1.2i, Wattiez Motors (4 699 €, tag FB, jamais montrée) | Audi A3 Limousine 35 TDI S tronic, Garage des Chaufours (20 999 €, tag FB, jamais montrée) | Alfa Romeo Tonale 1.5 MHEV Edizione Speciale, Ducati Bruxelles (25 990 €, tag FB, boucle) |
 
 ## Mercredi 30 décembre
 
@@ -29,3 +22,12 @@ Programmés FB + IG au nouveau format (passage du 28/12 9h47), vérifiés dans l
 |---|---|---|---|---|
 | <img src="posts/2026-12-30/woto-toyota-chr-7h30-fb.jpg" width="160"> | <img src="posts/2026-12-30/woto-kia-xceed-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-30/woto-fiat-1100-17h-fb.jpg" width="160"> | <img src="posts/2026-12-30/woto-fiat-tipo-cross-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-30/woto-dacia-duster-21h30-fb.jpg" width="160"> |
 | Toyota C-HR 1.8 Hybrid C-LUB Bi-Tone, Garage François (22 490 €, sans tag, nouveau garage, jamais montrée) | Kia XCeed 1.5 T-GDi GT Line DCT, Kia - La Louvière Motors (24 890 €, tag FB, boucle) | Fiat 1100 103H Lusso Coda Di Rondine, Luxury Cars Center (13 999 €, tag FB, boucle) | Fiat Tipo Cross 1.0 T FireFly, Garage Iacono Rosario (12 500 €, sans tag, boucle) | Dacia Duster, FDS Motor (12 990 €, sans tag, jamais montrée) |
+
+## Jeudi 31 décembre
+
+Programmés FB + IG au nouveau format (passage du 29/12 9h47), vérifiés dans l'onglet Programmé (10 publications, dates, heures, textes et tags conformes ; tags Salaz Motors et Siyam-Cars vérifiés dans l'aperçu), story Facebook désactivée. Scan du 29/12 9h52 : 660 fiches lues (48 en erreur). Nouveau garage pro, en tête du tour : DMK and Cars (page dmk-and-cars-018c, La Louvière, 2 fiches, logo ajouté). Puis les garages dont la dernière publication est la plus ancienne : Gores Pneus Cars (24/12), Cars To Sale (25/12), Salaz Motors (25/12), Siyam Cars (25/12). Suite du jour : DMK and Cars, Gores Pneus Cars, Cars To Sale, Salaz Motors, Siyam Cars. Écartées : Volvo V90 DMK (prix et kilométrage fiche/description différents), Fiat 500X Cars To Sale (avant accidenté sur les photos), toutes les voitures jamais montrées de Salaz (photo « bientôt disponible » puis photos de voitures de Garage des Chaufours) : Salaz repasse en boucle avec la BMW 418d (dernière apparition 25/11). Pages Facebook introuvables (nom en texte simple) : DMK and Cars, Gores Pneus Cars, Cars To Sale. Garages sans logo toujours sautés (logo à fournir) : JMP CARS, Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars (ancienne page), Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Decamps Auto's, Pzi cars, Anka motors, Cars 28.
+
+| 7h30 | 12h15 | 17h | 19h30 | 21h30 |
+|---|---|---|---|---|
+| <img src="posts/2026-12-31/woto-bmw-114d-7h30-fb.jpg" width="160"> | <img src="posts/2026-12-31/woto-citroen-c4-picasso-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-31/woto-opel-insignia-17h-fb.jpg" width="160"> | <img src="posts/2026-12-31/woto-bmw-418d-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-31/woto-volvo-xc40-21h30-fb.jpg" width="160"> |
+| BMW 114d M Sport Edition, DMK and Cars (7 000 €, sans tag, nouveau garage, jamais montrée) | Citroën C4 Picasso 1.6 BlueHDi 7 places, Gores Pneus Cars (7 990 €, sans tag, jamais montrée) | Opel Insignia 1.6 CDTI, Cars To Sale (6 200 €, sans tag, jamais montrée) | BMW 418d Gran Coupé, Salaz Motors (12 990 €, tag FB, boucle) | Volvo XC40 D3, Siyam Cars (13 990 €, tag FB, jamais montrée) |
