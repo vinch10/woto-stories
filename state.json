@@ -4340,6 +4340,106 @@
    "boucle": false,
    "channel": "meta_sticker",
    "visuel": "stories/2026-12-29/woto-c180-21h00.jpg"
+  },
+  {
+   "slot": "2026-12-30T07:30",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/sportage/b78eb599-e30f-4679-8935-c582a257d2fe",
+   "modele": "Kia Sportage",
+   "prix": 27890,
+   "status": "reserve",
+   "boucle": true,
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-12-30T09:00",
+   "garage": "garage-francois-sa",
+   "listing": "https://www.woto.be/listings/abarth/595c/d1e31eea-c520-480c-861a-da8defd4d7e4",
+   "modele": "Abarth 595C",
+   "prix": 27900,
+   "status": "reserve",
+   "boucle": false,
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-12-30T10:30",
+   "garage": "dbds-automotive",
+   "listing": "https://www.woto.be/listings/renault/clio/b99ccebc-1ea7-452b-96b2-51fc70ea5568",
+   "modele": "Renault Clio",
+   "prix": 11990,
+   "status": "reserve",
+   "boucle": true,
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-12-30T12:00",
+   "garage": "safety-motors",
+   "listing": "https://www.woto.be/listings/volvo/v60/8dae7376-d775-499f-90ab-21edcb1061dc",
+   "modele": "Volvo V60",
+   "prix": 17500,
+   "status": "reserve",
+   "boucle": false,
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-12-30T13:30",
+   "garage": "dsh-cars",
+   "listing": "https://www.woto.be/listings/bmw/x4/a0a8969c-4687-4819-a962-9923438b2243",
+   "modele": "BMW X4",
+   "prix": 30990,
+   "status": "reserve",
+   "boucle": false,
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-12-30T15:00",
+   "garage": "mc-cars",
+   "listing": "https://www.woto.be/listings/suzuki/alto/b6399188-10ff-4ebb-b591-f932b146b36e",
+   "modele": "Suzuki Alto",
+   "prix": 2850,
+   "status": "reserve",
+   "boucle": true,
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-12-30T16:30",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/audi/q5/e92bd5dc-4cf2-4175-89be-f85b38d60524",
+   "modele": "Audi Q5",
+   "prix": 27990,
+   "status": "reserve",
+   "boucle": false,
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-12-30T18:00",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/alfa-romeo/mito/25ccce31-2ad0-481e-91f3-711eba327c33",
+   "modele": "Alfa Romeo MiTo",
+   "prix": 6499,
+   "status": "reserve",
+   "boucle": false,
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-12-30T19:30",
+   "garage": "grs-auto-srl",
+   "listing": "https://www.woto.be/listings/fiat/500/9a09c14d-04c6-444b-9ed5-41ef79e64dc3",
+   "modele": "Fiat 500",
+   "prix": 9490,
+   "status": "reserve",
+   "boucle": true,
+   "channel": "meta_sticker"
+  },
+  {
+   "slot": "2026-12-30T21:00",
+   "garage": "bcs-franzese",
+   "listing": "https://www.woto.be/listings/audi/tts/ca610667-b486-4cdc-b8ba-9b54e146634f",
+   "modele": "Audi TTS",
+   "prix": 49990,
+   "status": "reserve",
+   "boucle": true,
+   "channel": "meta_sticker"
   }
  ]
 }
