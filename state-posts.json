@@ -3027,22 +3027,22 @@
     {
       "slot": "2026-12-31T17:00",
       "garage": "cars-to-sale",
-      "listing": "https://www.woto.be/listings/fiat/500x/33c3264d-4d9b-45a3-8777-522d9b9539f3",
-      "modele": "Fiat 500X 1.0",
-      "prix": 5500,
+      "listing": "https://www.woto.be/listings/opel/insignia/0e8814e0-13c6-4178-a2ae-5dd9bf212978",
+      "modele": "Opel Insignia Grand Sport 1.6 CDTI",
+      "prix": 6200,
       "status": "reserve",
       "boucle": false,
-      "note": "rotation des garages, passage du 29/12 9h47"
+      "note": "rotation des garages, passage du 29/12 9h47 ; Fiat 500X écartée (avant accidenté sur les photos) ; km fiche 192 000, description « chaîne remplacée à 190 000 km »"
     },
     {
       "slot": "2026-12-31T19:30",
       "garage": "salaz-motors",
-      "listing": "https://www.woto.be/listings/audi/q3/229acc74-f14a-42a2-b14a-38092153c117",
-      "modele": "Audi Q3 Sportback",
-      "prix": 25990,
+      "listing": "https://www.woto.be/listings/bmw/418/b6bd6437-f7f3-4ba8-8bae-fd1d2b3d7561",
+      "modele": "BMW 418d Gran Coupé",
+      "prix": 12990,
       "status": "reserve",
-      "boucle": false,
-      "note": "rotation des garages, passage du 29/12 9h47"
+      "boucle": true,
+      "note": "rotation des garages, passage du 29/12 9h47 ; voitures jamais montrées de Salaz écartées (photo « bientôt disponible » + photos de Garage des Chaufours : Q3, Q5, T-Roc, Picanto…) ; boucle, dernière apparition 25/11"
     },
     {
       "slot": "2026-12-31T21:30",
