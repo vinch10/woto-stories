@@ -4404,9 +4404,9 @@
   {
    "slot": "2026-12-30T16:30",
    "garage": "salaz-motors",
-   "listing": "https://www.woto.be/listings/audi/q5/e92bd5dc-4cf2-4175-89be-f85b38d60524",
-   "modele": "Audi Q5",
-   "prix": 27990,
+   "listing": "https://www.woto.be/listings/mini/cooper-s/1c89a947-25e7-487d-8593-916da43af7b3",
+   "modele": "Mini Cooper S",
+   "prix": 2500,
    "status": "reserve",
    "boucle": false,
    "channel": "meta_sticker"
