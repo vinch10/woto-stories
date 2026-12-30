@@ -353,5 +353,12 @@
     "logo_box": "480x132",
     "note": "nouveau garage repéré au scan du 30/12/2026 8h12 (92 fiches) ; logo de la page pro recadré sur le nom",
     "fb_tag_note": "30/12 : aucune page dans les suggestions de tag Meta (« Karabelen Car »), pas de tag"
+  },
+  "garage-dufour-delhaye": {
+    "name": "Garage Dufour Delhaye",
+    "page": "https://www.woto.be/professional/garage-dufour-delhaye",
+    "logo": null,
+    "logo_box": null,
+    "note": "nouveau garage repéré au scan du 30/12/2026 14h12 (13 fiches, Saint-Ghislain) ; AUCUN logo sur Woto (page pro sans logo ; le logo du scan est celui de Garage des Chaufours, repris par erreur depuis les annonces similaires) : sauté tant qu'il n'a pas de logo utilisable (RULES.md, exception de la rotation)"
   }
 }
