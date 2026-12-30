@@ -336,5 +336,19 @@
     "logo_box": "480x132",
     "note": "nouveau garage repéré au scan du 29/12/2026 9h52 (2 fiches, La Louvière : BMW 114d M Sport Edition 7 000 €, Volvo V90 9 750 €) ; logo de sa page pro recadré sur le nom ; nouveau garage : en tête du tour (posts 31/12 7h30) ; probablement le même vendeur que dmk-and-cars (sans logo)",
     "fb_tag_note": "page Facebook introuvable au 29/12 dans les suggestions de tag Meta (« DMK and Cars ») : pas de tag"
+  },
+  "garage-santo": {
+    "name": "Garage Santo",
+    "page": "https://www.woto.be/professional/garage-santo",
+    "logo": "assets/logos/garage-santo.png",
+    "logo_box": "480x110",
+    "note": "nouveau garage repéré au scan du 30/12/2026 8h12 (43 fiches) ; logo de la page pro recadré sur le nom (fond noir)"
+  },
+  "karabelen-car": {
+    "name": "Karabelen Car",
+    "page": "https://www.woto.be/professional/karabelen-car",
+    "logo": "assets/logos/karabelen-car.png",
+    "logo_box": "480x132",
+    "note": "nouveau garage repéré au scan du 30/12/2026 8h12 (92 fiches) ; logo de la page pro recadré sur le nom"
   }
 }
