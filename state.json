@@ -4456,70 +4456,110 @@
    "garage": "kia-la-louvire-motors",
    "listing": "https://www.woto.be/listings/kia/stonic/f7252f72-c205-4830-ad6c-1198151ada41",
    "channel": "meta_sticker",
-   "status": "reserve"
+   "status": "programme_fb_ig",
+   "modele": "Kia Stonic",
+   "prix": "21 890 €",
+   "visuel": "stories/2026-12-31/woto-stonic-7h30.jpg",
+   "boucle": true
   },
   {
    "slot": "2026-12-31T09:00",
    "garage": "garage-santo",
    "listing": "https://www.woto.be/listings/peugeot/2008/2627ca09-2e1f-4c2e-9520-419a155f0881",
    "channel": "meta_sticker",
-   "status": "reserve"
+   "status": "programme_fb_ig",
+   "modele": "Peugeot 2008",
+   "prix": "15 990 €",
+   "visuel": "stories/2026-12-31/woto-2008-9h00.jpg",
+   "boucle": false
   },
   {
    "slot": "2026-12-31T10:30",
    "garage": "karabelen-car",
    "listing": "https://www.woto.be/listings/opel/adam/5b9401c1-e114-478b-ab4f-b9b1696bef1c",
    "channel": "meta_sticker",
-   "status": "reserve"
+   "status": "programme_fb_ig",
+   "modele": "Opel Adam",
+   "prix": "11 450 €",
+   "visuel": "stories/2026-12-31/woto-adam-10h30.jpg",
+   "boucle": false
   },
   {
    "slot": "2026-12-31T12:00",
    "garage": "garage-iacono-rosario",
    "listing": "https://www.woto.be/listings/hyundai/tucson/6ad01fa0-18d7-4e4d-a276-7718ea131ca7",
    "channel": "meta_sticker",
-   "status": "reserve"
+   "status": "programme_fb_ig",
+   "modele": "Hyundai Tucson",
+   "prix": "15 000 €",
+   "visuel": "stories/2026-12-31/woto-tucson-12h00.jpg",
+   "boucle": false
   },
   {
    "slot": "2026-12-31T13:30",
    "garage": "fds-motor",
    "listing": "https://www.woto.be/utilitaires/renault/megane/875d8e97-2791-452c-b360-ebaae3433b60",
    "channel": "meta_sticker",
-   "status": "reserve"
+   "status": "programme_fb_ig",
+   "modele": "Renault Mégane RS",
+   "prix": "13 490 €",
+   "visuel": "stories/2026-12-31/woto-meganers-13h30.jpg",
+   "boucle": false
   },
   {
    "slot": "2026-12-31T15:00",
    "garage": "garage-des-fagnes",
    "listing": "https://www.woto.be/listings/renault/scenic/1f32f747-c249-4e6b-850b-fad2f5da8df5",
    "channel": "meta_sticker",
-   "status": "reserve"
+   "status": "programme_fb_ig",
+   "modele": "Renault Scénic",
+   "prix": "9 990 €",
+   "visuel": "stories/2026-12-31/woto-scenic-15h00.jpg",
+   "boucle": false
   },
   {
    "slot": "2026-12-31T16:30",
    "garage": "lecrin-automobile",
    "listing": "https://www.woto.be/listings/mini/cooper-c/2dd4431b-8ffd-4046-ba7c-8a8903b49608",
    "channel": "meta_sticker",
-   "status": "reserve"
+   "status": "programme_fb_ig",
+   "modele": "Mini Cooper C",
+   "prix": "23 990 €",
+   "visuel": "stories/2026-12-31/woto-cooperc-16h30.jpg",
+   "boucle": true
   },
   {
    "slot": "2026-12-31T18:00",
    "garage": "dolcecars",
    "listing": "https://www.woto.be/listings/fiat/500c/2369ba93-4029-4107-ba23-64c97309774e",
    "channel": "meta_sticker",
-   "status": "reserve"
+   "status": "programme_fb_ig",
+   "modele": "Fiat 500C",
+   "prix": "6 700 €",
+   "visuel": "stories/2026-12-31/woto-fiat500c-18h00.jpg",
+   "boucle": true
   },
   {
    "slot": "2026-12-31T19:30",
    "garage": "mons-automobiles",
    "listing": "https://www.woto.be/listings/bmw/218/bc77cae3-6159-4f6a-b17e-ada642ceffa8",
    "channel": "meta_sticker",
-   "status": "reserve"
+   "status": "programme_fb_ig",
+   "modele": "BMW 218 Active Tourer",
+   "prix": "21 999 €",
+   "visuel": "stories/2026-12-31/woto-218-19h30.jpg",
+   "boucle": true
   },
   {
    "slot": "2026-12-31T21:00",
    "garage": "niyacars",
    "listing": "https://www.woto.be/listings/opel/astra/bb738011-b462-4640-a78d-ae88a797daef",
    "channel": "meta_sticker",
-   "status": "reserve"
+   "status": "programme_fb_ig",
+   "modele": "Opel Astra SW",
+   "prix": "1 950 €",
+   "visuel": "stories/2026-12-31/woto-astra-21h00.jpg",
+   "boucle": false
   }
  ]
 }
