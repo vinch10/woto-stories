@@ -3088,6 +3088,51 @@
       "tag_ig": "aucun (compte Instagram non confirmé)",
       "format": "v2",
       "programme": "29/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, date, heure et texte vérifiés avant « Programmer » et dans l'onglet Programmé"
+    },
+    {
+      "slot": "2027-01-01T07:30",
+      "garage": "garage-santo",
+      "listing": "https://www.woto.be/listings/volkswagen/t-cross/3cf8d6be-9b4f-456f-b4d4-eaf4dd1880b5",
+      "modele": "Volkswagen T-Cross 1.5 TSI 150CV R-Line",
+      "prix": 24990,
+      "status": "reserve",
+      "boucle": false
+    },
+    {
+      "slot": "2027-01-01T12:15",
+      "garage": "karabelen-car",
+      "listing": "https://www.woto.be/listings/mercedes-benz/glc-220/73a9038d-2d16-40d0-a6b8-c8763c5a426c",
+      "modele": "Mercedes-Benz GLC 220 220d 4-Matic Pack AMG",
+      "prix": 35900,
+      "status": "reserve",
+      "boucle": false
+    },
+    {
+      "slot": "2027-01-01T17:00",
+      "garage": "dbds-automotive",
+      "listing": "https://www.woto.be/listings/renault/clio/b99ccebc-1ea7-452b-96b2-51fc70ea5568",
+      "modele": "Renault Clio V 1.0 TCe 90 Zen",
+      "prix": 11990,
+      "status": "reserve",
+      "boucle": true
+    },
+    {
+      "slot": "2027-01-01T19:30",
+      "garage": "sabanauto-quaregnon",
+      "listing": "https://www.woto.be/listings/bmw/x3/b491e892-f686-4db9-9f85-632158038562",
+      "modele": "BMW X3 2.0 dA Xdrive Pack M",
+      "prix": 31990,
+      "status": "reserve",
+      "boucle": false
+    },
+    {
+      "slot": "2027-01-01T21:30",
+      "garage": "cardoen-mons",
+      "listing": "https://www.woto.be/listings/bmw/x1/ad3210c1-cb07-4baf-b880-e6a87ba02655",
+      "modele": "BMW X1",
+      "prix": 25999,
+      "status": "reserve",
+      "boucle": true
     }
   ]
 }
