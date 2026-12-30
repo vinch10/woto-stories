@@ -4510,9 +4510,10 @@
   {
    "slot": "2026-12-31T19:30",
    "garage": "mons-automobiles",
-   "listing": "https://www.woto.be/listings/ford/fiesta/2d071684-2667-4df0-a2a1-783b90cfb6e4",
+   "listing": "https://www.woto.be/listings/bmw/i3/bf02d571-b166-4d51-bab8-d88a1aa79171",
    "channel": "meta_sticker",
-   "status": "reserve"
+   "status": "reserve",
+   "note": "Fiesta ST écartée : galerie avec photos d'autres voitures"
   },
   {
    "slot": "2026-12-31T21:00",
