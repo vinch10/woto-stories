@@ -4474,8 +4474,8 @@
   },
   {
    "slot": "2026-12-31T12:00",
-   "garage": "dmk-and-cars-018c",
-   "listing": "https://www.woto.be/listings/volvo/v90/4d2fcc5a-0019-4c1b-9243-624c2be7aba2",
+   "garage": "garage-iacono-rosario",
+   "listing": "https://www.woto.be/listings/hyundai/tucson/6ad01fa0-18d7-4e4d-a276-7718ea131ca7",
    "channel": "meta_sticker",
    "status": "reserve"
   },
@@ -4489,14 +4489,14 @@
   {
    "slot": "2026-12-31T15:00",
    "garage": "garage-des-fagnes",
-   "listing": "https://www.woto.be/listings/bmw/220/8d2d46ec-787f-4016-9482-06128e104688",
+   "listing": "https://www.woto.be/listings/renault/scenic/1f32f747-c249-4e6b-850b-fad2f5da8df5",
    "channel": "meta_sticker",
    "status": "reserve"
   },
   {
    "slot": "2026-12-31T16:30",
    "garage": "lecrin-automobile",
-   "listing": "https://www.woto.be/listings/bmw/320/9afb94cb-1333-4ac5-9ff7-e57b81af6c8a",
+   "listing": "https://www.woto.be/listings/mini/cooper-c/2dd4431b-8ffd-4046-ba7c-8a8903b49608",
    "channel": "meta_sticker",
    "status": "reserve"
   },
@@ -4510,15 +4510,14 @@
   {
    "slot": "2026-12-31T19:30",
    "garage": "mons-automobiles",
-   "listing": "https://www.woto.be/listings/bmw/i3/bf02d571-b166-4d51-bab8-d88a1aa79171",
+   "listing": "https://www.woto.be/listings/bmw/218/bc77cae3-6159-4f6a-b17e-ada642ceffa8",
    "channel": "meta_sticker",
-   "status": "reserve",
-   "note": "Fiesta ST écartée : galerie avec photos d'autres voitures"
+   "status": "reserve"
   },
   {
    "slot": "2026-12-31T21:00",
    "garage": "niyacars",
-   "listing": "https://www.woto.be/listings/bmw/520/20bed542-2e8a-48ed-a67f-48b259d5461b",
+   "listing": "https://www.woto.be/listings/opel/astra/bb738011-b462-4640-a78d-ae88a797daef",
    "channel": "meta_sticker",
    "status": "reserve"
   }
