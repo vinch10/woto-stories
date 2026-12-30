@@ -2868,7 +2868,9 @@
       "tag_page": "page Facebook introuvable (suggestions @Garage des Fagnes sans correspondance), nom en texte simple ; pas de like",
       "tag_ig": "aucun (compte Instagram non confirmé)",
       "format": "v2",
-      "programme": "27/12 passage 9h47 (lancé 13h31) : FB Woto + IG woto_app programmés, story FB désactivée, textes, heures et tags vérifiés dans l'onglet Programmé"
+      "programme": "27/12 passage 9h47 (lancé 13h31) : FB Woto + IG woto_app programmés, story FB désactivée, textes, heures et tags vérifiés dans l'onglet Programmé",
+      "comment": "ok",
+      "comment_note": "30/12 passage 10h25 (tâche de 12h35 du 29/12, rattrapage) : FB Woto sans @followers, 2 liens woto.be cliquables vérifiés, aucune page taguée ; IG woto_app posté, aucun commentaire préexistant."
     },
     {
       "slot": "2026-12-29T17:00",
@@ -2885,7 +2887,9 @@
       "tag_page": "Wattiez Motors SRL (446 followers, page déjà aimée) ; @ parasite retiré via Modifier la publication",
       "tag_ig": "aucun (compte Instagram non confirmé)",
       "format": "v2",
-      "programme": "27/12 passage 9h47 (lancé 13h31) : FB Woto + IG woto_app programmés, story FB désactivée, textes, heures et tags vérifiés dans l'onglet Programmé"
+      "programme": "27/12 passage 9h47 (lancé 13h31) : FB Woto + IG woto_app programmés, story FB désactivée, textes, heures et tags vérifiés dans l'onglet Programmé",
+      "comment": "ok",
+      "comment_note": "30/12 passage 10h25 (tâche de 12h35 du 29/12, rattrapage) : FB Woto sans @followers, 2 liens woto.be cliquables vérifiés, aucune page taguée ; IG woto_app posté, aucun commentaire préexistant."
     },
     {
       "slot": "2026-12-29T19:30",
@@ -2902,7 +2906,9 @@
       "tag_page": "Garage des Chaufours SRL (19 K followers, page déjà aimée)",
       "tag_ig": "aucun (compte Instagram non confirmé)",
       "format": "v2",
-      "programme": "27/12 passage 9h47 (lancé 13h31) : FB Woto + IG woto_app programmés, story FB désactivée, textes, heures et tags vérifiés dans l'onglet Programmé"
+      "programme": "27/12 passage 9h47 (lancé 13h31) : FB Woto + IG woto_app programmés, story FB désactivée, textes, heures et tags vérifiés dans l'onglet Programmé",
+      "comment": "ok",
+      "comment_note": "30/12 passage 10h25 (tâche de 12h35 du 29/12, rattrapage) : FB Woto sans @followers, 2 liens woto.be cliquables vérifiés, aucune page taguée ; IG woto_app posté, aucun commentaire préexistant."
     },
     {
       "slot": "2026-12-29T21:30",
@@ -2919,7 +2925,9 @@
       "tag_page": "Ducati Bruxelles (profil déjà vérifié le 22/12, like impossible : profil personnel)",
       "tag_ig": "aucun (compte Instagram non confirmé)",
       "format": "v2",
-      "programme": "27/12 passage 9h47 (lancé 13h31) : FB Woto + IG woto_app programmés, story FB désactivée, textes, heures et tags vérifiés dans l'onglet Programmé"
+      "programme": "27/12 passage 9h47 (lancé 13h31) : FB Woto + IG woto_app programmés, story FB désactivée, textes, heures et tags vérifiés dans l'onglet Programmé",
+      "comment": "ok",
+      "comment_note": "30/12 passage 10h25 (tâche de 12h35 du 29/12, rattrapage) : FB Woto sans @followers, 2 liens woto.be cliquables vérifiés, aucune page taguée ; IG woto_app posté, aucun commentaire préexistant."
     },
     {
       "slot": "2026-12-30T07:30",
@@ -2937,7 +2945,7 @@
       "format": "v2",
       "programme": "28/12 passage 9h47 : FB Woto + IG woto_app programmés, story FB désactivée, date, heure et texte vérifiés avant « Programmer » et dans l'onglet Programmé",
       "comment": "ok",
-      "comment_note": "30/12 passage 10h25 (tâche de 7h35, tardive) : FB Woto avec @followers en surbrillance (2 liens woto.be bleus, aucune page taguée, « Le Toyota C-HR ») MAIS doublon : un autre passage a posté à la même minute (10:27) « @followers La Toyota C-HR… » ; non supprimé (consigne). IG woto_app posté (« Le Toyota C-HR »), aucun commentaire préexistant, vérifié sur instagram.com. Rattrapage des créneaux du 29/12 (12h15, 17h, 19h30, 21h30, sans comment) non fait : autre passage actif en parallèle."
+      "comment_note": "30/12 passage 10h25 (tâche de 7h35, tardive) : FB Woto avec @followers en surbrillance (2 liens woto.be bleus, aucune page taguée, « Le Toyota C-HR ») MAIS doublon : un autre passage a posté à la même minute (10:27) « @followers La Toyota C-HR… » ; non supprimé (consigne). IG woto_app posté (« Le Toyota C-HR »), aucun commentaire préexistant, vérifié sur instagram.com. Rattrapage des créneaux du 29/12 (12h15, 17h, 19h30, 21h30, sans comment) non fait : autre passage actif en parallèle. Le doublon FB vient du passage 10h25 de la tâche de 12h35 (rattrapage), lancé en même temps ; IG non reposté par ce passage (commentaire déjà présent)."
     },
     {
       "slot": "2026-12-30T12:15",
