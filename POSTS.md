@@ -3,25 +3,16 @@
 Séparé du projet 1 (stories, voir README.md). Heures de Bruxelles : 7h30, 12h15, 17h00, 19h30 et 21h30, programmées 48 h à l'avance. Règles : [RULES-POSTS.md](RULES-POSTS.md).
 Facebook 1080 × 1080, Instagram 1080 × 1350. Premier commentaire posté à 7h35 (avec @followers sur Facebook), 12h35, 17h35, 19h35 et 21h35.
 
-## Mardi 29 décembre
-
-Sorti : 7h30 (Porsche Macan, L'écrin Automobile). Restent 12h15, 17h, 19h30 et 21h30 : retrouvés dans l'onglet Programmé le 29/12 à 9h55 (Woto et woto_app à chaque heure, nouveau format), prix inchangés au scan du 29/12.
-
-Programmés FB + IG au nouveau format (passage du 27/12 9h47, lancé à 13h31), vérifiés dans l'onglet Programmé (10 publications, dates, heures, textes et tags conformes), story Facebook désactivée. Scan du 27/12 13h35 : 623 fiches lues (47 en erreur, fiches motos sans données structurées). Deux nouveaux garages pros, en tête du tour : L'écrin Automobile (3 voitures) et Garage des Fagnes (4 voitures), logos ajoutés. Puis rotation, garages dont la dernière publication est la plus ancienne : Wattiez Motors, Garage des Chaufours, Ducati Bruxelles. Ducati Bruxelles n'a qu'une fiche (Tonale, déjà passée le 24/12) : elle repasse en boucle. Écartée : Alfa Romeo MiTo Wattiez (aucune photo avec la voiture entière), remplacée par la Fiat Punto Evo. Pages Facebook introuvables (nom en texte simple) : L'écrin Automobile, Garage des Fagnes. Garages sans logo toujours sautés (logo à fournir) : Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Decamps Auto's, Pzi cars, Anka motors.
-
-| 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|
-| <img src="posts/2026-12-29/woto-peugeot-5008-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-29/woto-fiat-punto-evo-17h-fb.jpg" width="160"> | <img src="posts/2026-12-29/woto-audi-a3-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-29/woto-alfa-tonale-21h30-fb.jpg" width="160"> |
-| Peugeot 5008 1.5 BlueHDi GT Pack, Garage des Fagnes (17 490 €, sans tag, nouveau garage, jamais montrée) | Fiat Punto Evo 1.2i, Wattiez Motors (4 699 €, tag FB, jamais montrée) | Audi A3 Limousine 35 TDI S tronic, Garage des Chaufours (20 999 €, tag FB, jamais montrée) | Alfa Romeo Tonale 1.5 MHEV Edizione Speciale, Ducati Bruxelles (25 990 €, tag FB, boucle) |
-
 ## Mercredi 30 décembre
+
+Sorti : 7h30 (Toyota C-HR, Garage François). Restent 12h15, 17h, 19h30 et 21h30 : retrouvés dans l'onglet Programmé le 30/12 à 10h30 (Woto et woto_app à chaque heure, nouveau format), prix inchangés au scan du 30/12.
 
 Programmés FB + IG au nouveau format (passage du 28/12 9h47), vérifiés dans l'onglet Programmé (10 publications, dates, heures et textes conformes), story Facebook désactivée. Scan du 28/12 9h53 : 657 fiches lues (47 en erreur). Nouveau garage pro, en tête du tour : Garage François (vendeur « Garage FRANCOIS sa », 17 voitures, logo Kia François Libramont ajouté). Puis Kia - La Louvière Motors (règle du 12/12, premier créneau libre), puis les garages dont la dernière publication est la plus ancienne : Luxury Cars Center (24/12), Garage Iacono Rosario (24/12), FDS Motor (24/12). Écartées : Hyundai Tucson Iacono (« pour marchand ou export »), Maserati Quattroporte Iacono (pièces), Alfa Giulia Luxury (kilométrage 1 km, voiture à restaurer). Tags : KIA Motors La Louvière et Luxury Cars Center SRL (pages déjà aimées) ; Garage François, Garage Iacono Rosario et FDS Motor introuvables dans les suggestions (nom en texte simple). Garages sans logo toujours sautés (logo à fournir) : JMP CARS, Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars, Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Decamps Auto's, Pzi cars, Anka motors.
 
-| 7h30 | 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|---|
-| <img src="posts/2026-12-30/woto-toyota-chr-7h30-fb.jpg" width="160"> | <img src="posts/2026-12-30/woto-kia-xceed-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-30/woto-fiat-1100-17h-fb.jpg" width="160"> | <img src="posts/2026-12-30/woto-fiat-tipo-cross-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-30/woto-dacia-duster-21h30-fb.jpg" width="160"> |
-| Toyota C-HR 1.8 Hybrid C-LUB Bi-Tone, Garage François (22 490 €, sans tag, nouveau garage, jamais montrée) | Kia XCeed 1.5 T-GDi GT Line DCT, Kia - La Louvière Motors (24 890 €, tag FB, boucle) | Fiat 1100 103H Lusso Coda Di Rondine, Luxury Cars Center (13 999 €, tag FB, boucle) | Fiat Tipo Cross 1.0 T FireFly, Garage Iacono Rosario (12 500 €, sans tag, boucle) | Dacia Duster, FDS Motor (12 990 €, sans tag, jamais montrée) |
+| 12h15 | 17h | 19h30 | 21h30 |
+|---|---|---|---|
+| <img src="posts/2026-12-30/woto-kia-xceed-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-30/woto-fiat-1100-17h-fb.jpg" width="160"> | <img src="posts/2026-12-30/woto-fiat-tipo-cross-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-30/woto-dacia-duster-21h30-fb.jpg" width="160"> |
+| Kia XCeed 1.5 T-GDi GT Line DCT, Kia - La Louvière Motors (24 890 €, tag FB, boucle) | Fiat 1100 103H Lusso Coda Di Rondine, Luxury Cars Center (13 999 €, tag FB, boucle) | Fiat Tipo Cross 1.0 T FireFly, Garage Iacono Rosario (12 500 €, sans tag, boucle) | Dacia Duster, FDS Motor (12 990 €, sans tag, jamais montrée) |
 
 ## Jeudi 31 décembre
 
@@ -31,3 +22,12 @@ Programmés FB + IG au nouveau format (passage du 29/12 9h47), vérifiés dans l
 |---|---|---|---|---|
 | <img src="posts/2026-12-31/woto-bmw-114d-7h30-fb.jpg" width="160"> | <img src="posts/2026-12-31/woto-citroen-c4-picasso-12h15-fb.jpg" width="160"> | <img src="posts/2026-12-31/woto-opel-insignia-17h-fb.jpg" width="160"> | <img src="posts/2026-12-31/woto-bmw-418d-19h30-fb.jpg" width="160"> | <img src="posts/2026-12-31/woto-volvo-xc40-21h30-fb.jpg" width="160"> |
 | BMW 114d M Sport Edition, DMK and Cars (7 000 €, sans tag, nouveau garage, jamais montrée) | Citroën C4 Picasso 1.6 BlueHDi 7 places, Gores Pneus Cars (7 990 €, sans tag, jamais montrée) | Opel Insignia 1.6 CDTI, Cars To Sale (6 200 €, sans tag, jamais montrée) | BMW 418d Gran Coupé, Salaz Motors (12 990 €, tag FB, boucle) | Volvo XC40 D3, Siyam Cars (13 990 €, tag FB, jamais montrée) |
+
+## Vendredi 1er janvier
+
+Programmés FB + IG au nouveau format (passage du 30/12 9h47, lancé à 10h25), vérifiés dans l'onglet Programmé (10 publications, Woto et woto_app à chaque heure, dates et heures confirmées à la programmation), story Facebook désactivée. Scan du 30/12 10h27 : 800 fiches lues (48 en erreur, fiches motos). Deux nouveaux garages pros, en tête du tour : Garage Santo (Frameries, 43 fiches) et Karabelen Car (92 fiches), logos ajoutés. Puis les garages dont la dernière publication est la plus ancienne : DBDS Automotive (25/12), SabanAuto Quaregnon (26/12), Cardoen Mons (26/12). Suite du jour : Garage Santo, Karabelen Car, DBDS Automotive, SabanAuto Quaregnon, Cardoen Mons. Écartée : BMW X3 SabanAuto (aucune photo avec la voiture entière), remplacée par la Volvo XC60. Tags : Garage Santo (page vérifiée, déjà suivie) et Cardoen Gangai Mons ; Karabelen Car, DBDS et SabanAuto introuvables dans les suggestions (nom en texte simple). Garages sans logo toujours sautés (logo à fournir) : JMP CARS, Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars (ancienne page), Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Decamps Auto's, Pzi cars, Cars 28, Auto 06 Quaregnon.
+
+| 7h30 | 12h15 | 17h | 19h30 | 21h30 |
+|---|---|---|---|---|
+| <img src="posts/2027-01-01/woto-vw-t-cross-7h30-fb.jpg" width="160"> | <img src="posts/2027-01-01/woto-mercedes-glc-12h15-fb.jpg" width="160"> | <img src="posts/2027-01-01/woto-renault-clio-17h-fb.jpg" width="160"> | <img src="posts/2027-01-01/woto-volvo-xc60-19h30-fb.jpg" width="160"> | <img src="posts/2027-01-01/woto-bmw-x1-21h30-fb.jpg" width="160"> |
+| Volkswagen T-Cross 1.5 TSI R-Line, Garage Santo (24 990 €, tag FB, nouveau garage, jamais montrée) | Mercedes-Benz GLC 220d 4Matic Pack AMG, Karabelen Car (35 900 €, sans tag, nouveau garage, jamais montrée) | Renault Clio V 1.0 TCe 90 Zen, DBDS Automotive (11 990 €, sans tag, boucle) | Volvo XC60 2.0 B4 MHEV, SabanAuto Quaregnon (24 990 €, sans tag, jamais montrée) | BMW X1, Cardoen Mons (25 999 €, tag FB, boucle) |

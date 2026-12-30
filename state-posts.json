@@ -3105,8 +3105,16 @@
       "listing": "https://www.woto.be/listings/volkswagen/t-cross/3cf8d6be-9b4f-456f-b4d4-eaf4dd1880b5",
       "modele": "Volkswagen T-Cross 1.5 TSI 150CV R-Line",
       "prix": 24990,
-      "status": "reserve",
-      "boucle": false
+      "status": "programme_fb_ig",
+      "boucle": false,
+      "note": "rotation des garages, passage du 30/12 9h47 (lancé 10h25) ; nouveau garage en tête du tour ; jamais montrée ; photo 2 (3/4 avant), --photo-h 790 en ig",
+      "visuel_fb": "posts/2027-01-01/woto-vw-t-cross-7h30-fb.jpg",
+      "visuel_ig": "posts/2027-01-01/woto-vw-t-cross-7h30-ig.jpg",
+      "tag": "ok",
+      "tag_page": "Garage Santo (page profile.php?id=100063495234001, Frameries, 10 K), sélectionnée dans les suggestions ; page déjà suivie par Woto (fb_like noté)",
+      "tag_ig": "aucun (compte Instagram non confirmé)",
+      "format": "v2",
+      "programme": "30/12 passage 9h47 (lancé 10h25) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, textes vérifiés dans l'onglet Programmé"
     },
     {
       "slot": "2027-01-01T12:15",
@@ -3114,8 +3122,16 @@
       "listing": "https://www.woto.be/listings/mercedes-benz/glc-220/73a9038d-2d16-40d0-a6b8-c8763c5a426c",
       "modele": "Mercedes-Benz GLC 220 220d 4-Matic Pack AMG",
       "prix": 35900,
-      "status": "reserve",
-      "boucle": false
+      "status": "programme_fb_ig",
+      "boucle": false,
+      "note": "rotation des garages, passage du 30/12 ; nouveau garage en tête du tour ; jamais montrée ; km 12 468 confirmé par la photo du compteur ; photo 4 (3/4 avant), --photo-h 790 --focus 0.45 en ig",
+      "visuel_fb": "posts/2027-01-01/woto-mercedes-glc-12h15-fb.jpg",
+      "visuel_ig": "posts/2027-01-01/woto-mercedes-glc-12h15-ig.jpg",
+      "tag": "aucun",
+      "tag_page": "aucune page Karabelen Car dans les suggestions (30/12), nom en texte simple",
+      "tag_ig": "aucun (compte Instagram non confirmé)",
+      "format": "v2",
+      "programme": "30/12 passage 9h47 (lancé 10h25) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, textes vérifiés dans l'onglet Programmé"
     },
     {
       "slot": "2027-01-01T17:00",
@@ -3123,8 +3139,16 @@
       "listing": "https://www.woto.be/listings/renault/clio/b99ccebc-1ea7-452b-96b2-51fc70ea5568",
       "modele": "Renault Clio V 1.0 TCe 90 Zen",
       "prix": 11990,
-      "status": "reserve",
-      "boucle": true
+      "status": "programme_fb_ig",
+      "boucle": true,
+      "note": "rotation des garages, passage du 30/12 ; DBDS n'a qu'une fiche : boucle (dernière publication 25/12, story 30/12) ; photo 1 redressée",
+      "visuel_fb": "posts/2027-01-01/woto-renault-clio-17h-fb.jpg",
+      "visuel_ig": "posts/2027-01-01/woto-renault-clio-17h-ig.jpg",
+      "tag": "aucun",
+      "tag_page": "aucune page DBDS dans les suggestions (23/12), nom en texte simple",
+      "tag_ig": "aucun (compte Instagram non confirmé)",
+      "format": "v2",
+      "programme": "30/12 passage 9h47 (lancé 10h25) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, textes vérifiés dans l'onglet Programmé"
     },
     {
       "slot": "2027-01-01T19:30",
@@ -3132,9 +3156,16 @@
       "listing": "https://www.woto.be/listings/volvo/xc60/5fb59750-fe93-437a-8bc7-0999af948c39",
       "modele": "Volvo XC60 2.0 B4 MHEV",
       "prix": 24990,
-      "status": "reserve",
+      "status": "programme_fb_ig",
       "boucle": false,
-      "note": "BMW X3 écartée (aucune photo avec la voiture entière)"
+      "note": "rotation des garages, passage du 30/12 ; BMW X3 écartée (aucune photo avec la voiture entière) ; jamais montrée ; photo 2 (3/4 arrière), --photo-h 790 en ig",
+      "visuel_fb": "posts/2027-01-01/woto-volvo-xc60-19h30-fb.jpg",
+      "visuel_ig": "posts/2027-01-01/woto-volvo-xc60-19h30-ig.jpg",
+      "tag": "aucun",
+      "tag_page": "aucune page SabanAuto dans les suggestions (13/12), nom en texte simple",
+      "tag_ig": "aucun (compte Instagram non confirmé)",
+      "format": "v2",
+      "programme": "30/12 passage 9h47 (lancé 10h25) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, textes vérifiés dans l'onglet Programmé"
     },
     {
       "slot": "2027-01-01T21:30",
@@ -3142,8 +3173,16 @@
       "listing": "https://www.woto.be/listings/bmw/x1/ad3210c1-cb07-4baf-b880-e6a87ba02655",
       "modele": "BMW X1",
       "prix": 25999,
-      "status": "reserve",
-      "boucle": true
+      "status": "programme_fb_ig",
+      "boucle": true,
+      "note": "rotation des garages, passage du 30/12 ; boucle (dernière apparition story 24/12) ; photo 1",
+      "visuel_fb": "posts/2027-01-01/woto-bmw-x1-21h30-fb.jpg",
+      "visuel_ig": "posts/2027-01-01/woto-bmw-x1-21h30-ig.jpg",
+      "tag": "ok",
+      "tag_page": "Cardoen Gangai Mons (Page, 1,9 K), @ parasite retiré avant programmation ; page déjà aimée",
+      "tag_ig": "aucun (compte Instagram non confirmé)",
+      "format": "v2",
+      "programme": "30/12 passage 9h47 (lancé 10h25) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, textes vérifiés dans l'onglet Programmé"
     }
   ]
 }

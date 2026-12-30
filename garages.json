@@ -342,13 +342,16 @@
     "page": "https://www.woto.be/professional/garage-santo",
     "logo": "assets/logos/garage-santo.png",
     "logo_box": "600x150",
-    "note": "nouveau garage repéré au scan du 30/12/2026 8h12 (43 fiches) ; logo de la page pro recadré sur le nom (fond noir)"
+    "note": "nouveau garage repéré au scan du 30/12/2026 8h12 (43 fiches) ; logo de la page pro recadré sur le nom (fond noir)",
+    "fb_page": "https://www.facebook.com/profile.php?id=100063495234001 (Garage Santo, Rue Ferrer 167 Frameries, 10 K followers, logo identique ; vérifié 30/12)",
+    "fb_like": true
   },
   "karabelen-car": {
     "name": "Karabelen Car",
     "page": "https://www.woto.be/professional/karabelen-car",
     "logo": "assets/logos/karabelen-car.png",
     "logo_box": "480x132",
-    "note": "nouveau garage repéré au scan du 30/12/2026 8h12 (92 fiches) ; logo de la page pro recadré sur le nom"
+    "note": "nouveau garage repéré au scan du 30/12/2026 8h12 (92 fiches) ; logo de la page pro recadré sur le nom",
+    "fb_tag_note": "30/12 : aucune page dans les suggestions de tag Meta (« Karabelen Car »), pas de tag"
   }
 }
