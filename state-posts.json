@@ -3204,8 +3204,15 @@
    "listing": "https://www.woto.be/listings/toyota/yaris/9274163e-d1c6-47a6-991f-783b3120c916",
    "modele": "Toyota Yaris 1.3 VVT-i",
    "prix": 4250,
-   "status": "reserve",
-   "note": "rotation des garages, passage du 31/12 17h"
+   "status": "programme_fb_ig",
+   "note": "rotation des garages, passage du 31/12 17h ; photo 3 (3/4 avant), la photo 1 a un bandeau ; WebFetch refusé, fiche lue dans Chrome",
+   "visuel_fb": "posts/2027-01-02/woto-toyota-yaris-7h30-fb.jpg",
+   "visuel_ig": "posts/2027-01-02/woto-toyota-yaris-7h30-ig.jpg",
+   "tag": "aucun",
+   "tag_page": "aucune page Auto VCB dans les suggestions (31/12) : nom en texte simple",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "programme": "31/12 passage de 15h47 (lancé 17h02) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, 10 publications retrouvées dans l'onglet Programmé"
   },
   {
    "slot": "2027-01-02T12:15",
@@ -3213,9 +3220,16 @@
    "listing": "https://www.woto.be/listings/audi/tts/ca610667-b486-4cdc-b8ba-9b54e146634f",
    "modele": "Audi TTS Roadster 2.0 TFSI Quattro S tronic",
    "prix": 49990,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "note": "rotation des garages, passage du 31/12 17h"
+   "note": "rotation des garages, passage du 31/12 17h ; photo 1 ; WebFetch refusé, fiche lue dans Chrome",
+   "visuel_fb": "posts/2027-01-02/woto-audi-tts-12h15-fb.jpg",
+   "visuel_ig": "posts/2027-01-02/woto-audi-tts-12h15-ig.jpg",
+   "tag": "ok",
+   "tag_page": "BCS Franzese Automobile (Page, 7,3 K followers), @ parasite retiré ; page déjà aimée",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "programme": "31/12 passage de 15h47 (lancé 17h02) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, 10 publications retrouvées dans l'onglet Programmé"
   },
   {
    "slot": "2027-01-02T17:00",
@@ -3223,9 +3237,16 @@
    "listing": "https://www.woto.be/listings/fiat/500l/1a3dff6e-cb1c-47f9-8ef6-87261d97fe32",
    "modele": "Fiat 500L 1.3 Multijet Sport",
    "prix": 9990,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "note": "rotation des garages, passage du 31/12 17h"
+   "note": "rotation des garages, passage du 31/12 17h ; photo 2 (face avant) ; WebFetch refusé, fiche lue dans Chrome",
+   "visuel_fb": "posts/2027-01-02/woto-fiat-500l-17h-fb.jpg",
+   "visuel_ig": "posts/2027-01-02/woto-fiat-500l-17h-ig.jpg",
+   "tag": "ok",
+   "tag_page": "Auto vedette & fils (Page, 505 followers), @ parasite retiré ; page déjà aimée",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "programme": "31/12 passage de 15h47 (lancé 17h02) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, 10 publications retrouvées dans l'onglet Programmé"
   },
   {
    "slot": "2027-01-02T19:30",
@@ -3233,8 +3254,15 @@
    "listing": "https://www.woto.be/listings/mazda/2/34e28df9-b59f-4db0-8fbc-fd1d0b34d4a8",
    "modele": "Mazda 2 1.5 Skyactiv-G Hakoné",
    "prix": 5100,
-   "status": "reserve",
-   "note": "rotation des garages, passage du 31/12 17h"
+   "status": "programme_fb_ig",
+   "note": "rotation des garages, passage du 31/12 17h ; photo 1, vfocus 1 ; WebFetch refusé, fiche lue dans Chrome",
+   "visuel_fb": "posts/2027-01-02/woto-mazda-2-19h30-fb.jpg",
+   "visuel_ig": "posts/2027-01-02/woto-mazda-2-19h30-ig.jpg",
+   "tag": "ok",
+   "tag_page": "GRS Auto srl (Page, 868 followers), @ parasite retiré ; like pas fait (Chrome sur le profil perso)",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "programme": "31/12 passage de 15h47 (lancé 17h02) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, 10 publications retrouvées dans l'onglet Programmé"
   },
   {
    "slot": "2027-01-02T21:30",
@@ -3242,9 +3270,16 @@
    "listing": "https://www.woto.be/listings/ford/tourneo-connect/43caa40f-47b9-4893-81f9-0515437abf73",
    "modele": "Ford Tourneo Connect",
    "prix": 12950,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "note": "rotation des garages, passage du 31/12 17h"
+   "note": "rotation des garages, passage du 31/12 17h ; photo 1, focus 0, ig photo-h 790 ; WebFetch refusé, fiche lue dans Chrome",
+   "visuel_fb": "posts/2027-01-02/woto-ford-tourneo-connect-21h30-fb.jpg",
+   "visuel_ig": "posts/2027-01-02/woto-ford-tourneo-connect-21h30-ig.jpg",
+   "tag": "aucun",
+   "tag_page": "aucune page Officina M Basta dans les suggestions (31/12) : nom en texte simple",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "programme": "31/12 passage de 15h47 (lancé 17h02) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, 10 publications retrouvées dans l'onglet Programmé"
   }
  ]
 }
