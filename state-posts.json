@@ -3103,7 +3103,7 @@
    "listing": "https://www.woto.be/listings/volvo/xc40/e557d39b-f5f0-4044-afe7-81a3195f2540",
    "modele": "Volvo XC40 2.0 D3",
    "prix": 13990,
-   "status": "programme_fb_ig",
+   "status": "programme_fb_ig", "comment": "ok", "comment_note": "FB ok (liens bleus, pas de tag). IG posté tronqué au début (« ée en matière. L'annonce et tout le stock de Siyam Cars sont sur Woto. ») : champ qui a perdu le début du texte pendant le chargement de l'aperçu ; pas supprimé (consigne), à corriger à la main",
    "boucle": false,
    "note": "rotation des garages, passage du 29/12 9h47 ; jamais montrée ; photo 1",
    "visuel_fb": "posts/2026-12-31/woto-volvo-xc40-21h30-fb.jpg",
