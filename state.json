@@ -4583,12 +4583,12 @@
   },
   {
    "slot": "2027-01-01T10:30",
-   "garage": "safety-motors",
-   "listing": "https://www.woto.be/utilitaires/citroen/berlingo/6e4e1ee8-fbd3-47e9-b498-46f8227f1d6b",
+   "garage": "cars-to-sale",
+   "listing": "https://www.woto.be/listings/toyota/yaris/13dae1cd-fa35-4492-9609-83fb8375c1d0",
    "channel": "meta_sticker",
    "status": "reserve",
-   "modele": "Citroën Berlingo",
-   "prix": "9 900 €",
+   "modele": "Toyota Yaris",
+   "prix": "1 900 €",
    "boucle": false
   },
   {
