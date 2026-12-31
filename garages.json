@@ -360,5 +360,12 @@
     "logo": null,
     "logo_box": null,
     "note": "nouveau garage repéré au scan du 30/12/2026 14h12 (13 fiches, Saint-Ghislain) ; AUCUN logo sur Woto (page pro sans logo ; le logo du scan est celui de Garage des Chaufours, repris par erreur depuis les annonces similaires) : sauté tant qu'il n'a pas de logo utilisable (RULES.md, exception de la rotation)"
+  },
+  "srl-auto-vcb": {
+    "name": "Auto VCB",
+    "page": "https://www.woto.be/professional/srl-auto-vcb",
+    "logo": "assets/logos/auto-vcb.png",
+    "logo_box": "945x130",
+    "note": "nouveau garage repéré au scan du 31/12/2026 17h04 (vendeur « Srl Auto Vcb », 1 fiche : Toyota Yaris) ; logo de la page pro recadré sur le nom"
   }
 }
