@@ -4566,100 +4566,110 @@
    "garage": "kia-la-louvire-motors",
    "listing": "https://www.woto.be/listings/kia/sportage/4109ea02-5950-410e-9c7d-e806f02ac599",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "modele": "Kia Sportage",
    "prix": "25 490 €",
-   "boucle": true
+   "boucle": true,
+   "visuel": "stories/2027-01-01/woto-sportage-7h30.jpg"
   },
   {
    "slot": "2027-01-01T09:00",
    "garage": "garage-des-chaufours",
    "listing": "https://www.woto.be/listings/mercedes-benz/cla-180/001eb93d-7d84-40c4-a8c1-1bc9fb111e09",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "modele": "Mercedes-Benz CLA 180",
    "prix": "22 999 €",
-   "boucle": false
+   "boucle": false,
+   "visuel": "stories/2027-01-01/woto-cla180-9h00.jpg"
   },
   {
    "slot": "2027-01-01T10:30",
    "garage": "cars-to-sale",
    "listing": "https://www.woto.be/listings/toyota/yaris/13dae1cd-fa35-4492-9609-83fb8375c1d0",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "modele": "Toyota Yaris",
    "prix": "1 900 €",
-   "boucle": false
+   "boucle": false,
+   "visuel": "stories/2027-01-01/woto-yaris-10h30.jpg"
   },
   {
    "slot": "2027-01-01T12:00",
    "garage": "luxury-cars-center-by-alfonso",
    "listing": "https://www.woto.be/listings/ferrari/208/fcd6d62c-8c1d-445e-958b-5cb3ec7dc936",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "modele": "Ferrari 208 GTS Turbo",
    "prix": "89 999 €",
-   "boucle": false
+   "boucle": false,
+   "visuel": "stories/2027-01-01/woto-ferrari208-12h00.jpg"
   },
   {
    "slot": "2027-01-01T13:30",
    "garage": "gores-pneus-cars",
    "listing": "https://www.woto.be/listings/fiat/500/7e165ea2-c455-4998-ad97-aa793586d1d9",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "modele": "Fiat 500",
    "prix": "4 690 €",
-   "boucle": false
+   "boucle": false,
+   "visuel": "stories/2027-01-01/woto-fiat500-13h30.jpg"
   },
   {
    "slot": "2027-01-01T15:00",
    "garage": "ryan-khemir",
    "listing": "https://www.woto.be/listings/mercedes-benz/gle-350/a830f2b0-8837-464b-8b86-afb2a4f900fd",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "modele": "Mercedes-Benz GLE 350 de",
    "prix": "44 900 €",
-   "boucle": true
+   "boucle": true,
+   "visuel": "stories/2027-01-01/woto-gle-15h00.jpg"
   },
   {
    "slot": "2027-01-01T16:30",
    "garage": "cardoen-mons",
    "listing": "https://www.woto.be/listings/citroen/berlingo/ec16c17f-ee65-4a1a-b9c9-577eead49621",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "modele": "Citroën Berlingo",
    "prix": "15 000 €",
-   "boucle": true
+   "boucle": true,
+   "visuel": "stories/2027-01-01/woto-berlingo-cardoen-16h30.jpg"
   },
   {
    "slot": "2027-01-01T18:00",
    "garage": "officina-m-basta",
    "listing": "https://www.woto.be/listings/peugeot/partner/8d360a06-94e2-45d2-8774-95354c8b15bb",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "modele": "Peugeot Partner",
    "prix": "2 390 €",
-   "boucle": true
+   "boucle": true,
+   "visuel": "stories/2027-01-01/woto-partner-18h00.jpg"
   },
   {
    "slot": "2027-01-01T19:30",
    "garage": "ppauto",
    "listing": "https://www.woto.be/listings/renault/clio/43af3eb7-bc8a-40e8-8ddb-a3fac85c0eef",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "modele": "Renault Clio",
    "prix": "4 890 €",
-   "boucle": true
+   "boucle": true,
+   "visuel": "stories/2027-01-01/woto-clio-19h30.jpg"
   },
   {
    "slot": "2027-01-01T21:00",
    "garage": "auto-vedette-fils-srl",
    "listing": "https://www.woto.be/listings/volkswagen/golf-sportsvan/fdb3f9d3-8f7d-4d4d-b405-d01e721f2f07",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "modele": "Volkswagen Golf Sportsvan",
    "prix": "11 990 €",
-   "boucle": true
+   "boucle": true,
+   "visuel": "stories/2027-01-01/woto-golfsportsvan-21h00.jpg"
   }
  ]
 }
