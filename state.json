@@ -4676,81 +4676,111 @@
    "garage": "kia-la-louvire-motors",
    "listing": "https://www.woto.be/listings/kia/ceed/b358c30a-5ae4-471b-a499-0242c1f08076",
    "channel": "meta_sticker",
-   "status": "reserve",
-   "boucle": true
+   "status": "programme_fb_ig",
+   "boucle": true,
+   "modele": "Kia Ceed",
+   "prix": "21 890 €",
+   "visuel": "stories/2027-01-02/woto-ceed-7h30.jpg"
   },
   {
    "slot": "2027-01-02T09:00",
    "garage": "bcs-franzese",
    "listing": "https://www.woto.be/listings/bmw/m4/3381a3db-6fe8-4d74-bdca-c7f81c107641",
    "channel": "meta_sticker",
-   "status": "reserve",
-   "boucle": true
+   "status": "programme_fb_ig",
+   "boucle": true,
+   "modele": "BMW M4",
+   "prix": "75 990 €",
+   "visuel": "stories/2027-01-02/woto-m4-9h00.jpg"
   },
   {
    "slot": "2027-01-02T10:30",
    "garage": "sabanauto-quaregnon",
    "listing": "https://www.woto.be/listings/renault/captur/29fb5164-16d3-44c2-b13a-1e6860c10b60",
    "channel": "meta_sticker",
-   "status": "reserve",
-   "boucle": false
+   "status": "programme_fb_ig",
+   "boucle": false,
+   "modele": "Renault Captur",
+   "prix": "10 990 €",
+   "visuel": "stories/2027-01-02/woto-captur-10h30.jpg"
   },
   {
    "slot": "2027-01-02T12:00",
    "garage": "siyam-cars",
    "listing": "https://www.woto.be/listings/bmw/114/11c1dd54-f4af-428c-8acd-3d3c958993ae",
    "channel": "meta_sticker",
-   "status": "reserve",
-   "boucle": true
+   "status": "programme_fb_ig",
+   "boucle": true,
+   "modele": "BMW 114d",
+   "prix": "9 990 €",
+   "visuel": "stories/2027-01-02/woto-114d-12h00.jpg"
   },
   {
    "slot": "2027-01-02T13:30",
    "garage": "garage-priv-wavre",
    "listing": "https://www.woto.be/listings/porsche/boxster/3ae0e2f4-2a47-48f1-82d2-2a1c971d616d",
    "channel": "meta_sticker",
-   "status": "reserve",
-   "boucle": true
+   "status": "programme_fb_ig",
+   "boucle": true,
+   "modele": "Porsche Boxster S",
+   "prix": "49 500 €",
+   "visuel": "stories/2027-01-02/woto-boxster-13h30.jpg"
   },
   {
    "slot": "2027-01-02T15:00",
    "garage": "dsh-cars",
    "listing": "https://www.woto.be/listings/ford/puma/ffc27646-6e1f-4cf7-8840-ec621a0191cc",
    "channel": "meta_sticker",
-   "status": "reserve",
-   "boucle": true
+   "status": "programme_fb_ig",
+   "boucle": true,
+   "modele": "Ford Puma",
+   "prix": "18 990 €",
+   "visuel": "stories/2027-01-02/woto-puma-15h00.jpg"
   },
   {
    "slot": "2027-01-02T16:30",
    "garage": "mc-cars",
    "listing": "https://www.woto.be/listings/citroen/c3/60fff0f3-129b-4362-93ca-2243dd536d8a",
    "channel": "meta_sticker",
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "note": "MC Cars : Wagon R écartée (aucune photo entière), Alto réservée en publication le 03/01 ; C3 en boucle (publication 27/12, story 30/12)"
+   "note": "MC Cars : Wagon R écartée (aucune photo entière), Alto réservée en publication le 03/01 ; C3 en boucle (publication 27/12, story 30/12)",
+   "modele": "Citroën C3",
+   "prix": "3 750 €",
+   "visuel": "stories/2027-01-02/woto-c3-16h30.jpg"
   },
   {
    "slot": "2027-01-02T18:00",
    "garage": "salaz-motors",
    "listing": "https://www.woto.be/listings/volkswagen/t-roc/07fee450-d4f4-4119-8b20-9a97476d0aa3",
    "channel": "meta_sticker",
-   "status": "reserve",
-   "boucle": false
+   "status": "programme_fb_ig",
+   "boucle": false,
+   "modele": "Volkswagen T-Roc",
+   "prix": "11 990 €",
+   "visuel": "stories/2027-01-02/woto-troc-18h00.jpg"
   },
   {
    "slot": "2027-01-02T19:30",
    "garage": "wattiez-motors-srl",
    "listing": "https://www.woto.be/listings/volkswagen/golf-cabriolet/ec4ec0ca-1f65-48cd-aac1-df500d707659",
    "channel": "meta_sticker",
-   "status": "reserve",
-   "boucle": false
+   "status": "programme_fb_ig",
+   "boucle": false,
+   "modele": "VW Golf Cabriolet",
+   "prix": "4 599 €",
+   "visuel": "stories/2027-01-02/woto-golfcabriolet-19h30.jpg"
   },
   {
    "slot": "2027-01-02T21:00",
    "garage": "grs-auto-srl",
    "listing": "https://www.woto.be/listings/peugeot/5008/612734b7-b428-4d51-915d-853fadef1f69",
    "channel": "meta_sticker",
-   "status": "reserve",
-   "boucle": true
+   "status": "programme_fb_ig",
+   "boucle": true,
+   "modele": "Peugeot 5008",
+   "prix": "11 890 €",
+   "visuel": "stories/2027-01-02/woto-5008-21h00.jpg"
   }
  ]
 }
