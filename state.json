@@ -4681,11 +4681,11 @@
   },
   {
    "slot": "2027-01-02T09:00",
-   "garage": "safety-motors",
-   "listing": "https://www.woto.be/listings/volkswagen/golf/7718d3fa-d2a5-40d8-849e-1ec82d32fc60",
+   "garage": "bcs-franzese",
+   "listing": "https://www.woto.be/listings/bmw/m4/3381a3db-6fe8-4d74-bdca-c7f81c107641",
    "channel": "meta_sticker",
    "status": "reserve",
-   "boucle": false
+   "boucle": true
   },
   {
    "slot": "2027-01-02T10:30",
@@ -4705,11 +4705,11 @@
   },
   {
    "slot": "2027-01-02T13:30",
-   "garage": "garage-francois-sa",
-   "listing": "https://www.woto.be/listings/mitsubishi/space-star/69b5966f-3f1c-4c18-a2ea-482c2614ef64",
+   "garage": "garage-priv-wavre",
+   "listing": "https://www.woto.be/listings/porsche/boxster/3ae0e2f4-2a47-48f1-82d2-2a1c971d616d",
    "channel": "meta_sticker",
    "status": "reserve",
-   "boucle": false
+   "boucle": true
   },
   {
    "slot": "2027-01-02T15:00",
@@ -4722,10 +4722,11 @@
   {
    "slot": "2027-01-02T16:30",
    "garage": "mc-cars",
-   "listing": "https://www.woto.be/listings/suzuki/alto/c220ade3-6690-447b-bebf-89f00979de3e",
+   "listing": "https://www.woto.be/listings/citroen/c3/60fff0f3-129b-4362-93ca-2243dd536d8a",
    "channel": "meta_sticker",
    "status": "reserve",
-   "boucle": true
+   "boucle": true,
+   "note": "MC Cars : Wagon R écartée (aucune photo entière), Alto réservée en publication le 03/01 ; C3 en boucle (publication 27/12, story 30/12)"
   },
   {
    "slot": "2027-01-02T18:00",
