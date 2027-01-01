@@ -31,4 +31,6 @@ Suite des garages du 02/01 : Kia, BCS Franzese, Sabanauto, Siyam, Garage Privé,
 
 Passage du 01/01 8h12 (lancé à 13h25) : scan 815 fiches (48 en erreur), 767 au stock, 48 vendeurs pros, aucun nouveau garage. Sautés : Safety Motors (aucune photo entière pour le gabarit : Golf et V60 trop serrées ; V60 7 990 € dans la description ≠ 7 800 €), DMK and Cars (V90 9 999 € ≠ 9 750 €), Auto VCB et Ducati Bruxelles (seule voiture en publication), Garage François (photos 16:9 trop serrées, Stonic avec un autre prix en crédit), garages sans logo. Écartées : Kia Sportage Sabanauto (104 000 km dans la description ≠ 83 000), BMW M2 DSH (58 990 € ≠ 57 990 €), Alfa MiTo Wattiez et Suzuki Wagon R MC Cars (aucune photo entière). Audi A5 DSH et Suzuki Alto MC Cars prises par les publications du 03/01 pendant le passage. Contrôle : aucun doublon avec les publications, aucune violation de rotation, stories restantes du 01/01 au stock et au même prix. Rien à rattraper.
 
+Passage du 01/01 14h12 : scan 815 fiches (48 en erreur), aucun nouveau garage. Contrôle dans Contenu → Stories → Planifié : 01/01 15h00–21h00 et 02/01 7h30–21h00 présents, 1 FB + 1 IG par créneau. Stories restantes au stock et au même prix, aucun doublon avec les publications à venir, aucune violation de rotation. Rien à rattraper, rien à reprogrammer.
+
 Règles : [RULES.md](RULES.md)
