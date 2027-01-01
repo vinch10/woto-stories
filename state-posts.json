@@ -3294,8 +3294,16 @@
    "listing": "https://www.woto.be/listings/suzuki/alto/b6399188-10ff-4ebb-b591-f932b146b36e",
    "modele": "Suzuki Alto 1000cc",
    "prix": 2850,
-   "status": "reserve",
-   "boucle": true
+   "status": "programme_fb_ig",
+   "boucle": true,
+   "note": "rotation des garages, passage du 01/01 (lancé 13h25) ; photo 6 (3/4 avant), ig photo-h 760 ; fiche lue dans Chrome",
+   "visuel_fb": "posts/2027-01-03/woto-suzuki-alto-7h30-fb.jpg",
+   "visuel_ig": "posts/2027-01-03/woto-suzuki-alto-7h30-ig.jpg",
+   "tag": "aucun",
+   "tag_page": "aucune page MC Cars dans les suggestions : nom en texte simple",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "programme": "01/01 passage de 9h47 (lancé 13h25) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, 10 publications retrouvées dans l'onglet Programmé"
   },
   {
    "slot": "2027-01-03T12:15",
@@ -3303,7 +3311,15 @@
    "listing": "https://www.woto.be/listings/audi/a5/2c20265d-0c28-456c-b4ad-5d41b4ba3abe",
    "modele": "Audi A5 Sportback 35 TDi Business Edition S tronic",
    "prix": 33990,
-   "status": "reserve"
+   "status": "programme_fb_ig",
+   "note": "rotation des garages, passage du 01/01 ; jamais montrée ; photo 1 ; fiche lue dans Chrome",
+   "visuel_fb": "posts/2027-01-03/woto-audi-a5-12h15-fb.jpg",
+   "visuel_ig": "posts/2027-01-03/woto-audi-a5-12h15-ig.jpg",
+   "tag": "ok",
+   "tag_page": "DSH CARS (Page, 1,2 K followers), @ parasite retiré ; page déjà aimée",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "programme": "01/01 passage de 9h47 (lancé 13h25) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, 10 publications retrouvées dans l'onglet Programmé"
   },
   {
    "slot": "2027-01-03T17:00",
@@ -3311,8 +3327,16 @@
    "listing": "https://www.woto.be/listings/dacia/duster/b953efe1-543e-4d4d-93c0-02dd493b68e1",
    "modele": "Dacia Duster 1.3 TCe Comfort",
    "prix": 9800,
-   "status": "reserve",
-   "boucle": true
+   "status": "programme_fb_ig",
+   "boucle": true,
+   "note": "rotation des garages, passage du 01/01 ; photo 1 ; fiche lue dans Chrome",
+   "visuel_fb": "posts/2027-01-03/woto-dacia-duster-17h-fb.jpg",
+   "visuel_ig": "posts/2027-01-03/woto-dacia-duster-17h-ig.jpg",
+   "tag": "aucun",
+   "tag_page": "aucune page Dolce&Cars dans les suggestions (Dolce Vita, Dolce & Gabbana…) : nom en texte simple",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "programme": "01/01 passage de 9h47 (lancé 13h25) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, 10 publications retrouvées dans l'onglet Programmé"
   },
   {
    "slot": "2027-01-03T19:30",
@@ -3320,7 +3344,15 @@
    "listing": "https://www.woto.be/listings/porsche/taycan/89e9c207-1c4c-4933-bbac-7d7a096e147b",
    "modele": "Porsche Taycan 4 Cross Turismo",
    "prix": 58500,
-   "status": "reserve"
+   "status": "programme_fb_ig",
+   "note": "rotation des garages, passage du 01/01 ; jamais montrée ; photo 2 (photo 1 encadrée) ; fiche lue dans Chrome",
+   "visuel_fb": "posts/2027-01-03/woto-porsche-taycan-19h30-fb.jpg",
+   "visuel_ig": "posts/2027-01-03/woto-porsche-taycan-19h30-ig.jpg",
+   "tag": "aucun",
+   "tag_page": "seule suggestion « Le Garage Privé » (5 followers, sans ville) : incertaine, nom en texte simple",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "programme": "01/01 passage de 9h47 (lancé 13h25) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, 10 publications retrouvées dans l'onglet Programmé"
   },
   {
    "slot": "2027-01-03T21:30",
@@ -3328,8 +3360,15 @@
    "listing": "https://www.woto.be/listings/peugeot/2008/710e84e0-3b1d-4255-839a-b219c05536e7",
    "modele": "Peugeot 2008 1.6 BlueHDi Active",
    "prix": 8290,
-   "status": "reserve",
-   "note": "Volvo V60 B4 écartée (aucune photo avec la voiture entière) ; Golf 7.5 prise entre-temps par les stories (02/01)"
+   "status": "programme_fb_ig",
+   "note": "rotation des garages, passage du 01/01 ; jamais montrée ; photo 1, photo-h 755, focus 0.35 ; Volvo V60 B4 écartée (aucune photo avec la voiture entière), Golf 7.5 prise entre-temps par les stories (02/01)",
+   "visuel_fb": "posts/2027-01-03/woto-peugeot-2008-21h30-fb.jpg",
+   "visuel_ig": "posts/2027-01-03/woto-peugeot-2008-21h30-ig.jpg",
+   "tag": "ok",
+   "tag_page": "Safety motors (Page, 1,7 K followers), @ parasite retiré ; page déjà aimée",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "format": "v2",
+   "programme": "01/01 passage de 9h47 (lancé 13h25) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, 10 publications retrouvées dans l'onglet Programmé"
   }
  ]
 }
