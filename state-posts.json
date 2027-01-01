@@ -3325,10 +3325,11 @@
   {
    "slot": "2027-01-03T21:30",
    "garage": "safety-motors",
-   "listing": "https://www.woto.be/listings/volvo/v60/8dae7376-d775-499f-90ab-21edcb1061dc",
-   "modele": "Volvo V60 2.0D Mild-Hybrid B4 Geartronic",
-   "prix": 17500,
-   "status": "reserve"
+   "listing": "https://www.woto.be/listings/peugeot/2008/710e84e0-3b1d-4255-839a-b219c05536e7",
+   "modele": "Peugeot 2008 1.6 BlueHDi Active",
+   "prix": 8290,
+   "status": "reserve",
+   "note": "Volvo V60 B4 écartée (aucune photo avec la voiture entière) ; Golf 7.5 prise entre-temps par les stories (02/01)"
   }
  ]
 }
