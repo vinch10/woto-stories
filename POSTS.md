@@ -9,10 +9,10 @@ Sortis : 7h30 (VW T-Cross, Garage Santo), 12h15 (Mercedes GLC, Karabelen Car). R
 
 Programmés FB + IG au nouveau format (passage du 30/12 9h47, lancé à 10h25), vérifiés dans l'onglet Programmé (10 publications, Woto et woto_app à chaque heure, dates et heures confirmées à la programmation), story Facebook désactivée. Scan du 30/12 10h27 : 800 fiches lues (48 en erreur, fiches motos). Deux nouveaux garages pros, en tête du tour : Garage Santo (Frameries, 43 fiches) et Karabelen Car (92 fiches), logos ajoutés. Puis les garages dont la dernière publication est la plus ancienne : DBDS Automotive (25/12), SabanAuto Quaregnon (26/12), Cardoen Mons (26/12). Suite du jour : Garage Santo, Karabelen Car, DBDS Automotive, SabanAuto Quaregnon, Cardoen Mons. Écartée : BMW X3 SabanAuto (aucune photo avec la voiture entière), remplacée par la Volvo XC60. Tags : Garage Santo (page vérifiée, déjà suivie) et Cardoen Gangai Mons ; Karabelen Car, DBDS et SabanAuto introuvables dans les suggestions (nom en texte simple). Garages sans logo toujours sautés (logo à fournir) : JMP CARS, Imperial Motors Belgium, auto bergen, Autobedrijf D&B, DMK And Cars (ancienne page), Meticulous car care, Garage AJM Bosch Frameries, Piscina Citroën & Peugeot, Decamps Auto's, Pzi cars, Cars 28, Auto 06 Quaregnon.
 
-| 7h30 | 12h15 | 17h | 19h30 | 21h30 |
-|---|---|---|---|---|
-| <img src="posts/2027-01-01/woto-vw-t-cross-7h30-fb.jpg" width="160"> | <img src="posts/2027-01-01/woto-mercedes-glc-12h15-fb.jpg" width="160"> | <img src="posts/2027-01-01/woto-renault-clio-17h-fb.jpg" width="160"> | <img src="posts/2027-01-01/woto-volvo-xc60-19h30-fb.jpg" width="160"> | <img src="posts/2027-01-01/woto-bmw-x1-21h30-fb.jpg" width="160"> |
-| Volkswagen T-Cross 1.5 TSI R-Line, Garage Santo (24 990 €, tag FB, nouveau garage, jamais montrée) | Mercedes-Benz GLC 220d 4Matic Pack AMG, Karabelen Car (35 900 €, sans tag, nouveau garage, jamais montrée) | Renault Clio V 1.0 TCe 90 Zen, DBDS Automotive (11 990 €, sans tag, boucle) | Volvo XC60 2.0 B4 MHEV, SabanAuto Quaregnon (24 990 €, sans tag, jamais montrée) | BMW X1, Cardoen Mons (25 999 €, tag FB, boucle) |
+| 17h | 19h30 | 21h30 |
+|---|---|---|
+| <img src="posts/2027-01-01/woto-renault-clio-17h-fb.jpg" width="160"> | <img src="posts/2027-01-01/woto-volvo-xc60-19h30-fb.jpg" width="160"> | <img src="posts/2027-01-01/woto-bmw-x1-21h30-fb.jpg" width="160"> |
+| Renault Clio V 1.0 TCe 90 Zen, DBDS Automotive (11 990 €, sans tag, boucle) | Volvo XC60 2.0 B4 MHEV, SabanAuto Quaregnon (24 990 €, sans tag, jamais montrée) | BMW X1, Cardoen Mons (25 999 €, tag FB, boucle) |
 
 ## Samedi 2 janvier
 
