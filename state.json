@@ -4670,6 +4670,86 @@
    "prix": "11 990 €",
    "boucle": true,
    "visuel": "stories/2027-01-01/woto-golfsportsvan-21h00.jpg"
+  },
+  {
+   "slot": "2027-01-02T07:30",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/ceed/b358c30a-5ae4-471b-a499-0242c1f08076",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": true
+  },
+  {
+   "slot": "2027-01-02T09:00",
+   "garage": "safety-motors",
+   "listing": "https://www.woto.be/listings/volkswagen/golf/7718d3fa-d2a5-40d8-849e-1ec82d32fc60",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": false
+  },
+  {
+   "slot": "2027-01-02T10:30",
+   "garage": "sabanauto-quaregnon",
+   "listing": "https://www.woto.be/listings/renault/captur/29fb5164-16d3-44c2-b13a-1e6860c10b60",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": false
+  },
+  {
+   "slot": "2027-01-02T12:00",
+   "garage": "siyam-cars",
+   "listing": "https://www.woto.be/listings/bmw/114/11c1dd54-f4af-428c-8acd-3d3c958993ae",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": true
+  },
+  {
+   "slot": "2027-01-02T13:30",
+   "garage": "garage-francois-sa",
+   "listing": "https://www.woto.be/listings/mitsubishi/space-star/69b5966f-3f1c-4c18-a2ea-482c2614ef64",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": false
+  },
+  {
+   "slot": "2027-01-02T15:00",
+   "garage": "dsh-cars",
+   "listing": "https://www.woto.be/listings/ford/puma/ffc27646-6e1f-4cf7-8840-ec621a0191cc",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": true
+  },
+  {
+   "slot": "2027-01-02T16:30",
+   "garage": "mc-cars",
+   "listing": "https://www.woto.be/listings/suzuki/alto/c220ade3-6690-447b-bebf-89f00979de3e",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": true
+  },
+  {
+   "slot": "2027-01-02T18:00",
+   "garage": "salaz-motors",
+   "listing": "https://www.woto.be/listings/volkswagen/t-roc/07fee450-d4f4-4119-8b20-9a97476d0aa3",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": false
+  },
+  {
+   "slot": "2027-01-02T19:30",
+   "garage": "wattiez-motors-srl",
+   "listing": "https://www.woto.be/listings/alfa-romeo/mito/25ccce31-2ad0-481e-91f3-711eba327c33",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": false
+  },
+  {
+   "slot": "2027-01-02T21:00",
+   "garage": "grs-auto-srl",
+   "listing": "https://www.woto.be/listings/peugeot/5008/612734b7-b428-4d51-915d-853fadef1f69",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": true
   }
  ]
 }
