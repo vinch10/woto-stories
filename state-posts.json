@@ -3397,10 +3397,11 @@
   {
    "slot": "2027-01-04T17:00",
    "garage": "mons-automobiles",
-   "listing": "https://www.woto.be/listings/ford/fiesta/2d071684-2667-4df0-a2a1-783b90cfb6e4",
-   "modele": "Ford Fiesta ST 1.5 EcoBoost Ultimate",
-   "prix": 21999,
-   "status": "reserve"
+   "listing": "https://www.woto.be/listings/bmw/i3/bf02d571-b166-4d51-bab8-d88a1aa79171",
+   "modele": "BMW i3 94Ah Advanced",
+   "prix": 10999,
+   "status": "reserve",
+   "note": "Ford Fiesta ST écartée (photos incohérentes : deux voitures différentes et photos d'un autre garage)"
   },
   {
    "slot": "2027-01-04T19:30",
