@@ -4851,13 +4851,13 @@
   {
    "slot": "2027-01-03T16:30",
    "garage": "garage-iacono-rosario",
-   "listing": "https://www.woto.be/listings/maserati/quattroporte/e0afdf84-ec79-4b4a-9d91-0ce079641496",
+   "listing": "https://www.woto.be/listings/alfa-romeo/4c/73fadb85-c056-410c-858b-4f8bc2ef2ddc",
    "channel": "meta_sticker",
    "status": "reserve",
-   "boucle": false,
-   "modele": "Maserati Quattroporte",
-   "prix": "5 000 €",
-   "visuel": "stories/2027-01-03/woto-quattroporte-16h30.jpg"
+   "boucle": true,
+   "modele": "Alfa Romeo 4C",
+   "prix": "75 000 €",
+   "visuel": "stories/2027-01-03/woto-4c-16h30.jpg"
   },
   {
    "slot": "2027-01-03T18:00",
