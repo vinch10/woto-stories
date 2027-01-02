@@ -3389,19 +3389,22 @@
   {
    "slot": "2027-01-04T12:15",
    "garage": "niyacars",
-   "listing": "https://www.woto.be/listings/bmw/520/20bed542-2e8a-48ed-a67f-48b259d5461b",
-   "modele": "BMW 520d",
-   "prix": 5999,
-   "status": "reserve"
+   "listing": "https://www.woto.be/listings/mercedes-benz/a-180/b2f22402-73fe-4a89-9515-344ca6580162",
+   "modele": "Mercedes-Benz A 180 CDI",
+   "prix": 8999,
+   "status": "reserve",
+   "boucle": true,
+   "note": "BMW 520d écartée (annonce « marchand - export, vendu dans l'état »)"
   },
   {
    "slot": "2027-01-04T17:00",
    "garage": "mons-automobiles",
-   "listing": "https://www.woto.be/listings/bmw/i3/bf02d571-b166-4d51-bab8-d88a1aa79171",
-   "modele": "BMW i3 94Ah Advanced",
-   "prix": 10999,
+   "listing": "https://www.woto.be/listings/toyota/proace-city/14e96a70-c53c-492b-838f-305765668062",
+   "modele": "Toyota Proace City Verso Shuttle 1.5 D-4D",
+   "prix": 19999,
    "status": "reserve",
-   "note": "Ford Fiesta ST écartée (photos incohérentes : deux voitures différentes et photos d'un autre garage)"
+   "note": "Fiesta ST, i3 (offre réservée aux professionnels), Kamiq, Picanto, Trafic, X1 écartées : photos d'autres voitures ou d'autres garages sur ces fiches récentes",
+   "boucle": true
   },
   {
    "slot": "2027-01-04T19:30",
