@@ -4806,25 +4806,25 @@
   },
   {
    "slot": "2027-01-03T10:30",
-   "garage": "safety-motors",
-   "listing": "https://www.woto.be/listings/volkswagen/polo/b653271d-1c92-4ae4-af17-01c43f675cfa",
+   "garage": "dolcecars",
+   "listing": "https://www.woto.be/listings/fiat/500l/168a5f97-923a-44dc-8ef8-79c5dd62e3e1",
    "channel": "meta_sticker",
    "status": "reserve",
-   "boucle": false,
-   "modele": "VW Polo",
-   "prix": "5 990 €",
-   "visuel": "stories/2027-01-03/woto-polo-10h30.jpg"
+   "boucle": true,
+   "modele": "Fiat 500L",
+   "prix": "9 990 €",
+   "visuel": "stories/2027-01-03/woto-500l-10h30.jpg"
   },
   {
    "slot": "2027-01-03T12:00",
    "garage": "garage-francois-sa",
-   "listing": "https://www.woto.be/listings/mitsubishi/space-star/69b5966f-3f1c-4c18-a2ea-482c2614ef64",
+   "listing": "https://www.woto.be/listings/abarth/595c/d1e31eea-c520-480c-861a-da8defd4d7e4",
    "channel": "meta_sticker",
    "status": "reserve",
    "boucle": false,
-   "modele": "Mitsubishi Space Star",
-   "prix": "12 650 €",
-   "visuel": "stories/2027-01-03/woto-spacestar-12h00.jpg"
+   "modele": "Abarth 595C",
+   "prix": "27 900 €",
+   "visuel": "stories/2027-01-03/woto-595c-12h00.jpg"
   },
   {
    "slot": "2027-01-03T13:30",
