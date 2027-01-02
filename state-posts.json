@@ -3384,7 +3384,15 @@
    "listing": "https://www.woto.be/listings/porsche/boxster/71b9eb2c-47c9-4457-81ac-ef4f0a613e04",
    "modele": "Porsche Boxster Spyder 3.8i",
    "prix": 99900,
-   "status": "reserve"
+   "status": "programme_fb_ig",
+   "format": "v2",
+   "tag": "aucun",
+   "tag_page": "aucune page Time2Drive / Time 2 Drive dans les suggestions : nom en texte simple",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "visuel_fb": "posts/2027-01-04/woto-porsche-boxster-7h30-fb.jpg",
+   "visuel_ig": "posts/2027-01-04/woto-porsche-boxster-7h30-ig.jpg",
+   "note": "nouveau garage (en tête du tour) ; jamais montrée ; photo 1 ; ig photo-h 790 focus 0.4 ; fiche lue dans Chrome (370 ch, 1 propriétaire, Wavre)",
+   "programme": "02/01 passage de 9h47 (lancé 9h51) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, 28 publications retrouvées dans l'onglet Programmé (02/01 12h15 → 04/01 21h30)"
   },
   {
    "slot": "2027-01-04T12:15",
@@ -3392,9 +3400,16 @@
    "listing": "https://www.woto.be/listings/mercedes-benz/a-180/b2f22402-73fe-4a89-9515-344ca6580162",
    "modele": "Mercedes-Benz A 180 CDI",
    "prix": 8999,
-   "status": "reserve",
+   "status": "programme_fb_ig",
    "boucle": true,
-   "note": "BMW 520d écartée (annonce « marchand - export, vendu dans l'état »)"
+   "note": "rotation des garages ; boucle ; BMW 520d écartée (annonce « marchand - export, vendu dans l'état ») ; photo 2 (profil), photo 1 coupée ; 107 ch, 1 propriétaire",
+   "format": "v2",
+   "tag": "ok",
+   "tag_page": "Niya-Cars (Page, 2,6 K followers) ; page déjà aimée",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "visuel_fb": "posts/2027-01-04/woto-mercedes-a180-12h15-fb.jpg",
+   "visuel_ig": "posts/2027-01-04/woto-mercedes-a180-12h15-ig.jpg",
+   "programme": "02/01 passage de 9h47 (lancé 9h51) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, 28 publications retrouvées dans l'onglet Programmé (02/01 12h15 → 04/01 21h30)"
   },
   {
    "slot": "2027-01-04T17:00",
@@ -3402,9 +3417,16 @@
    "listing": "https://www.woto.be/listings/toyota/proace-city/14e96a70-c53c-492b-838f-305765668062",
    "modele": "Toyota Proace City Verso Shuttle 1.5 D-4D",
    "prix": 19999,
-   "status": "reserve",
-   "note": "Fiesta ST, i3 (offre réservée aux professionnels), Kamiq, Picanto, Trafic, X1 écartées : photos d'autres voitures ou d'autres garages sur ces fiches récentes",
-   "boucle": true
+   "status": "programme_fb_ig",
+   "note": "rotation des garages ; boucle ; Fiesta ST, i3 (offre réservée aux professionnels), Kamiq, Picanto, Trafic, X1 écartées : photos d'autres voitures ou d'autres garages sur ces fiches récentes ; photo 1 ; 101 ch, premier propriétaire, Car-Pass, garantie constructeur",
+   "boucle": true,
+   "format": "v2",
+   "tag": "ok",
+   "tag_page": "Mons Automobiles By De Decker Emmanuel (Page, 32 K followers), @ parasite retiré ; page déjà aimée",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "visuel_fb": "posts/2027-01-04/woto-toyota-proace-city-17h-fb.jpg",
+   "visuel_ig": "posts/2027-01-04/woto-toyota-proace-city-17h-ig.jpg",
+   "programme": "02/01 passage de 9h47 (lancé 9h51) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, 28 publications retrouvées dans l'onglet Programmé (02/01 12h15 → 04/01 21h30)"
   },
   {
    "slot": "2027-01-04T19:30",
@@ -3412,8 +3434,16 @@
    "listing": "https://www.woto.be/listings/mercedes-benz/gls-350/f7bf3d1f-6dc9-4a99-8d3b-95c3780ac711",
    "modele": "Mercedes-Benz GLS 350 d 4MATIC",
    "prix": 104900,
-   "status": "reserve",
-   "boucle": true
+   "status": "programme_fb_ig",
+   "boucle": true,
+   "format": "v2",
+   "tag": "ok",
+   "tag_page": "Mercedes-Center Wasmuel (Page, 7,5 K followers), @ parasite retiré ; page déjà aimée",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "visuel_fb": "posts/2027-01-04/woto-mercedes-gls-19h30-fb.jpg",
+   "visuel_ig": "posts/2027-01-04/woto-mercedes-gls-19h30-ig.jpg",
+   "note": "rotation des garages ; boucle (story du 29/12, seules 2 voitures au stock, la plus ancienne repasse) ; photo 2 (profil) ; 308 ch, 1 propriétaire, 7 places",
+   "programme": "02/01 passage de 9h47 (lancé 9h51) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, 28 publications retrouvées dans l'onglet Programmé (02/01 12h15 → 04/01 21h30)"
   },
   {
    "slot": "2027-01-04T21:30",
@@ -3421,7 +3451,15 @@
    "listing": "https://www.woto.be/utilitaires/peugeot/expert/daeef7cf-4fe9-4eb1-ac43-79d1cde11b29",
    "modele": "Peugeot Expert 1.6 HDi",
    "prix": 9890,
-   "status": "reserve"
+   "status": "programme_fb_ig",
+   "format": "v2",
+   "tag": "aucun",
+   "tag_page": "page PP Auto toujours introuvable (@PPAUTO sans suggestion) : nom en texte simple",
+   "tag_ig": "aucun (compte Instagram non confirmé)",
+   "visuel_fb": "posts/2027-01-04/woto-peugeot-expert-21h30-fb.jpg",
+   "visuel_ig": "posts/2027-01-04/woto-peugeot-expert-21h30-ig.jpg",
+   "note": "rotation des garages ; jamais montrée ; photo 1 ; ig photo-h 790 focus 0.6 ; 94 ch, 2 propriétaires, Car-Pass",
+   "programme": "02/01 passage de 9h47 (lancé 9h51) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, 28 publications retrouvées dans l'onglet Programmé (02/01 12h15 → 04/01 21h30)"
   }
  ]
 }

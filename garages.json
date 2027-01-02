@@ -373,7 +373,9 @@
     "page": "https://app.woto.be/professional/time2drive",
     "logo": "assets/logos/time2drive.png",
     "logo_box": "200x200",
-    "note": "nouveau garage repéré au scan du 02/01/2027 8h12 (10 fiches) ; logo de la page pro (T2D), recadré sur le cercle ; en tête du tour (stories 03/01 9h00)"
+    "note": "nouveau garage repéré au scan du 02/01/2027 8h12 (10 fiches) ; logo de la page pro (T2D), recadré sur le cercle ; en tête du tour (stories 03/01 9h00)",
+    "fb_page": null,
+    "fb_tag_note": "page Facebook introuvable au 02/01/2027 (Time2Drive, Time 2 Drive) : pas de tag"
   },
   "srl-dcr": {
     "name": "srl dcr",
