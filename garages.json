@@ -367,5 +367,18 @@
     "logo": "assets/logos/auto-vcb.png",
     "logo_box": "945x130",
     "note": "nouveau garage repéré au scan du 31/12/2026 17h04 (vendeur « Srl Auto Vcb », 1 fiche : Toyota Yaris) ; logo de la page pro recadré sur le nom"
+  },
+  "time2drive": {
+    "name": "Time2Drive",
+    "page": "https://app.woto.be/professional/time2drive",
+    "logo": "assets/logos/time2drive.png",
+    "logo_box": "200x200",
+    "note": "nouveau garage repéré au scan du 02/01/2027 8h12 (10 fiches) ; logo de la page pro (T2D), recadré sur le cercle ; en tête du tour (stories 03/01 9h00)"
+  },
+  "srl-dcr": {
+    "name": "srl dcr",
+    "page": "https://app.woto.be/professional/srl-dcr",
+    "logo": null,
+    "note": "nouveau garage repéré au scan du 02/01/2027 8h12 (1 fiche : VW Golf 7 1.6 TDI, 5 990 €) ; le logo relevé sur sa fiche est celui de Garage des Chaufours : sauté tant qu'il n'a pas de logo utilisable"
   }
 }

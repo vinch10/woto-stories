@@ -4781,6 +4781,116 @@
    "modele": "Peugeot 5008",
    "prix": "11 890 €",
    "visuel": "stories/2027-01-02/woto-5008-21h00.jpg"
+  },
+  {
+   "slot": "2027-01-03T07:30",
+   "garage": "kia-la-louvire-motors",
+   "listing": "https://www.woto.be/listings/kia/sportage/64396620-5e54-4c9b-9e37-26d54245b987",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": true,
+   "modele": "Kia Sportage",
+   "prix": "25 490 €",
+   "visuel": "stories/2027-01-03/woto-sportage-7h30.jpg"
+  },
+  {
+   "slot": "2027-01-03T09:00",
+   "garage": "time2drive",
+   "listing": "https://www.woto.be/listings/mini/john-cooper-works-cabrio/03b795e9-542f-48a1-8c3c-ecbf0710b475",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": false,
+   "modele": "Mini John Cooper Works Cabrio",
+   "prix": "29 500 €",
+   "visuel": "stories/2027-01-03/woto-jcw-9h00.jpg"
+  },
+  {
+   "slot": "2027-01-03T10:30",
+   "garage": "safety-motors",
+   "listing": "https://www.woto.be/listings/volkswagen/polo/b653271d-1c92-4ae4-af17-01c43f675cfa",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": false,
+   "modele": "VW Polo",
+   "prix": "5 990 €",
+   "visuel": "stories/2027-01-03/woto-polo-10h30.jpg"
+  },
+  {
+   "slot": "2027-01-03T12:00",
+   "garage": "garage-francois-sa",
+   "listing": "https://www.woto.be/listings/mitsubishi/space-star/69b5966f-3f1c-4c18-a2ea-482c2614ef64",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": false,
+   "modele": "Mitsubishi Space Star",
+   "prix": "12 650 €",
+   "visuel": "stories/2027-01-03/woto-spacestar-12h00.jpg"
+  },
+  {
+   "slot": "2027-01-03T13:30",
+   "garage": "garage-santo",
+   "listing": "https://www.woto.be/listings/renault/kadjar/0cc48f5d-990e-4c0a-a4b8-8bd57b464398",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": false,
+   "modele": "Renault Kadjar",
+   "prix": "14 990 €",
+   "visuel": "stories/2027-01-03/woto-kadjar-13h30.jpg"
+  },
+  {
+   "slot": "2027-01-03T15:00",
+   "garage": "karabelen-car",
+   "listing": "https://www.woto.be/listings/bmw/x3/14f5242a-46eb-456c-a166-650a2afd1dde",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": false,
+   "modele": "BMW X3",
+   "prix": "27 900 €",
+   "visuel": "stories/2027-01-03/woto-x3-15h00.jpg"
+  },
+  {
+   "slot": "2027-01-03T16:30",
+   "garage": "garage-iacono-rosario",
+   "listing": "https://www.woto.be/listings/maserati/quattroporte/e0afdf84-ec79-4b4a-9d91-0ce079641496",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": false,
+   "modele": "Maserati Quattroporte",
+   "prix": "5 000 €",
+   "visuel": "stories/2027-01-03/woto-quattroporte-16h30.jpg"
+  },
+  {
+   "slot": "2027-01-03T18:00",
+   "garage": "fds-motor",
+   "listing": "https://www.woto.be/listings/citroen/c4/c8270748-f49b-4413-9447-8742d72943ca",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": false,
+   "modele": "Citroën C4",
+   "prix": "11 990 €",
+   "visuel": "stories/2027-01-03/woto-c4-18h00.jpg"
+  },
+  {
+   "slot": "2027-01-03T19:30",
+   "garage": "garage-des-fagnes",
+   "listing": "https://www.woto.be/listings/bmw/220/8d2d46ec-787f-4016-9482-06128e104688",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": false,
+   "modele": "BMW 220d Cabrio",
+   "prix": "17 990 €",
+   "visuel": "stories/2027-01-03/woto-220d-19h30.jpg"
+  },
+  {
+   "slot": "2027-01-03T21:00",
+   "garage": "lecrin-automobile",
+   "listing": "https://www.woto.be/listings/bmw/320/9afb94cb-1333-4ac5-9ff7-e57b81af6c8a",
+   "channel": "meta_sticker",
+   "status": "reserve",
+   "boucle": false,
+   "modele": "BMW 320 Touring",
+   "prix": "26 490 €",
+   "visuel": "stories/2027-01-03/woto-320touring-21h00.jpg"
   }
  ]
 }
