@@ -3377,6 +3377,47 @@
    "tag_ig": "aucun (compte Instagram non confirmé)",
    "format": "v2",
    "programme": "01/01 passage de 9h47 (lancé 13h25) : FB Woto + IG woto_app programmés, story FB désactivée, date et heure vérifiées avant « Programmer » et dans la fenêtre de confirmation, 10 publications retrouvées dans l'onglet Programmé"
+  },
+  {
+   "slot": "2027-01-04T07:30",
+   "garage": "time2drive",
+   "listing": "https://www.woto.be/listings/porsche/boxster/71b9eb2c-47c9-4457-81ac-ef4f0a613e04",
+   "modele": "Porsche Boxster Spyder 3.8i",
+   "prix": 99900,
+   "status": "reserve"
+  },
+  {
+   "slot": "2027-01-04T12:15",
+   "garage": "niyacars",
+   "listing": "https://www.woto.be/listings/bmw/520/20bed542-2e8a-48ed-a67f-48b259d5461b",
+   "modele": "BMW 520d",
+   "prix": 5999,
+   "status": "reserve"
+  },
+  {
+   "slot": "2027-01-04T17:00",
+   "garage": "mons-automobiles",
+   "listing": "https://www.woto.be/listings/ford/fiesta/2d071684-2667-4df0-a2a1-783b90cfb6e4",
+   "modele": "Ford Fiesta ST 1.5 EcoBoost Ultimate",
+   "prix": 21999,
+   "status": "reserve"
+  },
+  {
+   "slot": "2027-01-04T19:30",
+   "garage": "ryan-khemir",
+   "listing": "https://www.woto.be/listings/mercedes-benz/gls-350/f7bf3d1f-6dc9-4a99-8d3b-95c3780ac711",
+   "modele": "Mercedes-Benz GLS 350 d 4MATIC",
+   "prix": 104900,
+   "status": "reserve",
+   "boucle": true
+  },
+  {
+   "slot": "2027-01-04T21:30",
+   "garage": "ppauto",
+   "listing": "https://www.woto.be/utilitaires/peugeot/expert/daeef7cf-4fe9-4eb1-ac43-79d1cde11b29",
+   "modele": "Peugeot Expert 1.6 HDi",
+   "prix": 9890,
+   "status": "reserve"
   }
  ]
 }
